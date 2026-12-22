@@ -1,0 +1,162 @@
+# Contraindications. target | text   (target: UPPERCASE drug key or lowercase group from monographs)
+nsaid|Active peptic ulcer or GI bleeding; severe heart failure; severe renal or hepatic impairment; third trimester of pregnancy; asthma or allergy triggered by aspirin/NSAIDs; after CABG surgery.
+cox2|Ischaemic heart disease, stroke or peripheral arterial disease; uncontrolled hypertension (etoricoxib); severe hepatic impairment.
+ACETYLSALICYLIC ACID|Children and teenagers under 16 with viral illness (Reye syndrome); active bleeding or haemophilia; active peptic ulcer; third trimester (analgesic doses).
+PARACETAMOL|Severe hepatic impairment or active liver disease.
+DIPYRONE|History of agranulocytosis or bone-marrow disease; G6PD deficiency; acute porphyria; last trimester of pregnancy.
+opioid|Respiratory depression; acute severe asthma; paralytic ileus; head injury with raised intracranial pressure; with MAO inhibitors (pethidine/tramadol).
+TRAMADOL|Uncontrolled epilepsy; MAO inhibitors within 14 days; children under 12; acute intoxication with alcohol or sedatives.
+penicillin|Penicillin allergy (anaphylaxis, urticaria); caution in cephalosporin allergy.
+cephalosporin|History of anaphylaxis to penicillins or cephalosporins.
+CEFTRIAXONE|Neonates with hyperbilirubinaemia; with IV calcium solutions in neonates.
+quinolone|Children and adolescents (except specific cases); pregnancy; history of tendon disorder with quinolones; myasthenia gravis; QT prolongation.
+tetracycline|Children under 8 (tooth staining); pregnancy after 15 weeks; breastfeeding.
+macrolide|QT prolongation; with ergotamine, simvastatin/lovastatin (clarithromycin, erythromycin); severe hepatic impairment.
+aminoglycoside|Myasthenia gravis; caution in renal impairment and pre-existing hearing loss.
+METRONIDAZOLE|Alcohol during and for 48 h after treatment; first trimester (high single doses).
+TINIDAZOLE|Alcohol; first trimester; blood dyscrasias.
+SULPHAMETHOXAZOLE|Sulfa allergy; severe renal or hepatic impairment; G6PD deficiency; neonates under 6 weeks; late pregnancy.
+NITROFURANTOIN|CrCl below 45 mL/min; G6PD deficiency; term pregnancy (38-42 weeks); infants under 3 months.
+CHLORAMPHENICOL|Systemic use in neonates (grey baby syndrome); history of blood dyscrasia with chloramphenicol.
+azole|With QT-prolonging CYP3A4 substrates (cisapride, pimozide, quinidine); with simvastatin/lovastatin (itraconazole, ketoconazole); pregnancy (oral).
+KETOCONAZOLE|Oral use in liver disease (oral form restricted for hepatotoxicity).
+ITRACONAZOLE|Heart failure (ventricular dysfunction); pregnancy.
+TERBINAFINE|Chronic or active liver disease.
+RIBAVIRIN|Pregnancy in patient or partner (use contraception 6 months after); severe heart disease; haemoglobinopathies.
+ISOTRETINOIN|Pregnancy (strictly, use 2 contraceptive methods); breastfeeding; with tetracyclines; hepatic impairment; excessive hypervitaminosis A.
+retinoid|Pregnancy; women planning pregnancy (acitretin: avoid pregnancy for 3 years after stopping).
+teratogen|Pregnancy: confirm negative pregnancy test and effective contraception.
+acei|Pregnancy; history of angioedema; bilateral renal artery stenosis; with aliskiren in diabetes; with sacubitril (36-hour gap).
+arb|Pregnancy; with aliskiren in diabetes or renal impairment; bilateral renal artery stenosis.
+SACUBITRIL|History of angioedema; with ACE inhibitors (36-hour gap); pregnancy.
+beta|Asthma (non-selective agents); second or third degree AV block; sick sinus syndrome; severe bradycardia; decompensated heart failure; cardiogenic shock.
+ccb_nondhp|Heart failure with reduced ejection fraction; second or third degree AV block; sick sinus syndrome; with IV beta blockers.
+ccb|Cardiogenic shock; severe aortic stenosis; unstable angina (short-acting nifedipine).
+thiazide|Anuria; severe renal impairment (CrCl under 30, except metolazone); hypokalaemia or hyponatraemia; gout attack; sulfonamide allergy.
+loop|Anuria; severe hypokalaemia or hyponatraemia; hypovolaemia.
+SPIRONOLACTONE|Hyperkalaemia; Addison's disease; severe renal impairment (eGFR under 30); with potassium supplements.
+EPLERENONE|Potassium over 5.0 at start; CrCl under 30; with strong CYP3A4 inhibitors.
+AMILORIDE|Hyperkalaemia; severe renal impairment; with potassium supplements.
+DIGOXIN|Second or third degree heart block; ventricular tachycardia or fibrillation; WPW with AF; hypertrophic obstructive cardiomyopathy.
+AMIODARONE|Sinus bradycardia or heart block without pacemaker; thyroid disease; iodine allergy; with QT-prolonging drugs; pregnancy and breastfeeding.
+IVABRADINE|Resting heart rate under 70 before starting; acute heart failure; severe hypotension; with strong CYP3A4 inhibitors; pregnancy.
+nitrate|With PDE5 inhibitors (sildenafil, tadalafil, vardenafil) or riociguat; severe hypotension; hypertrophic cardiomyopathy; severe aortic stenosis.
+pde5|With nitrates or nicorandil; recent stroke or myocardial infarction; severe hypotension; unstable angina.
+statin|Active liver disease or unexplained persistent raised transaminases; pregnancy and breastfeeding.
+fibrate|Severe hepatic or renal impairment; gallbladder disease; with simvastatin (gemfibrozil with any statin).
+anticoag|Active major bleeding; recent brain, eye or spinal surgery; severe uncontrolled hypertension.
+WARFARIN|Pregnancy (especially first trimester and near term); active bleeding; recent haemorrhagic stroke; uncooperative patient for INR monitoring.
+doac|Mechanical heart valves; moderate-severe mitral stenosis; active bleeding; severe hepatic disease with coagulopathy; pregnancy.
+DABIGATRAN|CrCl under 30 mL/min; mechanical heart valves.
+antiplatelet|Active bleeding (e.g. peptic ulcer, intracranial haemorrhage).
+PRASUGREL|History of stroke or TIA; age 75+ (generally not recommended); weight under 60 kg (use 5 mg).
+TICAGRELOR|History of intracranial haemorrhage; severe hepatic impairment; with strong CYP3A4 inhibitors.
+CILOSTAZOL|Heart failure of any severity; recent bleeding; unstable angina or recent MI.
+TRANEXAMIC ACID|Active thromboembolism; history of venous or arterial thrombosis; subarachnoid haemorrhage; severe renal impairment.
+METFORMIN|eGFR under 30; acute conditions with risk of lactic acidosis (dehydration, sepsis, shock, hypoxia); iodinated contrast (hold); alcohol abuse; severe hepatic impairment.
+sulfonylurea|Type 1 diabetes; diabetic ketoacidosis; severe renal or hepatic impairment; pregnancy (switch to insulin); sulfa allergy (caution).
+PIOGLITAZONE|Heart failure (any grade); bladder cancer history; diabetic ketoacidosis; hepatic impairment.
+sglt2|Type 1 diabetes; diabetic ketoacidosis; eGFR below the drug threshold for glucose lowering; recurrent genital infections (caution).
+glp1|Personal or family history of medullary thyroid cancer or MEN2; history of pancreatitis (caution); pregnancy.
+dpp4|History of pancreatitis (caution); type 1 diabetes; diabetic ketoacidosis.
+LEVOTHYROXINE|Untreated adrenal insufficiency; acute myocardial infarction; thyrotoxicosis.
+CARBIMAZOLE|Pregnancy first trimester (prefer propylthiouracil); history of agranulocytosis with the drug.
+PROPYLTHIOURACIL|Severe hepatic impairment (risk of liver failure); use after first trimester is discouraged.
+corticosteroid|Systemic untreated infection (fungal, TB, herpes of eye); live vaccines with high-dose steroids. Caution in diabetes, hypertension, peptic ulcer, osteoporosis, glaucoma.
+corticosteroid_topical|Untreated skin infections (bacterial, fungal, viral); rosacea; perioral dermatitis; acne; on the face or in infants only short-term with mild steroids.
+bisphosphonate|Hypocalcaemia; inability to stand or sit upright for 30 minutes (oral); oesophageal stricture or achalasia; CrCl under 35 (alendronate, zoledronic acid, risedronate under 30).
+estrogen|Pregnancy; history of venous thromboembolism, stroke or MI; breast or endometrial cancer; undiagnosed vaginal bleeding; active liver disease; migraine with aura (combined pill); smokers over 35 (combined pill).
+ETHINYL ESTRADIOL|Smokers over 35; migraine with aura; history of DVT/PE or stroke; uncontrolled hypertension; breastfeeding under 6 weeks; known thrombophilia.
+progestin|Undiagnosed vaginal bleeding; active liver disease or tumour; breast cancer; pregnancy.
+TAMOXIFEN|Pregnancy; history of DVT or PE (relative); with anastrozole or letrozole.
+aromatase_i|Premenopausal women (unless with ovarian suppression); pregnancy.
+CLOMIPHENE|Pregnancy; liver disease; ovarian cysts (non-PCOS); abnormal uterine bleeding.
+CABERGOLINE|Cardiac valvular disease; pulmonary, pericardial or retroperitoneal fibrosis; puerperal psychosis; uncontrolled hypertension or pre-eclampsia.
+ALLOPURINOL|Acute gout attack (do not start during attack); HLA-B*5801 positivity (Han Chinese, Thai, Korean).
+FEBUXOSTAT|With azathioprine or mercaptopurine; established cardiovascular disease (caution).
+COLCHICINE|With strong CYP3A4 or P-gp inhibitors in renal or hepatic impairment; blood dyscrasias.
+anticholinergic|Narrow-angle glaucoma; urinary retention or prostatic hypertrophy; myasthenia gravis; paralytic ileus; severe ulcerative colitis.
+beta2|Hypersensitivity; caution in tachyarrhythmia, hyperthyroidism, hypokalaemia. LABA without inhaled steroid in asthma.
+THEOPHYLLINE|Acute porphyria; uncontrolled arrhythmia or epilepsy; caution in heart, liver disease and elderly.
+antihistamine1|Neonates and premature infants; children under 2 (cough/cold use); narrow-angle glaucoma; urinary retention; with MAO inhibitors.
+sympathomimetic|Severe hypertension or coronary disease; MAO inhibitors within 14 days; hyperthyroidism; narrow-angle glaucoma; children under 6 (oral decongestants).
+topical_decongestant|Use over 5-7 days (rebound congestion); children under 6 (most products); dry rhinitis; after trans-sphenoidal surgery.
+DEXTROMETHORPHAN|MAO inhibitors within 14 days; children under 6; respiratory failure.
+BROMHEXINE|Active peptic ulcer (caution).
+ACETYLCYSTEINE|Children under 2 (mucolytic use); acute asthma (inhaled).
+gabapentinoid|Caution with opioids or other CNS depressants (respiratory depression); reduce dose in renal impairment.
+CARBAMAZEPINE|AV block; history of bone-marrow depression; acute porphyria; with MAO inhibitors; HLA-B*1502 positivity (Asian ancestry).
+valproate|Women and girls who can become pregnant unless a pregnancy prevention programme is in place; pregnancy (unless no alternative); active liver disease; mitochondrial disease (POLG); urea cycle disorders.
+LAMOTRIGINE|Previous rash with lamotrigine; caution with valproate (halve the dose).
+PHENYTOIN|Sinus bradycardia, heart block (IV); acute porphyria.
+benzodiazepine|Respiratory depression; severe hepatic impairment; sleep apnoea; myasthenia gravis; acute narrow-angle glaucoma; alcohol or opioids (caution).
+z_drug|Severe hepatic impairment; sleep apnoea; myasthenia gravis; history of complex sleep behaviours.
+ssri|With MAO inhibitors (14 days) or linezolid/methylene blue; with pimozide; uncontrolled epilepsy; escitalopram/citalopram with QT prolongation.
+snri|With MAO inhibitors; uncontrolled narrow-angle glaucoma; uncontrolled hypertension (venlafaxine); severe hepatic impairment (duloxetine).
+tca|Recent myocardial infarction; heart block or arrhythmia; mania; severe liver disease; with MAO inhibitors.
+BUPROPION|Seizure disorder; bulimia or anorexia; abrupt withdrawal of alcohol or benzodiazepines; MAO inhibitors.
+antipsychotic|Dementia-related psychosis in elderly (increased mortality); comatose states; caution with QT prolongation, Parkinson's disease, epilepsy.
+CLOZAPINE|History of agranulocytosis; uncontrolled epilepsy; paralytic ileus; severe heart disease (myocarditis); bone-marrow disorders.
+LITHIUM|Severe renal impairment; severe heart disease; Addison's disease; untreated hypothyroidism; low-sodium diets.
+METHYLPHENIDATE|Glaucoma; severe anxiety or agitation; tics or Tourette's (caution); MAO inhibitors; severe hypertension or heart disease; hyperthyroidism.
+ATOMOXETINE|Narrow-angle glaucoma; MAO inhibitors; phaeochromocytoma; severe cardiovascular disease.
+cholinesterase_i|Sick sinus syndrome or AV block (caution); active peptic ulcer (caution); asthma or COPD (caution).
+LEVODOPA|Narrow-angle glaucoma; melanoma history; non-selective MAO inhibitors.
+dopamine_agonist|Severe heart disease; psychosis; caution with impulse control disorders and sudden sleep attacks (driving).
+METOCLOPRAMIDE|GI obstruction, perforation or bleeding; phaeochromocytoma; epilepsy; Parkinson's disease; children under 1 year; use over 5 days.
+DOMPERIDONE|Prolactinoma; GI obstruction or bleeding; QT prolongation or cardiac disease; moderate-severe hepatic impairment; with strong CYP3A4 inhibitors.
+ONDANSETRON|With apomorphine; congenital long QT syndrome.
+LOPERAMIDE|Children under 2 (and under 6 in Egypt practice); bloody or febrile diarrhoea; pseudomembranous colitis; acute ulcerative colitis.
+BISACODYL|Bowel obstruction; acute abdomen (appendicitis); severe dehydration.
+LACTULOSE|Galactosaemia; bowel obstruction.
+HYOSCINE BUTYLBROMIDE|Narrow-angle glaucoma; myasthenia gravis; megacolon; mechanical bowel stenosis; tachycardia.
+ppi|With rilpivirine or nelfinavir; hypersensitivity.
+URSODEOXYCHOLIC ACID|Acute cholecystitis or cholangitis; biliary obstruction; calcified or radio-opaque stones.
+MESALAZINE|Severe renal or hepatic impairment; salicylate allergy.
+alpha_block|History of orthostatic hypotension; with other alpha blockers. Tell eye surgeon before cataract surgery (floppy iris).
+5ari|Women who are or may become pregnant must not handle broken tablets; children.
+SILDENAFIL|With nitrates or nicorandil; severe hepatic impairment; recent stroke or MI; hereditary retinal disorders (retinitis pigmentosa); NAION history.
+DAPOXETINE|Heart disease (heart failure, conduction block, ischaemic or valve disease); history of mania or severe depression; with MAO inhibitors, SSRIs, SNRIs, TCAs, thioridazine, St John's wort; moderate-severe hepatic impairment; with strong CYP3A4 inhibitors.
+triptan|Ischaemic heart disease, previous MI, coronary vasospasm; uncontrolled hypertension; history of stroke or TIA; within 24 h of ergotamine; with MAO inhibitors (sumatriptan, zolmitriptan).
+ergot|With strong CYP3A4 inhibitors (macrolides, azoles, protease inhibitors); coronary or peripheral vascular disease; pregnancy; uncontrolled hypertension.
+METHOTREXATE|Pregnancy and breastfeeding; severe renal or hepatic impairment; alcoholism; immunodeficiency; blood dyscrasias; active infection. Weekly dosing only.
+LEFLUNOMIDE|Pregnancy (washout needed); hepatic impairment; severe immunodeficiency; serious infections.
+HYDROXYCHLOROQUINE|Pre-existing maculopathy; caution with QT prolongation, G6PD deficiency.
+AZATHIOPRINE|Pregnancy (relative); with allopurinol or febuxostat unless dose cut to 25%; low TPMT activity.
+immunosuppressant|Active serious infection including TB; live vaccines; caution in malignancy.
+POTASSIUM CHLORIDE|Hyperkalaemia; severe renal impairment; Addison's disease; with potassium-sparing diuretics (caution).
+IRON|Haemochromatosis or iron overload; haemolytic anaemia; anaemia not due to iron deficiency.
+CALCIUM|Hypercalcaemia; calcium kidney stones (caution); severe renal impairment.
+MAGNESIUM|Severe renal impairment; heart block (IV).
+ZINC|None significant (avoid long-term high doses: copper deficiency).
+VITAMIN D3|Hypercalcaemia; vitamin D toxicity; severe renal impairment (use active forms).
+VITAMIN A|Pregnancy at high doses (over 10,000 IU/day).
+CAFFEINE|Arrhythmia; peptic ulcer; anxiety disorders (caution).
+ADRENALINE|None in anaphylaxis. Otherwise caution with heart disease, hypertension, hyperthyroidism, narrow-angle glaucoma.
+TIMOLOL|Asthma or severe COPD; bradycardia or heart block; heart failure (uncontrolled).
+BRIMONIDINE|Infants and children under 2; with MAO inhibitors.
+LATANOPROST|None major; caution in active uveitis, aphakia (macular oedema).
+CHLORHEXIDINE|Not for use in ears (middle ear), eyes, or deep wounds; mouthwash not for children under 6.
+POVIDONE- IODINE|Thyroid disease; with lithium; neonates and pregnancy (large areas or long-term); iodine allergy.
+MINOXIDIL|Topical: on irritated scalp; pregnancy and breastfeeding. Oral: phaeochromocytoma.
+HYDROQUINONE|Pregnancy; use over 3-4 months continuously; broken skin.
+SALICYLIC ACID|Large areas or children under 2 (salicylate toxicity); diabetics or poor circulation (wart products).
+NICOTINE|Recent MI, unstable angina or severe arrhythmia (relative); non-smokers.
+OXYTOCIN|Obstructed labour; foetal distress; placenta praevia; hypertonic uterus.
+MISOPROSTOL|Pregnancy when used for ulcers (can cause miscarriage and birth defects).
+DESMOPRESSIN|Hyponatraemia; polydipsia; heart failure; moderate-severe renal impairment; with thiazides (caution).
+ORLISTAT|Chronic malabsorption syndrome; cholestasis; pregnancy and breastfeeding.
+DANTROLENE|Active liver disease (oral).
+TOLVAPTAN|Anuria; hypovolaemia; need for urgent sodium correction; with strong CYP3A4 inhibitors; liver disease (ADPKD use).
+METHYLDOPA|Active liver disease; depression; phaeochromocytoma; MAO inhibitors.
+SOTALOL|Asthma; QT prolongation; CrCl under 40 (AF); hypokalaemia; heart block; heart failure (uncontrolled).
+ACITRETIN|Pregnancy and 3 years after; alcohol (forms etretinate); severe hepatic or renal impairment; with methotrexate or tetracyclines.
+GRISEOFULVIN|Pregnancy (and men should avoid fathering a child for 6 months); severe liver disease; porphyria; lupus.
+CHLOROQUINE|Retinal disease; with other QT-prolonging drugs; caution in epilepsy and G6PD deficiency.
+BOSENTAN|Pregnancy; moderate-severe hepatic impairment; with ciclosporin or glibenclamide.
+VARENICLINE|None absolute; caution in psychiatric illness and epilepsy.
+TESTOSTERONE|Prostate or male breast cancer; pregnancy and breastfeeding (women); polycythaemia.
+androgen|Prostate or male breast cancer; pregnancy; severe liver disease (oral 17-alpha-alkylated).
+CLONIDINE|Severe bradycardia or sick sinus syndrome; do not stop abruptly (rebound hypertension).
+ATROPINE|Narrow-angle glaucoma; tachyarrhythmia; obstructive uropathy (except in emergencies).
+PILOCARPINE|Acute iritis; conditions where miosis is undesirable.

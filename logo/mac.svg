@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><defs><filter id="sh" x="-10%" y="-10%" width="120%" height="125%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000" flood-opacity=".3"/></filter></defs><g filter="url(#sh)" transform="translate(100 100) scale(0.8046875)">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f3460"/><stop offset="1" stop-color="#081a33"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6dc9c"/><stop offset=".55" stop-color="#d9a94e"/><stop offset="1" stop-color="#b07d2a"/></linearGradient>
+<linearGradient id="snake" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2fd3a5"/><stop offset="1" stop-color="#139a78"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="1024" height="1024" rx="185" fill="url(#bg)"/>
+<circle cx="512" cy="420" r="300" fill="#ffffff" opacity=".045"/>
+<!-- snake parts behind the stem -->
+<g fill="none" stroke-linecap="round" stroke="#0c6e55" stroke-width="38">
+<path d="M584 532 C560 548 470 552 446 566"/>
+<path d="M580 598 C556 612 476 616 452 628"/>
+</g>
+<!-- cup -->
+<path d="M318 290 H706 C706 400 640 468 536 482 V610 C536 630 560 640 620 650 C650 655 660 668 660 690 H364 C364 668 374 655 404 650 C464 640 488 630 488 610 V482 C384 468 318 400 318 290 Z" fill="url(#gold)"/>
+<path d="M318 290 H706" stroke="#f9e7b8" stroke-width="10" stroke-linecap="round"/>
+<path d="M352 318 C362 390 410 438 470 452" fill="none" stroke="#fff3d6" stroke-width="12" stroke-linecap="round" opacity=".55"/>
+<!-- snake front parts -->
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g stroke="#0b5c47" stroke-width="48">
+<path d="M548 286 C520 250 470 225 410 220 C330 214 266 266 282 340 C296 410 360 470 452 494 C520 510 570 515 584 532"/>
+<path d="M446 566 C470 586 556 584 580 598"/>
+<path d="M452 628 C470 646 520 650 556 652"/>
+</g>
+<g stroke="url(#snake)" stroke-width="38">
+<path d="M548 286 C520 250 470 225 410 220 C330 214 266 266 282 340 C296 410 360 470 452 494 C520 510 570 515 584 532"/>
+<path d="M446 566 C470 586 556 584 580 598"/>
+</g>
+<path d="M452 628 C470 646 510 650 540 652" stroke="url(#snake)" stroke-width="30"/>
+<path d="M540 652 C556 652 570 650 584 646" stroke="#1fb98e" stroke-width="16"/>
+<path d="M300 300 C296 330 300 360 318 392" stroke="#8ff0cf" stroke-width="8" opacity=".6"/>
+</g>
+<!-- head -->
+<g transform="translate(572 316) rotate(52)">
+<ellipse cx="0" cy="0" rx="46" ry="30" fill="#1fb98e"/>
+<circle cx="14" cy="-12" r="6.5" fill="#081a33"/>
+<path d="M44 2 L72 0 M72 0 L84 -9 M72 0 L84 9" stroke="#ff6b4a" stroke-width="5" stroke-linecap="round" fill="none"/>
+</g>
+<text x="512" y="868" text-anchor="middle" font-family="PF" font-weight="700" font-size="148" fill="url(#gold)" letter-spacing="2">El-Rayés</text>
+</g></svg>

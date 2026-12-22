@@ -1,0 +1,138 @@
+// El-Rayés desktop app (macOS).
+// Shows the same web app from bundled files, so it works with no internet.
+// When online it checks the hosted copy for a newer version, downloads it in the background,
+// then shows a macOS notification; the new version opens on the next reload.
+const { app, BrowserWindow, protocol, shell, Menu, Notification, net } = require('electron');
+const path = require('path');
+const fs = require('fs');
+
+const pkg = require('./package.json');
+const REMOTE = (process.env.EGD_UPDATE_URL || pkg.updateUrl || '').replace(/\/?$/, '/');   // hosted copy of the web app, e.g. https://user.github.io/repo/
+const BUNDLED = path.join(__dirname, 'web');
+const DATA = path.join(app.getPath('userData'), 'web');          // downloaded updates live here
+const NEXT = DATA + '-next';
+const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'application/json', '.css': 'text/css',
+  '.png': 'image/png', '.svg': 'image/svg+xml', '.woff2': 'font/woff2' };
+
+let win = null;
+let ready = null;          // remote version.json once its files are downloaded
+let busy = false;
+let wasOnline = null;
+
+protocol.registerSchemesAsPrivileged([{ scheme: 'app', privileges: { standard: true, secure: true, supportFetchAPI: true, corsEnabled: true } }]);
+
+const readJSON = f => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return null; } };
+// "2026.12.21-3" -> [2026,12,21,3]; true when a is newer than b
+function newer(a, b) {
+  const x = String(a || '').split(/\D+/).map(Number), y = String(b || '').split(/\D+/).map(Number);
+  for (let i = 0; i < Math.max(x.length, y.length); i++) { const d = (x[i] || 0) - (y[i] || 0); if (d) return d > 0; }
+  return false;
+}
+// the folder the app runs from: the downloaded update if it is newer than the bundled files
+function root() {
+  const d = readJSON(path.join(DATA, 'version.json')), b = readJSON(path.join(BUNDLED, 'version.json'));
+  return d && newer(d.version, b && b.version) ? DATA : BUNDLED;
+}
+const current = () => readJSON(path.join(root(), 'version.json')) || {};
+
+async function getRemote() {
+  if (!/^https:\/\/|^http:\/\/localhost[:/]/.test(REMOTE)) return null;
+  const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 8000);
+  try {
+    const r = await net.fetch(REMOTE + 'version.json?t=' + Date.now(), { signal: ctl.signal, cache: 'no-store' });
+    return r.ok ? await r.json() : null;
+  } catch { return null; } finally { clearTimeout(t); }
+}
+
+async function download(v) {
+  const files = Array.isArray(v.files) && v.files.length ? v.files : null;
+  if (!files) return false;
+  fs.rmSync(NEXT, { recursive: true, force: true });
+  for (const f of files) {
+    if (f.includes('..')) return false;
+    const r = await net.fetch(REMOTE + encodeURI(f) + '?v=' + encodeURIComponent(v.version), { cache: 'no-store' });
+    if (!r.ok) return false;
+    const buf = Buffer.from(await r.arrayBuffer());
+    if (f.endsWith('.json')) JSON.parse(buf.toString('utf8'));   // refuse a broken data file
+    fs.mkdirSync(path.dirname(path.join(NEXT, f)), { recursive: true });
+    fs.writeFileSync(path.join(NEXT, f), buf);
+  }
+  fs.writeFileSync(path.join(NEXT, 'version.json'), JSON.stringify(v));
+  fs.rmSync(DATA, { recursive: true, force: true });
+  fs.renameSync(NEXT, DATA);
+  return true;
+}
+
+async function checkForUpdate() {
+  if (busy) return; busy = true;
+  try {
+    const v = await getRemote();
+    if (!v || !newer(v.version, current().version)) return;
+    if (await download(v)) {
+      ready = v;
+      notify(v);
+      win?.webContents.executeJavaScript('typeof checkUpdate === "function" && checkUpdate(false)').catch(() => {});
+    }
+  } catch (e) { console.error('update failed', e); fs.rmSync(NEXT, { recursive: true, force: true }); }
+  finally { busy = false; }
+}
+
+function notify(v) {
+  if (!Notification.isSupported()) return;
+  const n = new Notification({
+    title: 'El-Rayés — فيه تحديث جديد',
+    body: (v.notes || 'أدوية وأسعار جديدة') + '\nدوس هنا عشان تفتح النسخة الجديدة',
+    silent: false
+  });
+  n.on('click', () => { if (!win) createWindow(); else { win.show(); win.reload(); } });
+  n.show();
+}
+
+// check when the app opens, every 30 minutes, and right after the Mac reconnects to the internet
+function watchConnection() {
+  setInterval(() => {
+    const on = net.isOnline();
+    if (on && wasOnline === false) checkForUpdate();
+    wasOnline = on;
+  }, 20 * 1000);
+  setInterval(checkForUpdate, 30 * 60 * 1000);
+  setTimeout(checkForUpdate, 4000);
+}
+
+function createWindow() {
+  win = new BrowserWindow({
+    width: 1100, height: 820, minWidth: 380, minHeight: 600,
+    title: 'El-Rayés', backgroundColor: '#0b2545',
+    webPreferences: { contextIsolation: true, sandbox: true, spellcheck: false }
+  });
+  win.loadURL('app://local/index.html');
+  win.on('closed', () => { win = null; });
+  win.webContents.setWindowOpenHandler(({ url }) => { shell.openExternal(url); return { action: 'deny' }; });
+  win.webContents.on('will-navigate', (e, url) => { if (!url.startsWith('app://')) { e.preventDefault(); shell.openExternal(url); } });
+}
+
+app.whenReady().then(() => {
+  protocol.handle('app', req => {
+    let p = decodeURIComponent(new URL(req.url).pathname);
+    if (p === '/' || p === '') p = '/index.html';
+    // the page asks for version.json to decide whether to show its "update" banner:
+    // answer with the downloaded update once it is ready, so the banner's reload opens it
+    if (p === '/version.json' && ready && newer(ready.version, current().version))
+      return new Response(JSON.stringify(ready), { headers: { 'content-type': 'application/json' } });
+    const base = root();
+    const file = path.normalize(path.join(base, p));
+    if (!file.startsWith(base) || !fs.existsSync(file)) return new Response('Not found', { status: 404 });
+    return new Response(fs.readFileSync(file), { headers: { 'content-type': MIME[path.extname(file)] || 'application/octet-stream', 'cache-control': 'no-store' } });
+  });
+  app.setAboutPanelOptions({ applicationName: 'El-Rayés — دليل الأدوية المصري', applicationVersion: pkg.version, copyright: '© 2026 Pharmacist Mohamed Mamdouh\nتاريخ الإنشاء: 20 December 2026', credits: 'فكرة وإعداد: د. محمد ممدوح' });
+  Menu.setApplicationMenu(Menu.buildFromTemplate([
+    { role: 'appMenu', label: 'El-Rayés', submenu: [{ role: 'about' }, { label: 'دوّر على تحديث', click: () => checkForUpdate() }, { type: 'separator' }, { role: 'hide' }, { role: 'hideOthers' }, { type: 'separator' }, { role: 'quit' }] },
+    { role: 'editMenu' },
+    { label: 'View', submenu: [{ role: 'reload' }, { role: 'resetZoom' }, { role: 'zoomIn' }, { role: 'zoomOut' }, { type: 'separator' }, { role: 'togglefullscreen' }] },
+    { role: 'windowMenu' }
+  ]));
+  createWindow();
+  watchConnection();
+  app.on('activate', () => { if (!win) createWindow(); });
+});
+app.on('window-all-closed', () => { if (process.platform !== 'darwin') app.quit(); });

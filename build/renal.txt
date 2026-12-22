@@ -1,0 +1,256 @@
+# Dose adjustment. KEY | renal (by CrCl mL/min) | hepatic.  "-" = no adjustment usually needed; empty = not stated
+PARACETAMOL|CrCl under 10: give every 8 h.|Max 2 g/day in chronic liver disease or alcohol use; avoid in severe impairment.
+IBUPROFEN|Avoid if CrCl under 30; use lowest dose for shortest time otherwise.|Avoid in severe impairment.
+DICLOFENAC|Avoid if CrCl under 30.|Avoid in severe impairment.
+KETOPROFEN|Avoid if CrCl under 30.|Avoid in severe impairment.
+NAPROXEN|Avoid if CrCl under 30.|Avoid in severe impairment.
+ETORICOXIB|Avoid if CrCl under 30.|Child-Pugh A: max 60 mg/day; B: max 30 mg/day (or 60 mg every other day); C: avoid.
+CELECOXIB|Avoid in severe impairment.|Child-Pugh B: halve the dose; C: avoid.
+MELOXICAM|Dialysis: max 7.5 mg/day; avoid in severe non-dialysis impairment.|Avoid in severe impairment.
+KETOROLAC|Avoid if CrCl under 30 or volume depleted.|Avoid in severe impairment.
+DIPYRONE|Avoid high or repeated doses in renal impairment.|Avoid high or repeated doses.
+TRAMADOL|CrCl under 30: every 12 h, max 200 mg/day; avoid extended-release.|Cirrhosis: 50 mg every 12 h; avoid ER in severe impairment.
+OXYCODONE|Start at reduced dose (one-third to half) and titrate.|Start at one-third to half the usual dose.
+MORPHINE|Reduce dose and frequency; avoid in severe impairment (active metabolites accumulate).|Reduce dose; avoid in severe impairment.
+PREGABALIN|CrCl 30-60: 75-300 mg/day; 15-30: 25-150 mg/day; under 15: 25-75 mg/day.|-
+GABAPENTIN|CrCl 30-59: 400-1400 mg/day; 15-29: 200-700 mg/day; under 15: 100-300 mg/day.|-
+AMOXICILLIN|CrCl 10-30: 250-500 mg every 12 h; under 10: every 24 h. Avoid 875 mg tablets if CrCl under 30.|-
+CLAVULANIC ACID|CrCl under 30: avoid 875/125 and 1 g tablets; use 500/125 every 12 h (10-30) or every 24 h (under 10).|Monitor liver function (cholestatic jaundice risk).
+AMPICILLIN|CrCl 10-50: every 6-12 h; under 10: every 12-24 h.|-
+CEFALEXIN|CrCl 30-59: max 1 g/day; 15-29: 250 mg every 8-12 h; under 15: 250 mg every 24 h.|-
+CEFADROXIL|CrCl 25-50: 500 mg every 12 h; 10-25: every 24 h; under 10: every 36 h.|-
+CEFUROXIME|CrCl 10-29: standard dose every 24 h; under 10: every 48 h (oral).|-
+CEFACLOR|Usually no change; caution in severe impairment.|-
+CEFIXIME|CrCl 21-60: 300 mg/day; under 20: 200 mg/day.|-
+CEFDINIR|CrCl under 30: 300 mg once daily.|-
+CEFPODOXIME|CrCl under 30: give every 24 h.|-
+CEFTRIAXONE|No change (max 2 g/day if both renal and hepatic impairment).|No change unless combined with renal impairment.
+CEFOTAXIME|CrCl under 20: halve the dose.|-
+CEFTAZIDIME|CrCl 31-50: 1 g every 12 h; 16-30: 1 g every 24 h; 6-15: 500 mg every 24 h.|-
+CEFOPERAZONE|-|Max 4 g/day in hepatic or biliary disease.
+CEFEPIME|CrCl 30-60: every 12-24 h; 11-29: every 24 h at reduced dose; watch neurotoxicity.|-
+MEROPENEM|CrCl 26-50: 1 g every 12 h; 10-25: 500 mg every 12 h; under 10: 500 mg every 24 h.|-
+IMIPENEM|Reduce dose when CrCl under 70 (seizure risk); avoid if CrCl under 15 unless dialysis.|-
+VANCOMYCIN|Dose by levels (trough or AUC); extend interval in renal impairment.|-
+LINEZOLID|No change (metabolites accumulate in dialysis; monitor blood counts).|-
+AZITHROMYCIN|Caution if CrCl under 10.|Avoid in severe impairment.
+CLARITHROMYCIN|CrCl under 30: halve the dose (max 500 mg/day).|Avoid if severe hepatic plus renal impairment.
+ERYTHROMYCIN|Max 1.5 g/day in severe renal impairment (ototoxicity).|Caution; can cause cholestasis.
+CIPROFLOXACIN|CrCl 30-50: 250-500 mg every 12 h; under 30: 250-500 mg every 18-24 h.|-
+LEVOFLOXACIN|CrCl 20-49: 750 mg every 48 h (or 500 then 250 daily); 10-19: 750 then 500 every 48 h.|-
+MOXIFLOXACIN|-|Avoid in severe impairment.
+OFLOXACIN|CrCl 20-50: every 24 h; under 20: half dose every 24 h.|Max 400 mg/day in severe impairment.
+NORFLOXACIN|CrCl under 30: 400 mg once daily.|-
+DOXYCYCLINE|No change.|Caution in hepatic impairment.
+TETRACYCLINE|Avoid (worsens renal failure).|Avoid in hepatic impairment.
+METRONIDAZOLE|No change (dialysis removes it: dose after session).|Severe (Child-Pugh C): halve the dose.
+CLINDAMYCIN|-|Reduce dose in severe impairment.
+GENTAMICIN|Dose by levels; extend interval (e.g. every 24-48 h) by CrCl.|-
+AMIKACIN|Dose by levels; extend interval by CrCl.|-
+SULPHAMETHOXAZOLE|CrCl 15-30: halve the dose; under 15: avoid.|Avoid in severe impairment.
+TRIMETHOPRIM|CrCl 15-30: halve the dose after 3 days; under 15: halve the dose.|-
+NITROFURANTOIN|Avoid if CrCl under 45 (short courses possible at 30-44).|Caution (hepatitis risk).
+FOSFOMYCIN|Avoid single 3 g dose if CrCl under 10.|-
+RIFAMPICIN|-|Avoid or max 8 mg/kg in hepatic impairment; monitor LFTs.
+ISONIAZID|CrCl under 10: may need reduced dose.|Avoid in acute liver disease; monitor LFTs.
+FLUCONAZOLE|CrCl under 50: halve the dose after loading (multiple-dose regimens).|Caution; monitor LFTs.
+ITRACONAZOLE|Caution in renal impairment.|Avoid unless benefit outweighs risk; monitor LFTs.
+KETOCONAZOLE|-|Oral contraindicated in liver disease.
+TERBINAFINE|CrCl under 50: avoid or halve dose.|Avoid in chronic or active liver disease.
+VORICONAZOLE|Avoid IV form if CrCl under 50 (vehicle accumulates); oral no change.|Child-Pugh A-B: standard load then halve maintenance.
+ACYCLOVIR|Oral (zoster 800 mg 5x): CrCl 10-25: every 8 h; under 10: every 12 h. Hydrate well.|-
+VALACYCLOVIR|CrCl 30-49: 1 g every 12 h (zoster); 10-29: 1 g every 24 h; under 10: 500 mg every 24 h.|-
+OSELTAMIVIR|CrCl 30-60: 30 mg twice daily (treatment); 10-30: 30 mg once daily.|-
+SOFOSBUVIR|Can be used in all degrees including dialysis (recent data).|-
+TENOFOVIR|TDF: CrCl 30-49: every 48 h; 10-29: every 72-96 h. TAF preferred if CrCl over 15.|-
+ENTECAVIR|CrCl 30-49: halve the dose; 10-29: one-third; under 10: one-tenth (or extend interval).|-
+RIBAVIRIN|Avoid if CrCl under 50 (or use reduced doses with monitoring).|-
+LAMIVUDINE|CrCl 30-49: 150 mg daily (HIV); lower doses below.|-
+GANCICLOVIR|Reduce dose by CrCl (myelotoxic).|-
+FAMCICLOVIR|CrCl 40-59: reduce dose; under 40: further reduction by indication.|-
+COLISTIN|Reduce dose by CrCl; monitor renal function.|-
+TIGECYCLINE|-|Child-Pugh C: 100 mg load then 25 mg every 12 h.
+OMEPRAZOLE|-|Max 20 mg/day in severe impairment.
+ESOMEPRAZOLE|-|Max 20 mg/day in severe impairment.
+PANTOPRAZOLE|-|Max 20 mg/day in severe impairment.
+LANSOPRAZOLE|-|Max 15-30 mg/day in severe impairment.
+RABEPRAZOLE|-|Caution in severe impairment.
+FAMOTIDINE|CrCl under 50: halve the dose or give every 36-48 h.|-
+RANITIDINE|CrCl under 50: 150 mg once daily.|-
+METOCLOPRAMIDE|CrCl under 60: reduce dose by 50% (max 15-20 mg/day); under 15: 75% reduction.|Severe: halve the dose.
+DOMPERIDONE|Severe: give once or twice daily.|Avoid in moderate-severe impairment.
+ONDANSETRON|-|Severe: max 8 mg/day.
+LACTULOSE|-|Used in hepatic encephalopathy (titrate to 2-3 soft stools/day).
+METFORMIN|eGFR 45-59: max 2 g/day; 30-44: max 1 g/day, do not start; under 30: stop.|Avoid in hepatic impairment (lactic acidosis).
+GLIMEPIRIDE|Start 1 mg; avoid if CrCl under 15 (hypoglycaemia).|Avoid in severe impairment.
+GLICLAZIDE|Use with caution, start low; preferred sulfonylurea in mild-moderate CKD.|Avoid in severe impairment.
+GLIBENCLAMIDE|Avoid if CrCl under 60 (prolonged hypoglycaemia).|Avoid in hepatic impairment.
+REPAGLINIDE|Start 0.5 mg with meals if CrCl under 30.|Caution; avoid in severe impairment.
+PIOGLITAZONE|No change.|Avoid if ALT over 2.5 x upper limit.
+SITAGLIPTIN|eGFR 30-44: 50 mg daily; under 30: 25 mg daily.|-
+VILDAGLIPTIN|eGFR under 50: 50 mg once daily.|Avoid if ALT or AST over 3 x upper limit.
+LINAGLIPTIN|No change.|No change.
+ALOGLIPTIN|CrCl 30-59: 12.5 mg; under 30: 6.25 mg daily.|-
+SAXAGLIPTIN|eGFR under 45: 2.5 mg daily.|Caution in moderate; avoid in severe.
+EMPAGLIFLOZIN|Glucose effect weak if eGFR under 45; for heart/kidney protection use 10 mg down to eGFR 20.|Caution in severe impairment.
+DAPAGLIFLOZIN|Glucose effect weak if eGFR under 45; for heart/kidney protection 10 mg down to eGFR 25.|Start 5 mg in severe impairment.
+CANAGLIFLOZIN|eGFR 30-59: 100 mg daily max.|Avoid in severe impairment.
+SEMAGLUTIDE|No change (caution with dehydration from GI side effects).|-
+LIRAGLUTIDE|No change; limited data in end-stage disease.|Caution.
+DULAGLUTIDE|No change.|-
+INSULIN|Needs usually fall; reduce dose and monitor closely.|Needs may fall; monitor closely.
+ALLOPURINOL|Start 50-100 mg/day if CrCl under 60 and titrate slowly by urate.|Reduce dose; monitor LFTs.
+FEBUXOSTAT|CrCl under 30: max 40 mg/day (limited data).|Child-Pugh A-B: max 80 mg/day.
+COLCHICINE|CrCl 30-50: reduce dose or interval; under 30: max 0.5 mg/day, avoid repeat courses within 14 days.|Reduce dose; avoid with CYP3A4 inhibitors.
+ENOXAPARIN|CrCl under 30: treatment 1 mg/kg once daily; prophylaxis 20 mg once daily.|Caution.
+RIVAROXABAN|AF: CrCl 15-49: 15 mg daily; under 15: avoid. VTE: avoid if CrCl under 15.|Avoid in Child-Pugh B-C.
+APIXABAN|AF: 2.5 mg twice daily if 2 of: age 80+, weight 60 kg or less, creatinine 1.5 mg/dL or more. Avoid if CrCl under 15.|Avoid in severe impairment.
+DABIGATRAN|CrCl 30-50: consider 110 mg twice daily; under 30: contraindicated.|Avoid if ALT over 2 x upper limit.
+EDOXABAN|CrCl 15-50: 30 mg daily; under 15: avoid.|Avoid in severe impairment.
+WARFARIN|No change; monitor INR more often.|Increased sensitivity; start low, monitor INR.
+CLOPIDOGREL|No change.|Caution.
+TICAGRELOR|No change (avoid in dialysis).|Avoid in severe impairment.
+DIGOXIN|Reduce maintenance dose; dose by levels (target 0.5-0.9 ng/mL).|-
+AMIODARONE|-|Monitor LFTs; reduce if raised.
+SPIRONOLACTONE|eGFR 30-50: start 25 mg every other day; under 30: avoid.|Caution (hyponatraemia, encephalopathy).
+EPLERENONE|CrCl 30-60: start 25 mg every other day; under 30: avoid.|Avoid in severe impairment.
+FUROSEMIDE|Higher doses needed in renal impairment.|Caution (hypokalaemia can trigger encephalopathy).
+HYDROCHLOROTHIAZIDE|Ineffective if CrCl under 30 (except with loop diuretic).|Caution in severe impairment.
+INDAPAMIDE|Avoid if CrCl under 30.|Avoid in severe impairment.
+CAPTOPRIL|Start low (6.25-12.5 mg) and extend interval.|-
+ENALAPRIL|CrCl under 30: start 2.5 mg daily.|-
+RAMIPRIL|CrCl under 30: start 1.25 mg, max 5 mg daily.|Start 1.25 mg; max 2.5 mg in impairment.
+LISINOPRIL|CrCl 10-30: start 2.5-5 mg daily.|-
+PERINDOPRIL|CrCl 30-60: 2.5 mg daily; 15-30: 2.5 mg every other day.|-
+VALSARTAN|No change if CrCl over 30; caution below.|Max 80 mg daily in mild-moderate impairment.
+LOSARTAN|No change.|Start 25 mg.
+CANDESARTAN|Start 4 mg in impairment.|Start 4 mg in mild-moderate; avoid in severe.
+IRBESARTAN|No change.|-
+OLMESARTAN|Max 20 mg in moderate-severe impairment.|Max 20 mg in moderate impairment.
+TELMISARTAN|No change.|Max 40 mg in mild-moderate impairment.
+SACUBITRIL|eGFR under 30: start 24/26 mg twice daily.|Child-Pugh B: start 24/26 mg twice daily; C: avoid.
+AMLODIPINE|No change.|Start 2.5 mg; titrate slowly.
+NIFEDIPINE|No change.|Reduce dose in severe impairment.
+VERAPAMIL|No change.|Reduce dose (to 20-50%) in impairment.
+DILTIAZEM|Caution.|Caution; reduce dose.
+BISOPROLOL|CrCl under 20: max 10 mg daily.|Severe: max 10 mg daily.
+ATENOLOL|CrCl 15-35: max 50 mg daily; under 15: max 25 mg daily.|-
+CARVEDILOL|No change.|Avoid in severe impairment.
+NEBIVOLOL|CrCl under 30: start 2.5 mg.|Avoid in hepatic impairment.
+PROPRANOLOL|Start low.|Reduce dose.
+METOPROLOL|No change.|Reduce dose in severe impairment.
+ATORVASTATIN|No change.|Avoid in active liver disease.
+ROSUVASTATIN|CrCl under 30: start 5 mg, max 10 mg daily.|Avoid in active liver disease.
+SIMVASTATIN|CrCl under 30: start 5 mg; caution above 10 mg.|Avoid in active liver disease.
+PITAVASTATIN|eGFR 15-59: start 1 mg, max 2 mg.|Avoid in active liver disease.
+FENOFIBRATE|eGFR 30-59: max 145 mg (or 100 mg micronised); under 30: avoid.|Avoid in hepatic impairment.
+GEMFIBROZIL|Avoid if CrCl under 30.|Avoid in hepatic impairment.
+EZETIMIBE|No change.|Avoid in moderate-severe impairment.
+LEVETIRACETAM|CrCl 50-79: max 2 g/day; 30-49: max 1.5 g/day; under 30: max 1 g/day.|Severe: halve the dose if CrCl also reduced.
+TOPIRAMATE|CrCl under 70: halve the dose.|Caution.
+LACOSAMIDE|CrCl under 30: max 300 mg/day.|Mild-moderate: max 300 mg/day.
+CARBAMAZEPINE|Caution.|Caution; monitor LFTs.
+VALPROATE|No change (monitor free level).|Avoid in liver disease.
+LAMOTRIGINE|Reduce maintenance in significant impairment.|Moderate: reduce by 25%; severe: by 50%.
+LITHIUM|Avoid in significant impairment; dose by levels.|-
+ESCITALOPRAM|Caution if CrCl under 20.|Start 5 mg, max 10 mg.
+CITALOPRAM|Caution if CrCl under 20.|Max 20 mg.
+SERTRALINE|No change.|Reduce dose or frequency.
+FLUOXETINE|No change.|Reduce dose or frequency.
+PAROXETINE|CrCl under 30: start 10-20 mg.|Start 10-20 mg in severe impairment.
+VENLAFAXINE|CrCl 30-89: reduce by 25-50%; under 30: by 50%.|Mild-moderate: reduce by 50%.
+DULOXETINE|Avoid if CrCl under 30.|Avoid in hepatic impairment.
+MIRTAZAPINE|Caution (clearance falls).|Caution.
+QUETIAPINE|No change.|Start 25 mg and titrate slowly.
+OLANZAPINE|Start 5 mg.|Start 5 mg.
+RISPERIDONE|Start 0.5 mg twice daily.|Start 0.5 mg twice daily.
+PALIPERIDONE|CrCl 50-79: max 6 mg; 10-49: max 3 mg.|-
+ARIPIPRAZOLE|No change.|No change.
+MEMANTINE|CrCl 5-29: max 10 mg/day.|Avoid in severe impairment.
+DONEPEZIL|No change.|Caution.
+ZOLPIDEM|No change.|Max 5 mg; avoid in severe impairment.
+ALPRAZOLAM|Caution.|Start 0.25 mg 2-3 times daily.
+DIAZEPAM|Caution.|Reduce dose; avoid in severe impairment.
+SOLIFENACIN|CrCl under 30: max 5 mg.|Moderate: max 5 mg; severe: avoid.
+TOLTERODINE|CrCl under 30: 1 mg twice daily (2 mg ER).|1 mg twice daily (2 mg ER).
+TROSPIUM|CrCl under 30: 20 mg once daily at bedtime.|Caution.
+MIRABEGRON|eGFR 15-29: max 25 mg.|Moderate: max 25 mg; severe: avoid.
+TAMSULOSIN|Caution if CrCl under 10.|Avoid in severe impairment.
+SILODOSIN|CrCl 30-50: 4 mg daily; under 30: avoid.|Avoid in severe impairment.
+ALFUZOSIN|Caution if CrCl under 30.|Avoid in hepatic impairment.
+SILDENAFIL|CrCl under 30: start 25 mg.|Start 25 mg.
+TADALAFIL|CrCl 30-50: start 5 mg, max 10 mg/48 h; under 30: max 5 mg (on-demand); avoid daily.|Max 10 mg.
+DAPOXETINE|Severe: avoid.|Moderate-severe: contraindicated.
+BACLOFEN|Reduce dose (e.g. 5 mg once daily) in impairment; avoid in severe.|-
+TIZANIDINE|CrCl under 25: start 2 mg once daily.|Avoid in significant impairment.
+SUMATRIPTAN|-|Oral max 50 mg; avoid in severe impairment.
+METHOTREXATE|CrCl 30-50: reduce by 50%; under 30: avoid.|Avoid in significant impairment.
+HYDROXYCHLOROQUINE|Reduce dose in significant impairment (retinal risk).|Caution.
+AZATHIOPRINE|Reduce dose in severe impairment.|Reduce dose; monitor LFTs.
+POTASSIUM CHLORIDE|Avoid or monitor closely (hyperkalaemia).|-
+MAGNESIUM|Avoid or reduce in severe impairment (accumulation).|-
+ALENDRONATE|Avoid if CrCl under 35.|-
+RISEDRONATE|Avoid if CrCl under 30.|-
+ZOLEDRONIC ACID|Osteoporosis: avoid if CrCl under 35.|-
+TRANEXAMIC ACID|Creatinine 1.4-2.8 mg/dL: reduce dose; higher: avoid or reduce markedly.|-
+ACETYLSALICYLIC ACID|Avoid analgesic doses if CrCl under 10; low dose (75-100 mg) acceptable.|Avoid in severe impairment.
+CETIRIZINE|CrCl 30-49: 5 mg daily; 10-29: 5 mg every 2 days.|Adjust only if also renal impairment.
+LEVOCETIRIZINE|CrCl 50-79: 5 mg daily; 30-49: 5 mg every 2 days; 10-29: every 3 days.|-
+FEXOFENADINE|Start 60 mg daily if impaired.|-
+LORATADINE|-|Severe: 10 mg every other day.
+DESLORATADINE|Severe: 5 mg every other day.|Severe: 5 mg every other day.
+HYDROXYZINE|Halve the dose.|Reduce dose (once daily).
+MONTELUKAST|No change.|No change in mild-moderate.
+THEOPHYLLINE|No change.|Reduce dose; monitor levels.
+BETAHISTINE|No change.|No change.
+ACETAZOLAMIDE|Avoid in severe impairment; extend interval.|Avoid in cirrhosis (encephalopathy).
+SPIRAMYCIN|-|Caution.
+NITAZOXANIDE|-|Caution.
+CARBIMAZOLE|-|Reduce dose in impairment.
+PROPYLTHIOURACIL|Reduce dose.|Avoid (hepatotoxic).
+ESZOPICLONE|-|Severe: max 2 mg.
+DESVENLAFAXINE|CrCl 30-50: max 50 mg/day; under 30: 25 mg daily or 50 mg every other day.|Max 100 mg/day.
+VORTIOXETINE|No change.|Avoid in severe impairment.
+AGOMELATINE|-|Contraindicated in hepatic impairment; check LFTs before and during.
+TRIMETAZIDINE|CrCl 30-60: 35 mg once daily (MR); under 30: avoid.|-
+RANOLAZINE|Avoid if CrCl under 30.|Avoid in moderate-severe impairment.
+IVABRADINE|Caution if CrCl under 15.|Avoid in severe impairment.
+PENTOXIFYLLINE|CrCl under 30: 400 mg once or twice daily.|Reduce dose in severe impairment.
+CILOSTAZOL|Avoid if CrCl under 25.|Avoid in moderate-severe impairment.
+URSODEOXYCHOLIC ACID|-|Avoid in acute biliary obstruction.
+RIFAXIMIN|-|Caution in severe impairment (Child-Pugh C).
+MESALAZINE|Avoid in severe impairment; monitor renal function.|Avoid in severe impairment.
+ITOPRIDE|Caution.|Caution.
+DESMOPRESSIN|Contraindicated if CrCl under 50 (for nocturia).|-
+FINERENONE|eGFR 25-60: start 10 mg; under 25: do not start.|Avoid in severe impairment.
+NICORANDIL|No change.|Caution.
+ORLISTAT|Caution (oxalate nephropathy).|-
+EBASTINE|-|Max 10 mg in severe impairment.
+BILASTINE|No change.|No change.
+PIPERACILLIN|CrCl 20-40: 4.5 g every 8 h; under 20: 4.5 g every 12 h (piperacillin-tazobactam).|-
+CEFPROZIL|CrCl under 30: halve the dose.|-
+HEXAMINE|Avoid if CrCl under 10.|Avoid in severe impairment.
+STREPTOMYCIN|Avoid or extend interval by levels.|-
+TEICOPLANIN|Reduce maintenance after day 4 by CrCl.|-
+DARIFENACIN|No change.|Moderate: max 7.5 mg; severe: avoid.
+FESOTERODINE|CrCl under 30: max 4 mg.|Moderate: max 4 mg; severe: avoid.
+GALANTAMINE|CrCl under 9: avoid.|Moderate: max 16 mg/day; severe: avoid.
+RASAGILINE|No change.|Mild: caution; moderate-severe: avoid.
+MILNACIPRAN|CrCl 5-29: max 50 mg twice daily.|Caution in severe impairment.
+BUSPIRONE|Avoid in severe impairment.|Avoid in severe impairment.
+LURASIDONE|CrCl under 50: start 20 mg, max 80 mg.|Moderate: max 80 mg; severe: max 40 mg.
+EDOXABAN|CrCl 15-50: 30 mg once daily.|Avoid in severe impairment.
+FONDAPARINUX|CrCl 20-50: prophylaxis 1.5 mg daily; under 20: avoid.|-
+LACIDIPINE|No change.|Caution.
+LERCANIDIPINE|Avoid if CrCl under 30.|Avoid in severe impairment.
+SOTALOL|CrCl 40-60: every 24 h; under 40: avoid (for AF).|-
+METHYLDOPA|Extend interval (every 8-12 h in moderate, 12-24 h in severe).|Contraindicated in active liver disease.
+LABETALOL|No change.|Reduce dose.
+MOSAPRIDE|Caution.|Caution.
+REBAMIPIDE|Caution.|Caution.
+NATEGLINIDE|Caution in severe impairment.|Caution in moderate; avoid in severe.
+ZONISAMIDE|Titrate slowly; avoid if CrCl under 20.|Caution.
+MODAFINIL|Caution in severe impairment.|Severe: halve the dose.
+SEVELAMER|-|-
+CINACALCET|No change.|Caution in moderate-severe impairment.
+ALFACALCIDOL|Monitor calcium and phosphate closely.|Caution (activated in the liver).

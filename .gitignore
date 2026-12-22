@@ -1,0 +1,8 @@
+# installed packages and build output
+node_modules/
+mac/dist/
+mac/web/
+*.zip
+.DS_Store
+.env
+.env.*

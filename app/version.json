@@ -1,0 +1,54 @@
+{
+ "version": "2026.12.22",
+ "date": "2026-12-22",
+ "notes": "لوجو El-Rayés الجديد، والبرنامج بيتحدّث لوحده وبيبعت تنبيه أول ما يتوصل بالنت",
+ "drugs": 25070,
+ "monographs": 1000,
+ "log": [
+  {
+   "v": "2026.12.22",
+   "date": "2026-12-22",
+   "notes": "لوجو El-Rayés الجديد، والبرنامج بيتحدّث لوحده وبيبعت تنبيه أول ما يتوصل بالنت"
+  },
+  {
+   "v": "2026.12.21-3",
+   "date": "2026-12-21",
+   "notes": "الخطوط بقت جوه البرنامج وبتشتغل من غير نت، وإضافة بيانات المُعِد وتاريخ الإنشاء"
+  },
+  {
+   "v": "2026.12.21-2",
+   "date": "2026-12-21",
+   "notes": "معلومات كاملة لـ 1,000 مادة فعالة (87% من الأدوية) ووصف لمنتجات التجميل والمكملات، موانع الاستعمال، جرعات الكلى والكبد مع حاسبة CrCl، الأكل والشرب، المفضلة، بروشتة / من غير روشتة، وشكل جديد"
+  },
+  {
+   "v": "2026.12.21",
+   "date": "2026-12-20",
+   "notes": "حاسبة الجرعات والسكر والضغط، الحمل والرضاعة، الروشتة، والبحث بالعَرَض"
+  }
+ ],
+ "files": [
+  "app.js",
+  "data/clinical.json",
+  "data/drugs.json",
+  "data/structures.json",
+  "fonts/fonts.css",
+  "fonts/inter-500.woff2",
+  "fonts/inter-600.woff2",
+  "fonts/inter-700.woff2",
+  "fonts/playfair-700.woff2",
+  "fonts/plex-ar-400.woff2",
+  "fonts/plex-ar-500.woff2",
+  "fonts/plex-ar-600.woff2",
+  "fonts/plex-ar-700.woff2",
+  "fonts/plex-la-400.woff2",
+  "fonts/plex-la-500.woff2",
+  "fonts/plex-la-600.woff2",
+  "fonts/plex-la-700.woff2",
+  "icons/emblem.png",
+  "icons/icon-180.png",
+  "icons/icon-192.png",
+  "icons/icon-512.png",
+  "index.html",
+  "manifest.json"
+ ]
+}

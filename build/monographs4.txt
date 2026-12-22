@@ -1,0 +1,148 @@
+# Fourth batch (remaining drugs in the Egyptian list)
+ORLISTAT|||Lipase inhibitor (anti-obesity)|Inhibits gastric and pancreatic lipases, so about 30% of dietary fat is not absorbed.|Obesity (with low-fat diet)|
+L-ORNITHINE-L-ASPARTATE|LOLA,ORNITHINE ASPARTATE,L-ORNITHINE L-ASPARTATE||Ammonia-lowering agent|Supplies substrates for urea cycle and glutamine synthesis, removing ammonia.|Hepatic encephalopathy;Hyperammonaemia in liver disease;Fatty liver (supportive)|
+COPPER|CU,COPPER IUD||Copper (IUD / trace element)|Copper ions are toxic to sperm and cause a local inflammatory reaction preventing fertilisation.|Contraception (copper IUD, up to 10 years);Emergency contraception (within 5 days)|
+CARBOXYMETHYLCELLULOSE|SODIUM CARBOXYMETHYLCELLULOSE,CARMELLOSE,HYDROXYPROPYL METHYLCELLULOSE,HYPROMELLOSE,POLYETHYLENE GLYCOL 400||Artificial tears / lubricant|Viscous polymer that coats and lubricates the eye surface.|Dry eye;Eye irritation from screens and contact lenses|
+COENZYME Q10|COENZYME Q-10,UBIDECARENONE,UBIQUINONE||Antioxidant supplement|Electron carrier in mitochondria and antioxidant.|Fatigue and heart supplements;Statin muscle aches (supplement);Fertility support|Migraine prevention
+BIPERIDEN|BIPERIDENE|anticholinergic|Antiparkinsonian (antimuscarinic)|Blocks central muscarinic receptors.|Drug-induced extrapyramidal symptoms;Parkinson's disease|
+LOVASTATIN||statin,statin_rhabdo,statin_3a4,cyp3a4s|HMG-CoA reductase inhibitor|Inhibits cholesterol synthesis in the liver.|Hypercholesterolaemia|
+PRAVASTATIN||statin,statin_rhabdo|HMG-CoA reductase inhibitor|Inhibits cholesterol synthesis; not metabolised by CYP3A4.|Hypercholesterolaemia;Cardiovascular prevention|
+BEMPEDOIC ACID|||ATP citrate lyase inhibitor|Inhibits cholesterol synthesis upstream of HMG-CoA reductase (liver only, less muscle pain).|Hypercholesterolaemia (statin-intolerant or add-on)|
+CHOLESTYRAMINE|COLESTYRAMINE|cation_bind|Bile acid sequestrant|Binds bile acids in the gut, increasing LDL clearance.|Hypercholesterolaemia;Itching from cholestasis;Bile acid diarrhoea|
+DIMETHYL FUMARATE|||Immunomodulator (MS)|Activates the Nrf2 pathway and reduces inflammatory lymphocytes.|Relapsing multiple sclerosis;Psoriasis|
+INTERFERON BETA|INTERFERON BETA-1A,INTERFERON BETA-1B||Interferon (MS)|Reduces inflammatory cytokines and immune cell entry into the CNS.|Relapsing multiple sclerosis|
+FINGOLIMOD||brady|S1P receptor modulator|Traps lymphocytes in lymph nodes, reducing their entry into the CNS.|Relapsing multiple sclerosis|
+SIPONIMOD||brady|S1P receptor modulator|Selective S1P1/S1P5 modulator retaining lymphocytes in lymph nodes.|Secondary progressive multiple sclerosis|
+TERIFLUNOMIDE||hepatotox,teratogen|Pyrimidine synthesis inhibitor|Inhibits dihydroorotate dehydrogenase, reducing activated lymphocytes.|Relapsing multiple sclerosis|
+ATROPINE|ATROPINE SULPHATE,ATROPINE SULFATE|anticholinergic|Antimuscarinic|Competitively blocks muscarinic receptors.|Symptomatic bradycardia;Organophosphate poisoning;Pre-anaesthetic to reduce secretions;Pupil dilation (eye drops)|Myopia control in children (low-dose drops)
+HIRUDIN|RECOMBINANT HIRUDIN,HEPARINOID,MUCOPOLYSACCHARIDE POLYSULPHATE||Topical anticoagulant / anti-inflammatory|Inhibits thrombin locally, improving microcirculation and resorption of bruises.|Bruises and haematomas;Superficial thrombophlebitis;Varicose vein discomfort|
+DISTIGMINE|DISTIGMINE BROMIDE|cholinesterase_i|Cholinesterase inhibitor (long-acting)|Inhibits acetylcholinesterase, increasing bladder and gut muscle tone.|Urinary retention (underactive bladder);Myasthenia gravis|
+FESOTERODINE||anticholinergic|Antimuscarinic|Prodrug of 5-HMT blocking bladder muscarinic receptors.|Overactive bladder|
+FLAVOXATE|FLAVOXATE HYDROCHLORIDE||Urinary antispasmodic|Direct smooth muscle relaxant of the urinary tract.|Urinary frequency, urgency and painful urination (cystitis, prostatitis)|
+PROPIVERINE|PROPIVERINE HYDROCHLORIDE|anticholinergic|Antimuscarinic|Antimuscarinic and calcium-modulating relaxation of bladder muscle.|Overactive bladder;Bedwetting in children|
+DICYCLOMINE|DICYCLOVERINE|anticholinergic|Antimuscarinic antispasmodic|Blocks muscarinic receptors and relaxes gut smooth muscle directly.|Irritable bowel syndrome;Infant colic (over 6 months)|
+PIPOXOLAN|||Antispasmodic|Direct smooth muscle relaxant.|Gastrointestinal and urinary colic|
+SULFUR|SULPHUR,PRECIPITATED SULPHUR||Keratolytic / antimicrobial|Converted to pentathionic acid and hydrogen sulfide, which are antifungal and keratolytic.|Acne and seborrhoeic dermatitis;Scabies (ointment);Dandruff|
+PIROCTONE OLAMINE|OCTOPIROX||Anti-dandruff agent|Antifungal that chelates iron needed by Malassezia.|Dandruff;Seborrhoeic dermatitis|
+CLIMBAZOLE|||Anti-dandruff azole|Inhibits Malassezia ergosterol synthesis.|Dandruff|
+PERMETHRIN-LIKE PYRETHROIDS|TETRAMETHRIN,PHENOTHRIN,PIPERONYL BUTOXIDE,PYRETHRINS||Pyrethroid insecticide (lice)|Blocks sodium channels in insect nerves causing paralysis.|Head lice|
+CETYLPYRIDINIUM|CETYLPYRIDINIUM CHLORIDE,CPC||Quaternary ammonium antiseptic|Disrupts bacterial membranes in the mouth.|Mouthwashes and gargles;Sore throat lozenges;Gingivitis|
+FLUORIDE|SODIUM FLUORIDE,STANNOUS FLUORIDE,SODIUM MONOFLUOROPHOSPHATE||Anti-caries agent|Forms fluorapatite, making enamel more resistant to acid.|Prevention of tooth decay;Tooth sensitivity|
+CALCITRIOL||vitamin_d_active|Active vitamin D (1,25-dihydroxy)|Directly activates vitamin D receptors, increasing calcium absorption.|Renal osteodystrophy;Hypoparathyroidism;Hypocalcaemia on dialysis|Psoriasis (topical)
+PANTOTHENIC ACID|VITAMIN B5,CALCIUM PANTOTHENATE||Vitamin B5|Component of coenzyme A.|Hair and skin supplements;B-complex deficiency|
+DAPSONE||sulfonamide|Sulfone antibacterial / anti-inflammatory|Inhibits folate synthesis in bacteria and neutrophil myeloperoxidase.|Leprosy;Dermatitis herpetiformis;Acne (topical gel)|PCP prophylaxis
+PYRITINOL|PYRIDITOL||Nootropic|Vitamin B6 analogue improving brain glucose metabolism.|Memory and concentration complaints;Post-traumatic cognitive symptoms|
+AMBRISENTAN||teratogen|Endothelin receptor antagonist|Selective ET-A antagonist causing pulmonary vasodilation.|Pulmonary arterial hypertension|
+ACEFYLLINE|ACEFYLLINE PIPERAZINE|theophylline|Xanthine bronchodilator|Theophylline derivative relaxing bronchial smooth muscle.|Asthma and bronchitis (syrups)|
+ETHAMBUTOL|||Antituberculous|Inhibits arabinosyl transferase, blocking mycobacterial cell-wall synthesis.|Tuberculosis (combination)|
+PYRAZINAMIDE||hepatotox|Antituberculous|Converted to pyrazinoic acid, active against intracellular mycobacteria.|Tuberculosis (first 2 months)|
+FLUDARABINE||myelotox|Purine analogue antineoplastic|Inhibits DNA synthesis.|Chronic lymphocytic leukaemia|
+ROXADUSTAT|||HIF-PH inhibitor|Stabilises hypoxia-inducible factor, raising endogenous erythropoietin.|Anaemia of chronic kidney disease|
+AFLIBERCEPT|||Anti-VEGF fusion protein|Traps VEGF-A, VEGF-B and PlGF, blocking abnormal vessel growth.|Wet age-related macular degeneration;Diabetic macular oedema;Retinal vein occlusion|
+FULVESTRANT|||Oestrogen receptor degrader|Binds and degrades oestrogen receptors.|HR-positive advanced breast cancer|
+MACROGOL|POLYETHYLENE GLYCOL,PEG 3350,PEG 4000||Osmotic laxative|Polymer that retains water in the bowel.|Constipation;Faecal impaction;Bowel preparation|
+FLUPENTIXOL|FLUPENTIXOL DECANOATE|antipsychotic,eps|Typical antipsychotic (thioxanthene)|D1/D2 antagonist; low dose has antidepressant effect.|Schizophrenia (depot);Depression with anxiety (low dose with melitracen)|
+MELITRACEN||tca,anticholinergic,serotonergic|Tricyclic antidepressant|Inhibits noradrenaline and serotonin reuptake.|Anxiety-depression (with flupentixol)|
+NADROPARIN|NADROPARIN CALCIUM|anticoag|Low-molecular-weight heparin|Activates antithrombin, mainly inhibiting factor Xa.|DVT prophylaxis and treatment;Unstable angina|
+ULIPRISTAL|ULIPRISTAL ACETATE||Selective progesterone receptor modulator|Delays or inhibits ovulation.|Emergency contraception (up to 5 days);Uterine fibroids (restricted)|
+GLIPIZIDE||antidiabetic,hypoglycemic,sulfonylurea|Sulfonylurea|Closes K-ATP channels on beta cells, increasing insulin release.|Type 2 diabetes|
+MITIGLINIDE||antidiabetic,hypoglycemic|Meglitinide|Short-acting insulin secretagogue taken with meals.|Type 2 diabetes (post-meal glucose)|
+IMEGLIMIN||antidiabetic|Glimin class antidiabetic|Improves mitochondrial function, increasing insulin secretion and sensitivity.|Type 2 diabetes|
+SULINDAC||nsaid|NSAID (acetic acid)|Prodrug converted to a sulfide metabolite inhibiting COX.|Arthritis;Acute gout;Painful shoulder|
+NATAMYCIN|PIMARICIN||Polyene antifungal|Binds ergosterol in fungal membranes.|Fungal keratitis (eye drops);Vaginal and oral candidiasis|
+FOSAPREPITANT||cyp3a4i_mod|NK1 antagonist (IV)|Prodrug of aprepitant blocking NK1 receptors.|Chemotherapy-induced nausea and vomiting|
+HYDROMORPHONE|HYDROMORPHONE HYDROCHLORIDE|opioid,cnsdep|Opioid analgesic (strong)|Mu-opioid receptor agonist.|Severe pain;Cancer pain|
+MORPHINE|MORPHINE SULPHATE|opioid,cnsdep|Opioid analgesic (strong)|Mu-opioid receptor agonist.|Severe acute and chronic pain;Cancer pain;Acute pulmonary oedema dyspnoea|Breathlessness in palliative care
+REMIFENTANIL||opioid,cnsdep|Ultra-short-acting opioid|Mu-opioid agonist broken down by tissue esterases.|Analgesia during general anaesthesia|
+PANCURONIUM||neuromuscular|Non-depolarising neuromuscular blocker|Competitive nicotinic antagonist at the end-plate (long-acting).|Muscle relaxation during surgery|
+SUGAMMADEX|||Selective relaxant binding agent|Encapsulates rocuronium and vecuronium, reversing blockade.|Reversal of rocuronium/vecuronium neuromuscular blockade|
+LEVOCABASTINE|||Topical antihistamine|Potent selective H1 antagonist.|Allergic rhinitis (nasal spray);Allergic conjunctivitis|
+SODIUM ZIRCONIUM CYCLOSILICATE|||Potassium binder|Traps potassium in the gut in exchange for sodium and hydrogen.|Hyperkalaemia|
+LOTEPREDNOL|LOTEPREDNOL ETABONATE|corticosteroid_topical|Ophthalmic corticosteroid ("soft" steroid)|Glucocorticoid rapidly inactivated, with less eye-pressure rise.|Post-operative eye inflammation;Allergic conjunctivitis|
+ERLOTINIB||cyp3a4s|EGFR tyrosine kinase inhibitor|Inhibits EGFR tyrosine kinase.|EGFR-mutated non-small cell lung cancer;Pancreatic cancer|
+ABIRATERONE|ABIRATERONE ACETATE|cyp3a4s|Androgen synthesis inhibitor|Inhibits CYP17, blocking androgen production.|Metastatic prostate cancer (with prednisolone)|
+MEQUITAZINE||antihistamine1|Antihistamine (phenothiazine)|H1 antagonist with mild sedation.|Allergic rhinitis;Urticaria|
+VITAMIN K2|MENAQUINONE,MENAQUINONE-7,MENAQUINONE-7=VITAMIN K2,MK-7||Vitamin K2|Activates osteocalcin and matrix Gla protein, directing calcium into bone.|Bone health (with vitamin D and calcium)|
+MEPIVACAINE|||Amide local anaesthetic|Blocks sodium channels in nerves.|Dental anaesthesia;Nerve blocks|
+METHYLERGOMETRINE|METHYLERGONOVINE,METHYLERGOMETRINE HYDROGEN MALEATE|ergot|Ergot alkaloid (uterotonic)|Stimulates uterine smooth muscle contraction.|Postpartum haemorrhage;Uterine subinvolution|
+MIDODRINE||sympathomimetic|Alpha-1 agonist|Prodrug of desglymidodrine raising vascular tone.|Orthostatic hypotension|
+MOEXIPRIL||acei,hyperk|ACE inhibitor|Inhibits angiotensin-converting enzyme.|Hypertension|
+BENAZEPRIL||acei,hyperk|ACE inhibitor|Inhibits angiotensin-converting enzyme.|Hypertension|
+MITOXANTRONE||myelotox|Anthracenedione antineoplastic|Intercalates DNA and inhibits topoisomerase II.|Leukaemia;Prostate cancer;Multiple sclerosis (aggressive)|
+FLUPHENAZINE||antipsychotic,eps|Typical antipsychotic (phenothiazine)|Potent D2 antagonist.|Schizophrenia (depot injection)|
+CARBOXYMETHYLCYSTEINE|||Mucolytic|Same as carbocisteine: normalises mucus composition.|Productive cough|
+CICLOPIROX|CICLOPIROX OLAMINE,CYCLOPIROXOLAMINE||Antifungal (hydroxypyridone)|Chelates iron in fungi, disrupting enzymes.|Fungal nail infection (lacquer);Tinea and candida skin infections;Seborrhoeic dermatitis|
+THALIDOMIDE||teratogen,thrombo|Immunomodulator|Anti-angiogenic and TNF-modulating.|Multiple myeloma;Erythema nodosum leprosum|
+SORAFENIB||cyp3a4s|Multikinase inhibitor|Inhibits RAF and VEGFR kinases.|Hepatocellular carcinoma;Renal and thyroid cancer|
+COAL TAR|||Keratoplastic / antipruritic|Slows keratinocyte proliferation and reduces itching.|Psoriasis;Seborrhoeic dermatitis and dandruff|
+IXAZOMIB|||Oral proteasome inhibitor|Inhibits the 20S proteasome.|Multiple myeloma|
+PROPAFENONE||qt|Class Ic antiarrhythmic|Blocks sodium channels with weak beta blockade.|Atrial fibrillation (rhythm control);Ventricular arrhythmias|
+GADOLINIUM CONTRAST|GADODIAMIDE,GADOTERIC ACID,GADOBUTROL,GADOPENTETATE||MRI contrast agent|Paramagnetic gadolinium enhances MRI signal.|MRI scans|
+PHENOXYMETHYLPENICILLIN|PHENOXYMETHYL PENICILLIN,PENICILLIN V|penicillin|Oral penicillin|Inhibits cell-wall synthesis.|Streptococcal pharyngitis;Rheumatic fever prophylaxis;Mild skin infections|
+PENCICLOVIR|||Topical antiviral|Inhibits herpes viral DNA polymerase.|Cold sores (herpes labialis)|
+SELEGILINE|SELEGILINE CHLORIDE|serotonergic|MAO-B inhibitor|Irreversible MAO-B inhibition.|Parkinson's disease|
+PROCYCLIDINE|PROCYCLIDINE HYDROCHLORIDE|anticholinergic|Antiparkinsonian (antimuscarinic)|Blocks central muscarinic receptors.|Drug-induced extrapyramidal symptoms;Parkinson's disease|
+ETOFENAMATE||nsaid_topical|Topical NSAID|Inhibits COX and lipoxygenase in tissues under the skin.|Muscle and joint pain;Sprains and bruises|
+FELBINAC||nsaid_topical|Topical NSAID|Active metabolite of fenbufen inhibiting COX.|Soft-tissue injuries;Joint pain|
+ELTROMBOPAG|ELTROMBOPAG OLAMINE|hepatotox,cation|Thrombopoietin receptor agonist|Stimulates megakaryocytes to produce platelets.|Chronic immune thrombocytopenia;Aplastic anaemia|
+RIMANTADINE|RIMANTADINE HYDROCHLORIDE||Antiviral (influenza A)|Blocks the M2 ion channel of influenza A.|Influenza A prophylaxis and treatment|
+TOLMETIN||nsaid|NSAID (acetic acid)|Inhibits COX.|Rheumatoid arthritis;Osteoarthritis;Juvenile arthritis|
+PIPAZETHATE|||Antitussive|Central cough suppression.|Dry cough|
+PASIREOTIDE|||Somatostatin analogue|Binds multiple somatostatin receptors, reducing ACTH and GH.|Cushing's disease;Acromegaly|
+USTEKINUMAB||immunosuppressant|IL-12/23 antibody|Blocks the p40 subunit shared by IL-12 and IL-23.|Psoriasis;Psoriatic arthritis;Crohn's disease;Ulcerative colitis|
+THIORIDAZINE||antipsychotic,qt,anticholinergic|Typical antipsychotic (phenothiazine)|D2 antagonist with strong anticholinergic effect.|Schizophrenia (restricted due to QT)|
+TOFACITINIB||immunosuppressant,cyp3a4s|JAK inhibitor|Inhibits JAK1/JAK3 signalling.|Rheumatoid arthritis;Psoriatic arthritis;Ulcerative colitis|
+DACOMITINIB|||EGFR tyrosine kinase inhibitor|Irreversible pan-HER inhibitor.|EGFR-mutated non-small cell lung cancer|
+ZIPRASIDONE||antipsychotic,qt|Atypical antipsychotic|D2 and 5-HT2A antagonist.|Schizophrenia;Bipolar mania|
+CEFAZOLIN||cephalosporin|First-generation cephalosporin|Inhibits cell-wall synthesis.|Surgical prophylaxis;Skin and soft tissue infections;Staphylococcal infections|
+ANTI-THYMOCYTE GLOBULIN|ATG,ANTI-T LYMPHOCYTE||Immunosuppressive antibody|Polyclonal antibodies depleting T lymphocytes.|Prevention and treatment of transplant rejection;Aplastic anaemia|
+PROPAMIDINE|PROPAMIDINE ISETHIONATE||Antiseptic (eye)|Aromatic diamidine active against bacteria and Acanthamoeba.|Minor eye infections;Acanthamoeba keratitis|
+ACEMETACIN||nsaid|NSAID (indole)|Prodrug of indometacin inhibiting COX.|Arthritis;Acute pain and inflammation|
+ACETAZOLAMIDE||hypok|Carbonic anhydrase inhibitor|Inhibits carbonic anhydrase in eye, kidney and brain.|Glaucoma;Altitude sickness;Idiopathic intracranial hypertension;Epilepsy (adjunct)|
+NADIFLOXACIN|||Topical fluoroquinolone|Inhibits bacterial DNA gyrase.|Acne vulgaris;Infected skin lesions|
+ALTEPLASE|TPA,TISSUE PLASMINOGEN ACTIVATOR|anticoag|Thrombolytic (tPA)|Converts fibrin-bound plasminogen to plasmin.|Acute ischaemic stroke;Myocardial infarction;Massive pulmonary embolism|
+POLYHEXANIDE|PHMB,0 1% POLYHEXANIDE (PHMB)||Antiseptic (biguanide)|Disrupts microbial membranes.|Wound cleansing;Contact lens solutions|
+TILIQUINOL|TILBROQUINOL,TILIQUINOL LAURYL SULPHATE||Intestinal antiseptic / amoebicide|Halogenated hydroxyquinolines acting in the bowel lumen.|Intestinal amoebiasis;Infectious diarrhoea|
+TETRACOSACTIDE|COSYNTROPIN,TETRACOSACTRIN||Synthetic ACTH|Stimulates adrenal cortisol production.|Adrenal function test (synacthen);Infantile spasms (depot)|
+VITEX AGNUS-CASTUS|CHASTE TREE,DRY EXTRACT OF THE FRUIT OF THE CHASTE TREE,AGNUS CASTUS||Herbal (hormonal)|Dopaminergic effect lowers prolactin.|Premenstrual syndrome;Cyclical breast pain;Mild hyperprolactinaemia|
+BENZOYL PEROXIDE|||Topical anti-acne|Releases oxygen radicals that kill C. acnes and are keratolytic.|Acne vulgaris|
+CYPROTERONE|CYPROTERONE ACETATE|antiandrogen,thrombo|Antiandrogen / progestogen|Blocks androgen receptors and suppresses gonadotrophins.|Acne and hirsutism in women (with ethinylestradiol);Prostate cancer;Precocious puberty|
+FLUTAMIDE|NILUTAMIDE|hepatotox|Non-steroidal antiandrogen|Blocks androgen receptors.|Prostate cancer|Hirsutism
+ANTHRALIN|DITHRANOL||Antipsoriatic|Reduces keratinocyte proliferation by generating free radicals.|Psoriasis;Alopecia areata|
+EFAVIRENZ||cyp3a4ind|Non-nucleoside reverse transcriptase inhibitor|Binds HIV reverse transcriptase non-competitively.|HIV infection (combination)|
+ASPARAGINASE|L-ASPARAGINASE,ASPARAGINASE(L-ASPARAGINASE),PEGASPARGASE||Enzyme antineoplastic|Depletes asparagine, starving leukaemia cells.|Acute lymphoblastic leukaemia|
+FLUDROCORTISONE||corticosteroid,hypok|Mineralocorticoid|Increases sodium retention and potassium excretion.|Addison's disease;Congenital adrenal hyperplasia;Orthostatic hypotension|
+RIMEXOLONE||corticosteroid_topical|Ophthalmic corticosteroid|Glucocorticoid receptor agonist.|Post-operative and anterior uveitis eye inflammation|
+AZACITIDINE||myelotox|Hypomethylating agent|Inhibits DNA methyltransferase.|Myelodysplastic syndrome;Acute myeloid leukaemia|
+ERDAFITINIB|||FGFR kinase inhibitor|Inhibits FGFR1-4.|Urothelial carcinoma with FGFR alterations|
+BARIUM SULFATE|BARIUM SULPHATE||Radiographic contrast (oral)|Radio-opaque, non-absorbed compound outlining the GI tract.|Barium swallow, meal and enema studies|
+CLODRONATE|DISODIUM CLODRONATE|bisphosphonate|Bisphosphonate|Inhibits osteoclast bone resorption.|Hypercalcaemia of malignancy;Bone metastases|
+TERIPARATIDE|||PTH analogue (anabolic)|Intermittent PTH-receptor stimulation increases bone formation.|Severe osteoporosis|
+BOTULINUM TOXIN|BOTOX,ONABOTULINUMTOXINA,ABOBOTULINUMTOXINA||Neurotoxin|Blocks acetylcholine release at nerve endings.|Spasticity and dystonia;Chronic migraine;Hyperhidrosis;Overactive bladder;Cosmetic wrinkles|
+DOMIPHEN|DOMIPHEN BROMIDE||Quaternary ammonium antiseptic|Disrupts microbial membranes.|Sore throat lozenges;Mouth antisepsis|
+CLOPAMIDE||diuretic,thiazide,hypok|Thiazide-like diuretic|Inhibits Na-Cl co-transporter.|Hypertension (with pindolol);Oedema|
+RESERPINE|||Antihypertensive (monoamine depleter)|Depletes noradrenaline stores in nerve endings.|Hypertension (old combinations)|
+EXENATIDE||glp1,antidiabetic|GLP-1 receptor agonist|Stimulates glucose-dependent insulin release, slows gastric emptying.|Type 2 diabetes|
+PENTOXYVERINE|CARBETAPENTANE||Antitussive|Central antitussive with anticholinergic and local anaesthetic action.|Dry cough|
+ACALABRUTINIB|||BTK inhibitor|Irreversibly inhibits Bruton tyrosine kinase in B cells.|Chronic lymphocytic leukaemia;Mantle cell lymphoma|
+CLONIDINE|CLONIDINE HYDROCHLORIDE|cnsdep,brady|Central alpha-2 agonist|Stimulates central alpha-2 receptors, lowering sympathetic outflow.|Hypertension|ADHD;Opioid withdrawal;Menopausal flushing
+CEFPIROME||cephalosporin|Fourth-generation cephalosporin|Inhibits cell-wall synthesis.|Severe hospital infections|
+CO-DERGOCRINE|ERGOLOID MESYLATES,DIHYDROERGOTOXINE|ergot|Ergot alkaloids (nootropic)|Modulate dopaminergic and adrenergic receptors in the brain.|Cognitive decline in elderly|
+VARENICLINE|||Nicotinic partial agonist|Partial agonist at alpha4-beta2 nicotinic receptors, reducing craving and reward from smoking.|Smoking cessation|
+ZUCLOPENTHIXOL||antipsychotic,eps|Typical antipsychotic (thioxanthene)|D1/D2 antagonist.|Schizophrenia;Acute psychosis (acetate depot)|
+BENZTROPINE|BENZATROPINE,BENZTROPINE MESYLATE|anticholinergic|Antiparkinsonian (antimuscarinic)|Blocks central muscarinic receptors.|Drug-induced extrapyramidal symptoms;Parkinson's disease|
+ENTACAPONE|||COMT inhibitor|Inhibits peripheral breakdown of levodopa.|Parkinson's disease with end-of-dose wearing off (with levodopa)|
+CRISABOROLE|||Topical PDE4 inhibitor|Increases cAMP in skin cells, reducing inflammatory cytokines.|Mild to moderate atopic dermatitis|
+PORACTANT ALFA|SURFACTANT,PHOSPHOLIPID FRACTION FROM BOVINE LUNG,BERACTANT||Lung surfactant|Replaces surfactant, lowering alveolar surface tension.|Respiratory distress syndrome in premature babies|
+RAMUCIRUMAB|||Anti-VEGFR2 antibody|Blocks VEGF receptor 2.|Gastric cancer;Lung and colorectal cancer|
+VINBLASTINE|VINBLASTINE SULPHATE|myelotox|Vinca alkaloid|Inhibits microtubule assembly.|Hodgkin lymphoma;Testicular cancer|
+CRATAEGUS|HAWTHORN,CRATAGEUS (HAWTHORN) EXTRACT||Herbal (cardiac)|Flavonoids mildly improve coronary flow and contractility.|Mild heart failure symptoms (traditional);Palpitations|
+ASHWAGANDHA|ASHWAGANDHA ROOT EXTRACT,WITHANIA||Herbal adaptogen|Withanolides modulate stress hormones.|Stress and fatigue;Sleep support|
+SPIRULINA|||Algae supplement|Protein-rich blue-green algae with antioxidants.|Nutritional supplement|
+HIBISCUS|KARKADE||Herbal|Anthocyanins with mild blood-pressure-lowering and diuretic effects.|Supplements and teas|
+LECITHIN|SOY LECITHIN,PHOSPHATIDYLCHOLINE,ESSENTIAL PHOSPHOLIPIDS||Phospholipid supplement|Supplies phosphatidylcholine for cell membranes and liver cells.|Fatty liver support;Cholesterol supplements|
+L-THEANINE|THEANINE||Amino acid (calming)|Increases alpha brain waves and GABA.|Stress and sleep support|
+SOYA BEAN OIL|SOYBEAN OIL,SOYBEAN,SOYA||Lipid / emollient|Source of essential fatty acids; with avocado (ASU) slows cartilage breakdown.|Osteoarthritis (avocado-soybean unsaponifiables);IV lipid nutrition;Dry skin|
+AVOCADO|AVOCADO OIL,AVOCADO PERSEOSE,AVOCADO EXTRACT||Lipid / emollient|Avocado-soybean unsaponifiables reduce IL-1 in cartilage; oil moisturises skin.|Osteoarthritis (with soybean);Dry skin|
+SUNFLOWER OIL|SUNFLOWER OIL DISTILLATE||Emollient|Linoleic acid supports skin barrier.|Dry and atopic skin|
+UNDENATURED COLLAGEN|UNDENATURED COLLAGEN TYPE II,UC-II||Joint supplement|Oral tolerance to type II collagen reduces joint inflammation.|Joint health and osteoarthritis (supplement)|

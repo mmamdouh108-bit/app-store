@@ -1,0 +1,124 @@
+# Third batch: vitamins, supplements, herbals and cosmetic/skin-care actives (same format)
+VITAMIN C|VIT C,VIT.C,ASCORBIC ACID,SODIUM ASCORBATE,CALCIUM ASCORBATE||Vitamin (water-soluble)|Antioxidant; cofactor for collagen synthesis and enhances non-haem iron absorption. Topically brightens skin by inhibiting tyrosinase.|Vitamin C deficiency (scurvy);Immune support during colds;With iron to improve absorption;Skin brightening and anti-ageing (serums)|Methaemoglobinaemia (high-dose IV)
+VITAMIN E|VIT E,VIT.E,VIT. E,TOCOPHEROL,TOCOPHERYL ACETATE,ALPHA TOCOPHEROL,DL-ALPHA TOCOPHERYL||Vitamin (fat-soluble antioxidant)|Lipid antioxidant protecting cell membranes from free radicals; moisturises and protects skin topically.|Vitamin E deficiency;Antioxidant supplement;Dry skin and scars (topical);Fertility support (with other antioxidants)|Fatty liver (NASH, non-diabetic);Premenstrual and breast pain
+VITAMIN B6|VIT B6,VIT.B6,PYRIDOXINE,PYRIDOXINE HCL,PYRIDOXINE HCL(VITAMIN B6),B6||Vitamin B6|Coenzyme (pyridoxal phosphate) for amino acid metabolism and neurotransmitter synthesis.|B6 deficiency;Nausea of pregnancy (with doxylamine);Isoniazid neuropathy prevention;Peripheral neuropathy (B-complex)|Premenstrual syndrome
+VITAMIN B1|THIAMINE,THIAMINE HCL,THIAMINE HYDROCHLORIDE,B1||Vitamin B1|Coenzyme for carbohydrate metabolism (pyruvate dehydrogenase, transketolase).|Thiamine deficiency (beriberi);Alcoholism and Wernicke encephalopathy;Peripheral neuropathy (B-complex)|
+VITAMIN K1|PHYTOMENADIONE,PHYTONADIONE,VITAMIN K||Vitamin K|Cofactor for activation of clotting factors II, VII, IX and X.|Vitamin K deficiency bleeding in newborns (prophylaxis);Reversal of warfarin over-anticoagulation;Bleeding from vitamin K deficiency|
+BIOTIN|VITAMIN H,VITAMIN B7||Vitamin B7|Coenzyme for carboxylase enzymes in fat and carbohydrate metabolism; needed for keratin.|Hair loss and brittle nails (supplement);Biotin deficiency|Note: high doses interfere with thyroid and troponin lab tests
+NIACINAMIDE|NICOTINAMIDE||Vitamin B3 (amide form)|Supports skin barrier lipids, reduces pigment transfer and sebum; no flushing.|Acne and oily skin (topical);Hyperpigmentation;Rosacea;Pellagra|Skin cancer prevention (oral, high-risk patients)
+PANTHENOL|D-PANTHENOL,DEXPANTHENOL,DEXAPANTHENOL,PROVITAMIN B5||Provitamin B5 (skin and mucosa healing)|Converted to pantothenic acid, supporting epithelial repair and moisture retention.|Minor wounds and burns;Nappy rash;Dry or cracked skin and nipples;Dry nose (nasal spray);Hair care|
+ZINC OXIDE|||Skin protectant / astringent|Forms a protective barrier, mildly astringent and antiseptic; physical sunscreen.|Nappy rash;Minor skin irritation;Sun protection (mineral filter);Haemorrhoid creams|
+ZINC PYRITHIONE|||Antifungal / anti-dandruff|Inhibits Malassezia yeast and bacteria on the scalp.|Dandruff;Seborrhoeic dermatitis|
+TITANIUM DIOXIDE|||Physical (mineral) sunscreen|Reflects and scatters UVA and UVB rays.|Sun protection|
+UV FILTER|AVOBENZONE,OXYBENZONE,OCTOCRYLENE,OCTINOXATE,ETHYLHEXYL METHOXYCINNAMATE,SUN PROTECTION FORMULA||Chemical sunscreen filter|Absorbs UV radiation and releases it as heat.|Sun protection;Prevention of sunburn, photo-ageing and melasma worsening|
+HYALURONIC ACID|HYALURONAN,HYALURONAN SODIUM SALT,INTRA-ARTICULAR HYALURONIC ACID,SODIUM HYALURONATE,HYALURONATE,HYALURONIC ACID SODIUM SALT,HYDRANATE||Humectant / viscoelastic|Holds large amounts of water; lubricates joints and the eye surface; supports wound healing.|Dry eye (eye drops);Knee osteoarthritis (injection);Skin hydration and fillers;Dry nose and vaginal dryness;Wound healing|
+GLYCERIN|GLYCERINE,GLYCEROL||Humectant / osmotic laxative|Draws water into the skin; rectally draws water into the bowel and stimulates evacuation.|Constipation (suppositories);Dry skin;Sore throat and cough syrups (soothing)|
+ALLANTOIN|||Skin soothing and healing agent|Promotes cell proliferation and softens keratin.|Minor wounds and scars;Nappy rash;Dry skin|
+DIMETHICONE|CYCLOPENTASILOXANE,CYCLOMETHICONE,SILICONE||Silicone skin protectant|Forms a breathable water-repellent film; in lice lotions suffocates lice.|Barrier creams (nappy rash);Scar gels;Head lice (lotion);Hair serums|
+OLIVE OIL|||Emollient oil|Softens skin and ear wax.|Ear wax softening;Dry skin;Baby massage|
+ALMOND OIL|SWEET ALMOND OIL||Emollient oil|Softens skin and ear wax.|Ear wax softening;Dry skin;Massage|
+JOJOBA OIL|JOJOBA||Emollient (liquid wax)|Mimics skin sebum, moisturising without clogging pores.|Dry skin and hair;Nappy rash creams|
+ARGAN OIL|||Emollient oil|Rich in fatty acids and vitamin E; moisturises skin and hair.|Dry and damaged hair;Dry skin|
+CASTOR OIL|||Emollient / stimulant laxative|Ricinoleic acid stimulates the gut; topically moisturises hair and lashes.|Hair and lash care;Dry skin|Occasional constipation (oral, rarely used)
+COCONUT OIL|||Emollient oil|Moisturises skin and hair.|Dry skin;Hair care|
+WHEAT GERM OIL|||Emollient oil (vitamin E rich)|Moisturises and protects skin.|Dry skin;Stretch marks and scars|
+SHEA BUTTER|||Emollient|Rich fatty acids restore skin barrier.|Dry skin;Cracked heels and lips;Stretch marks|
+LANOLIN|||Emollient (wool fat)|Occlusive moisturiser that reduces water loss.|Cracked nipples;Dry skin and lips|
+BEESWAX|BEES WAX||Ointment base|Thickens ointments and forms a protective layer.|Ointment and balm base|
+PARAFFIN|PARAFFIN OIL,LIQUID PARAFFIN,SOFT PARAFFIN,PETROLATUM,MINERAL OIL||Emollient / lubricant laxative|Occludes skin to prevent water loss; orally lubricates stool.|Dry skin and eczema;Ear wax softening;Constipation (oral, short term)|
+HONEY|MANUKA HONEY||Natural wound healer / demulcent|Antibacterial (hydrogen peroxide, high sugar), soothing and supports wound healing.|Cough in children over 1 year;Wounds and burns (medical grade);Sore throat|
+PROPOLIS|BEE PROPOLIS,PROPOLIS EXTRACT||Bee product (antimicrobial)|Resinous mixture with flavonoids having antimicrobial, anti-inflammatory and healing effects.|Sore throat and mouth ulcers;Cough syrups;Wound and skin care;Immune support|Cold sores
+ROYAL JELLY|||Bee product (tonic)|Rich in proteins, vitamins and fatty acids; traditional tonic.|General tonic and fatigue;Menopausal symptoms (supplement)|
+BEE POLLEN|||Bee product (nutritional supplement)|Source of proteins, vitamins and antioxidants.|Nutritional supplement;Tonic|
+COLLAGEN|HYDROLYZED COLLAGEN,COLLAGEN HYDROLYSATE,HYDROLYZED MARINE COLLAGEN,MARINE COLLAGEN,GELATIN||Protein supplement / skin active|Collagen peptides supply glycine and proline and may stimulate fibroblasts and chondrocytes.|Joint health (osteoarthritis supplement);Skin elasticity and anti-ageing;Hair and nails|
+KERATIN|HYDROLYZED KERATIN||Hair-care protein|Fills gaps in the damaged hair cuticle, smoothing and strengthening hair.|Damaged or frizzy hair;Brittle nails|
+KOJIC ACID|||Skin-lightening agent|Chelates copper in tyrosinase, reducing melanin formation.|Melasma and dark spots;Uneven skin tone|
+ARBUTIN|ALPHA ARBUTIN||Skin-lightening agent|Releases hydroquinone slowly; inhibits tyrosinase.|Dark spots and melasma;Skin brightening|
+GLYCOLIC ACID|ALPHA HYDROXY ACID,AHA||Alpha hydroxy acid (exfoliant)|Loosens bonds between dead skin cells, speeding renewal.|Acne and marks;Hyperpigmentation;Fine lines;Rough skin|
+LACTIC ACID|||Alpha hydroxy acid / pH regulator|Exfoliates and moisturises skin; in intimate washes keeps vaginal pH acidic.|Dry rough skin;Intimate hygiene and bacterial vaginosis prevention;Warts (with salicylic acid)|
+CERAMIDE|CERAMIDES||Skin barrier lipid|Replaces natural lipids in the outer skin layer, reducing water loss.|Atopic and dry skin;Barrier repair|
+CENTELLA|CENTELLA ASIATICA,GOTU KOLA,MADECASSOSIDE||Herbal skin healer|Triterpenes stimulate collagen and reduce inflammation.|Scars and stretch marks;Wound healing;Sensitive skin;Venous insufficiency (oral)|
+SODIUM CHLORIDE|SALINE,NORMAL SALINE,SEA WATER,ISOTONIC SEAWATER,ISOTONIC SEA WATER,HYPERTONIC SEAWATER,HYPERTONIC SALINE,SEAWATER||Saline / electrolyte|Restores fluid and sodium; isotonic or hypertonic saline rinses clear mucus from the nose.|Dehydration and fluid replacement (IV);Nasal congestion and rinsing;Dry nose;Wound and eye irrigation|
+GLUCOSE|DEXTROSE,GLUCOSE (DEXTROSE)||Carbohydrate / energy source|Rapidly absorbed sugar supplying energy; IV solutions also supply water.|Hypoglycaemia;IV fluid and calories;Sore-throat lozenges and syrups (base)|
+SODIUM BICARBONATE|SODIUM BICARBONTE,BICARBONATE||Alkalinising agent / antacid|Neutralises acid in the stomach, blood or urine.|Heartburn (short-term);Metabolic acidosis;Urine alkalinisation;Ear wax softening (drops)|
+ORAL REHYDRATION SALTS|ORS,ELECTROLYTES,ORAL REHYDRATION||Electrolyte replacement|Glucose-sodium co-transport drives water absorption in the gut.|Dehydration from diarrhoea and vomiting|
+CALAMINE|||Soothing antipruritic|Zinc and iron oxides with mild astringent and cooling effect.|Itching (chickenpox, insect bites, sunburn);Mild skin irritation|
+LACTOFERRIN|||Iron-binding milk protein|Binds iron, improving absorption with less GI upset; antimicrobial and immunomodulatory.|Iron deficiency anaemia (esp. pregnancy and children);Immune support|
+L-CARNITINE|CARNITINE,LEVOCARNITINE,ACETYL L-CARNITINE||Amino acid derivative|Transports long-chain fatty acids into mitochondria for energy.|Carnitine deficiency (dialysis, valproate);Fatigue and sports supplements;Male infertility (sperm motility)|
+L-ARGININE|ARGININE||Amino acid (NO precursor)|Precursor of nitric oxide, a vasodilator.|Erectile function support;Exercise supplement;Male fertility|
+AMINO ACIDS|KETOANALOGUES,L-LYSINE,L-HISTIDINE,L-LEUCINE,L-TRYPTOPHAN,L-TYROSINE,L-PHENYLALANINE,L-VALINE,L-THREONINE,L-ISOLEUCINE,L-METHIONINE,GLYCINE||Amino acids / keto-analogues|Essential amino acids or their keto-analogues provide protein building blocks with less nitrogen load.|Chronic kidney disease on low-protein diet (keto-analogues);Parenteral nutrition;Protein supplement|
+CHROMIUM|CHROMIUM PICOLINATE||Trace element|Enhances insulin action.|Supplement for blood sugar control and sugar cravings|
+SELENIUM|||Trace element (antioxidant)|Component of glutathione peroxidase and thyroid enzymes.|Antioxidant supplement;Hashimoto's thyroiditis (supplement);Male fertility|
+OMEGA 3|OMEGA3,OMEGA FISH OIL,SHARK LIVER OIL,FLAXSEED OIL,ICOSAPENT ETHYL,FISH OIL,COD LIVER OIL,DHA,EPA,OMEGA-3,OMEGA 3 FATTY ACIDS||Omega-3 fatty acids|EPA and DHA lower triglycerides and have anti-inflammatory effects; DHA supports brain and eye development.|High triglycerides;Heart health supplement;Pregnancy and child brain development;Dry eye|
+EVENING PRIMROSE OIL|||Omega-6 oil (GLA)|Gamma-linolenic acid is converted to anti-inflammatory prostaglandins.|Breast pain (mastalgia);Premenstrual symptoms;Eczema and dry skin|
+GINSENG|PANAX GINSENG,KOREAN GINSENG||Herbal tonic (adaptogen)|Ginsenosides modulate stress response and energy metabolism.|Fatigue and low energy;Concentration (tonic)|Erectile dysfunction (supplement)
+GINKGO BILOBA|GINKGO,GINKO BILOBA,GINKGO BILOBA EXT,GINKO BILOBA EXTRACT,GINKGO BILOBA EXTRACT|antiplatelet|Herbal (cerebral circulation)|Flavonoids and terpenoids improve microcirculation and inhibit platelet-activating factor.|Memory and concentration complaints;Tinnitus and vertigo;Intermittent claudication|
+GINGER|GINGER ROOT EXTRACT,GINGER EXTRACT,GINGER OIL||Herbal (antiemetic, carminative)|Gingerols act on 5-HT3 receptors and the gut, reducing nausea; mild anti-inflammatory.|Nausea of pregnancy and motion sickness;Indigestion and bloating;Joint pain (supplement)|
+FENNEL|FENNEL OIL,FENNEL SEEDS,FOENICULUM||Herbal carminative|Anethole relaxes gut smooth muscle and expels gas.|Infant colic and bloating;Indigestion;Cough (expectorant)|Increasing breast milk (traditional)
+ANISE|ANISE OIL,ANETHOL,ANETHOLE,ANISEED||Herbal carminative / expectorant|Anethole relaxes the gut and loosens bronchial mucus.|Bloating and colic;Cough (syrups)|
+CARAWAY|CARAWAY OIL||Herbal carminative|Volatile oils relax gut muscle.|Bloating and colic;Indigestion|
+DILL|DILL OIL,TERPENELESS DILL SEED OIL||Herbal carminative|Volatile oils relieve gut spasm and gas.|Infant colic (gripe water);Bloating|
+PEPPERMINT|PEPPERMINT OIL,MINT,MENTHA||Herbal antispasmodic|Menthol relaxes gut smooth muscle (calcium-channel blockade).|Irritable bowel syndrome (enteric-coated oil);Indigestion and bloating;Tension headache (topical);Nasal congestion|
+CHAMOMILE|CHAMOMILE EXTRACT,CHAMOMILE OIL,MATRICARIA||Herbal (calming, anti-inflammatory)|Apigenin and bisabolol soothe inflamed skin and mucosa and mildly calm the gut and nerves.|Skin and vaginal irritation (washes, creams);Infant colic;Mild insomnia and anxiety (tea);Mouth inflammation|
+TEA TREE OIL|MELALEUCA,MELALEUCA ALTERNIFOLIA LEAF OIL||Herbal antiseptic|Terpinen-4-ol disrupts bacterial and fungal membranes.|Mild acne;Dandruff;Fungal skin infections;Lice (combinations)|
+EUCALYPTUS|EUCALYPTUS OIL,EUCALYPTOL,CINEOL,CINEOLE,1-8 CINEOLE||Herbal decongestant / expectorant|Cineole thins mucus and has a cooling, decongestant feel.|Nasal and chest congestion (rubs, inhalation);Cough;Sore throat lozenges;Muscle pain rubs|
+THYME|THYME OIL,THYME EXTRACT,THYME FLUID EXTRACT,THYME LEAVES,THYMOL||Herbal antitussive / antiseptic|Thymol and carvacrol relax bronchial muscle and are antiseptic.|Cough and bronchitis (syrups);Mouthwashes and gum care;Sore throat|
+CLOVE|CLOVE OIL,EUGENOL||Herbal analgesic / antiseptic|Eugenol numbs nerves and is antiseptic.|Toothache (temporary);Mouthwashes;Muscle pain rubs|
+LIQUORICE|LICORICE,LIQUORICE EXTRACT,LICORICE EXTRACT,LIQUORICE EXT,GLYCYRRHIZA|hypok_mild|Herbal (demulcent, anti-inflammatory)|Glycyrrhizin soothes mucosa and has steroid-like effects (can raise blood pressure and lower potassium).|Cough and sore throat;Dyspepsia and gastritis;Skin brightening (topical extract)|
+NIGELLA SATIVA|BLACK SEED,BLACK SEED OIL,HABBET EL BARAKA||Herbal supplement|Thymoquinone has antioxidant and anti-inflammatory effects.|General supplement;Hair care (oil);Cough (traditional)|
+GREEN TEA|GREEN TEA EXTRACT,GREEN TEA EXT,CAMELLIA SINENSIS||Herbal antioxidant|Catechins (EGCG) are antioxidant; caffeine mildly stimulates metabolism.|Weight-loss supplements;Antioxidant skin care|
+TURMERIC|CURCUMIN,CURCUMA||Herbal anti-inflammatory|Curcumin inhibits NF-kB and COX-2.|Joint pain and osteoarthritis (supplement);Dyspepsia|
+CRANBERRY|CRANBERRY EXTRACT||Herbal urinary supplement|Proanthocyanidins prevent E. coli adhering to the bladder wall.|Prevention of recurrent urinary tract infections|
+D-MANNOSE|MANNOSE||Sugar (urinary supplement)|Binds E. coli adhesins so bacteria are washed out with urine.|Prevention of recurrent urinary tract infections|
+ECHINACEA|ECHINACEA PURPUREA,ECHINACEA PURPUREA EXTRACT,ECHINACEA DRY EXTRACT||Herbal immunostimulant|Stimulates innate immune cells.|Common cold (shortening duration);Immune support|
+PELARGONIUM|PELARGONIUM SIDOIDES,PELARGONIUM ROOT DRY EXTRACT,UMCKALOABO||Herbal (respiratory)|Antiviral and antibacterial effects with increased ciliary clearance.|Acute bronchitis;Common cold and sinusitis|
+PRIMULA|PRIMULA ROOT,PRIMULA ROOT FLUID EXTRACT,PRIMROSE ROOT||Herbal expectorant|Saponins stimulate bronchial secretion.|Productive cough;Bronchitis|
+TILIA|TILIA FLOWER,LINDEN||Herbal (diaphoretic, calming)|Flavonoids and mucilage soothe and promote sweating.|Colds and fever (traditional);Mild anxiety|
+GUAVA LEAVES|GUAVA LEAVES EXTRACT,GUAVA||Herbal (cough, antidiarrhoeal)|Tannins and flavonoids with astringent and antitussive effect.|Cough (syrups);Diarrhoea (traditional)|
+MARSHMALLOW|ALTHAEA,MARSHMALLOW ROOT||Herbal demulcent|Mucilage coats and soothes irritated mucosa.|Dry cough;Sore throat|
+SAW PALMETTO|SAW PALMETTO OIL,SERENOA REPENS||Herbal (prostate)|Inhibits 5-alpha-reductase and has anti-inflammatory effects on the prostate.|Mild benign prostatic hyperplasia symptoms;Hair loss (supplement)|
+PYGEUM|PYGEUM AFRICANUM,PYGEUM AFRICANUM EXTRACT||Herbal (prostate)|Phytosterols reduce prostate inflammation.|Mild benign prostatic hyperplasia symptoms|
+PUMPKIN SEED|PUMPKIN SEED OIL,CUCURBITA||Herbal (prostate, bladder)|Phytosterols and fatty acids support bladder and prostate.|Benign prostatic hyperplasia symptoms;Overactive bladder (supplement);Hair care|
+BETA-SITOSTEROL|SITOSTEROL,PHYTOSTEROLS||Plant sterol|Reduces cholesterol absorption; anti-inflammatory on prostate and skin.|Benign prostatic hyperplasia;Burns and wounds (moist ointment);High cholesterol (supplement)|
+BLACK COHOSH|CIMICIFUGA,CIMICIFUGA RACEMOSA,CIMICIFUGA RACEMOSA(BLACK COHOSH)|hepatotox_mild|Herbal (menopause)|Serotonergic and selective oestrogen-modulating effects.|Menopausal hot flushes|
+TRIBULUS|TRIBULUS TERRESTRIS,TRIBULUS TERRESTRIS EXTRACT||Herbal (libido)|Saponins traditionally used to support libido.|Libido and male fertility support|
+GARLIC|GARLIC OIL,ALLIUM SATIVUM|antiplatelet|Herbal (cardiovascular)|Allicin has mild antiplatelet, lipid-lowering and antimicrobial effects.|Cholesterol and blood pressure (supplement);Immune support|
+DANDELION|TARAXACUM||Herbal (diuretic, digestive)|Bitter compounds stimulate bile; mild diuretic.|Dyspepsia;Water retention (traditional)|
+ROSEMARY|ROSEMARY OIL,ROSMARINUS||Herbal (hair, circulation)|Volatile oil improves local circulation.|Hair loss and hair care (oil);Muscle pain rubs|
+LAVENDER|LAVENDER OIL,LAVANDULA,LAVANDULA ANGUSTIFOLIA OIL||Herbal (calming)|Linalool has calming and mild antiseptic effects.|Anxiety and sleep (aromatherapy, oral capsules);Skin soothing|
+CALENDULA|CALENDULA EXTRACT,MARIGOLD||Herbal skin healer|Flavonoids and triterpenes reduce inflammation and promote granulation.|Minor wounds, burns and nappy rash;Skin irritation;Radiation dermatitis|
+FENUGREEK|TRIGONELLA,HELBA||Herbal (galactagogue, metabolic)|Saponins and fibre; traditionally increase breast milk; may lower blood sugar.|Increasing breast milk (traditional);Blood sugar support|
+UVA URSI|BEARBERRY||Herbal urinary antiseptic|Arbutin converts to hydroquinone in alkaline urine.|Mild urinary tract infection (short-term, traditional)|
+METHYL SULPHONYL METHANE|MSM,METHYLSULFONYLMETHANE||Sulfur supplement|Source of sulfur for connective tissue; anti-inflammatory.|Joint pain (with glucosamine);Hair and nails|
+GLUTATHIONE|L-GLUTATHIONE||Antioxidant tripeptide|Major cellular antioxidant; shifts melanin toward lighter pheomelanin.|Antioxidant supplement;Skin whitening (supplement)|
+ALPHA LIPOIC ACID|THIOCTIC ACID,THIOCTIC ACID(ALPHA LIPOIC ACID),LIPOIC ACID||Antioxidant (neuropathy)|Regenerates antioxidants and improves nerve blood flow and glucose uptake.|Diabetic peripheral neuropathy|Burning mouth syndrome
+L-METHYLFOLATE|METHYL FOLATE,LEVOMEFOLIC ACID,L-METHYLFOLATE(LEVOMEFOLIC ACID),METHYLFOLATE,5-MTHF||Active folate|Active form of folic acid not needing MTHFR conversion.|Pregnancy and pre-conception folate;Folate deficiency;Adjunct in depression|
+INOSITOL|MYO-INOSITOL,D-CHIRO-INOSITOL||Vitamin-like supplement|Insulin second messenger improving insulin sensitivity and ovarian function.|Polycystic ovary syndrome;Female fertility support|
+CHOLINE|CHOLINE BITARTRATE||Nutrient|Precursor of acetylcholine and phospholipids; supports liver fat export.|Pregnancy supplements;Fatty liver support|
+COLOSTRUM|BOVINE COLOSTRUM,HIGH CONCENTRATION BOVINE COLOSTRUM||Immune supplement|Contains immunoglobulins, lactoferrin and growth factors.|Immune support;Recurrent infections in children (supplement)|
+LYSOZYME|||Antibacterial enzyme|Breaks bacterial cell walls; mucolytic.|Sore throat lozenges;Mouth infections|
+CHITOSAN|||Fat binder (supplement)|Binds dietary fat in the gut.|Weight-loss supplements;Wound dressings|
+GARCINIA|GARCINIA CAMBOGIA||Herbal (weight loss)|Hydroxycitric acid may reduce fat synthesis and appetite.|Weight-loss supplements|
+GREEN COFFEE|GREEN COFFEE BEAN||Herbal (weight loss)|Chlorogenic acid may reduce glucose absorption.|Weight-loss supplements|
+AGAR|||Bulk-forming fibre|Absorbs water and adds bulk to stool.|Constipation;Weight-control products|
+PECTIN|||Soluble fibre|Forms a gel that absorbs water.|Diarrhoea (with kaolin);Cholesterol support|
+SUCRALOSE|SACCHARIN,ASPARTAME,STEVIA,STEVIOL||Artificial sweetener|Intensely sweet, non-caloric.|Sugar substitute for diabetes and weight control|
+MALTODEXTRIN|||Carbohydrate (nutrition)|Easily digested glucose polymer.|Energy supplements;Infant formula base|
+INFANT FORMULA|MILK FORMULA,MILK FORMULA STAGE 1,MILK FORMULA STAGE 2,MILK FORMULA STAGE 3,SKIMMED MILK,MILK||Infant / special nutrition|Breast-milk substitute supplying protein, fat, carbohydrate, vitamins and minerals.|Infant feeding when breastfeeding is not possible;Special formulas (anti-reflux, lactose-free, premature)|
+WHEY PROTEIN|PROTEIN||Protein supplement|High-quality, fast-absorbed milk protein.|Muscle building and recovery;Protein supplementation in illness|
+MEDIUM CHAIN TRIGLYCERIDES|MCT,TRIGLYCERIDE,TRIGLYCERIDES||Lipid supplement|Fats absorbed directly to the liver without bile.|Malabsorption;Ketogenic diets;Nutrition support|
+MULTIVITAMIN|VITAMIN B COMPLEX,VITAMIN,MULTIVITAMINS,VITAMINS,MINERALS,MULTI VITAMINS||Multivitamin / mineral supplement|Combination of vitamins and minerals to correct or prevent deficiencies.|Nutritional deficiency;Pregnancy, illness recovery and elderly;Fatigue (if deficient)|
+GRAPE SEED|GRAPE SEED EXTRACT||Herbal antioxidant|Proanthocyanidins strengthen capillaries.|Venous insufficiency;Antioxidant supplement|
+QUERCETIN|||Flavonoid antioxidant|Antioxidant and mast-cell stabilising flavonoid.|Antioxidant and allergy supplement|
+CINNAMON|CINNAMON OIL||Herbal (warming, metabolic)|Volatile oil warms skin; may modestly improve insulin sensitivity.|Muscle pain rubs;Blood sugar supplements|
+BLACK PEPPER|PIPERINE,BIOPERINE||Herbal (absorption enhancer)|Piperine increases absorption of curcumin and other nutrients.|Added to supplements to improve absorption|
+ROSEHIP|ROSE HIP,ROSEHIP EXTRACT,ROSEHIP OIL||Herbal (vitamin C, skin)|Rich in vitamin C and fatty acids.|Joint pain (supplement);Scars and dry skin (oil)|
+PARSLEY|||Herbal (diuretic)|Mild diuretic.|Water retention (traditional)|
+CHICORY|INULIN||Prebiotic fibre|Inulin feeds beneficial gut bacteria.|Constipation and gut health|
+LEMON|LEMON EX,LEMON EXTRACT,LEMON OIL||Flavour / vitamin C source|Flavouring with mild vitamin C.|Sore throat and cold remedies (flavour)|
+MULBERRY|MULBERRY EXT,MULBERRY EXTRACT||Herbal (skin, blood sugar)|Inhibits tyrosinase (skin) and alpha-glucosidase (oral).|Skin brightening;Blood sugar support|
+PURIFIED WATER|AQUA,WATER,WATER FOR INJECTION||Solvent|Sterile or purified water used to dissolve or dilute medicines.|Reconstituting injections and solutions|
+HAEMODIALYSIS SOLUTION|DIALYSIS SOLUTION,PERITONEAL DIALYSIS||Dialysis fluid|Electrolyte and buffer solution allowing removal of toxins and excess water across a membrane.|Haemodialysis;Peritoneal dialysis|
+SORBITOL|||Osmotic laxative / sweetener|Poorly absorbed sugar alcohol that draws water into the bowel.|Constipation;Sugar-free syrups|
+CARBOMER|CARBOPOL||Gel-forming polymer|Forms a viscous gel that coats and lubricates.|Dry eye gels;Lubricant gels|
+ALOE VERA|ALOE,ALOEVERA,ALEO VERA,ALOE VERA EXTRACT,ALOE BARBADENSIS,ALOE BARBADENSIS EXTRACT,ALOE VERA GEL||Herbal skin soother|Polysaccharides hydrate and soothe skin and promote healing; anti-inflammatory.|Sunburn and minor burns;Dry and irritated skin;Wound healing;Hair care|

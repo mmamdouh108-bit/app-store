@@ -1,0 +1,22 @@
+{
+"_about": "Reference figures: ADA Standards of Care (glucose, HbA1c, eAG = 28.7 x A1c - 46.7), ESC/ACC blood pressure categories, average reductions from meta-analyses (Law 2009 BMJ, Ettehad 2016 Lancet, Sherifali 2010 and class reviews). Averages for a population, not a prediction for one patient.",
+"dm": [
+ {"n":"ميتفورمين","en":"Metformin","a1c":[1,1.5],"hypo":"قليل","wt":"ثابت أو بينزل شوية","k":["METFORMIN"],"note":"أول اختيار في أغلب الحالات."},
+ {"n":"سلفونيل يوريا","en":"Sulfonylureas","a1c":[1,1.5],"hypo":"عالي","wt":"بيزيد","k":["GLIMEPIRIDE","GLICLAZIDE","GLIBENCLAMIDE"],"note":"رخيص وقوي، بس خطر هبوط السكر خصوصاً عند كبار السن."},
+ {"n":"مثبطات DPP-4 (جلبتين)","en":"DPP-4 inhibitors","a1c":[0.5,0.8],"hypo":"قليل","wt":"ثابت","k":["SITAGLIPTIN","VILDAGLIPTIN","LINAGLIPTIN","ALOGLIPTIN","SAXAGLIPTIN"],"note":"أمان عالي ومفعول متوسط."},
+ {"n":"مثبطات SGLT2 (جليفلوزين)","en":"SGLT2 inhibitors","a1c":[0.5,1],"hypo":"قليل","wt":"بينزل","k":["EMPAGLIFLOZIN","DAPAGLIFLOZIN","CANAGLIFLOZIN"],"note":"بيحمي القلب والكلى."},
+ {"n":"بيوجليتازون","en":"Pioglitazone","a1c":[0.5,1.4],"hypo":"قليل","wt":"بيزيد","k":["PIOGLITAZONE"],"note":"ممنوع مع هبوط القلب."},
+ {"n":"ريباجلينيد","en":"Repaglinide","a1c":[0.5,1.5],"hypo":"متوسط","wt":"بيزيد شوية","k":["REPAGLINIDE"],"note":"قبل الوجبات."},
+ {"n":"حقن GLP-1","en":"GLP-1 receptor agonists","a1c":[1,1.8],"hypo":"قليل","wt":"بينزل كتير","k":["SEMAGLUTIDE","LIRAGLUTIDE","DULAGLUTIDE"],"note":"بيحمي القلب ويخسس."},
+ {"n":"تيرزيباتايد","en":"Tirzepatide","a1c":[1.8,2.4],"hypo":"قليل","wt":"بينزل كتير جداً","k":["TIRZEPATIDE"],"note":"أقوى مفعول بين الأقراص والحقن غير الإنسولين."},
+ {"n":"إنسولين","en":"Insulin","a1c":[1.5,3.5],"hypo":"عالي","wt":"بيزيد","k":["INSULIN"],"note":"مفيش حد أقصى للمفعول؛ الجرعة بيحددها الدكتور حسب القراءات."}
+],
+"bp": [
+ {"n":"مثبطات ACE (بريل)","en":"ACE inhibitors","sbp":[8,10],"dbp":[4,5],"k":["RAMIPRIL","PERINDOPRIL","ENALAPRIL","LISINOPRIL","CAPTOPRIL"],"note":"ممنوعة في الحمل. ممكن تعمل كحة ناشفة."},
+ {"n":"ARBs (سارتان)","en":"Angiotensin receptor blockers","sbp":[8,10],"dbp":[4,6],"k":["VALSARTAN","LOSARTAN","CANDESARTAN","IRBESARTAN","OLMESARTAN","TELMISARTAN"],"note":"ممنوعة في الحمل. مش بتعمل كحة."},
+ {"n":"حاصرات الكالسيوم","en":"Calcium channel blockers","sbp":[9,11],"dbp":[5,6],"k":["AMLODIPINE","NIFEDIPINE","FELODIPINE"],"note":"ممكن تعمل ورم في الرجلين."},
+ {"n":"مدرات الثيازيد","en":"Thiazide diuretics","sbp":[8,10],"dbp":[4,5],"k":["HYDROCHLOROTHIAZIDE","INDAPAMIDE","CHLORTHALIDONE"],"note":"رخيصة وفعالة، بتقلل البوتاسيوم."},
+ {"n":"حاصرات بيتا (لول)","en":"Beta blockers","sbp":[8,9],"dbp":[5,6],"k":["BISOPROLOL","NEBIVOLOL","ATENOLOL","CARVEDILOL","METOPROLOL"],"note":"مناسبة لو فيه مرض قلب أو سرعة نبض."}
+],
+"bpLife": [["تقليل الملح","5"],["نزول الوزن","~1 لكل كيلو"],["أكل DASH (خضار وفاكهة وقليل دهون)","8 – 11"],["رياضة منتظمة","5 – 8"],["تقليل الكحول/التدخين","3 – 4"]]
+}

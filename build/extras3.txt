@@ -1,0 +1,271 @@
+# KEY | pregnancy | breastfeeding | food | advice — batch 3 (supplements, herbals, skin care, rest)
+VITAMIN C|s|s|n|متزدش عن 1 جرام يومياً بانتظام (حصوات). الفوار فيه صوديوم، فبحذر مع الضغط.
+VITAMIN E|s|s|a|بعد أكل فيه دهون. الجرعات العالية بحذر مع مسيلات الدم.
+VITAMIN B6|s|s|n|متزدش عن 100 مجم يومياً لفترات طويلة (تنميل).
+VITAMIN B1|s|s|n|—
+VITAMIN K1|s|s|n|—
+BIOTIN|s|s|n|يوقفه 3 أيام قبل تحاليل الغدة أو القلب (بيلخبط النتايج).
+NIACINAMIDE|s|s|-|مناسب للبشرة الحساسة ويتحط مع أي منتج تاني.
+PANTHENOL|s|s|-|آمن للرضع والحلمات (مش محتاج يتشال قبل الرضاعة).
+ZINC OXIDE|s|s|-|طبقة سميكة على الجلد بعد تنضيفه وتنشيفه.
+ZINC PYRITHIONE|s|s|-|يسيب الشامبو على الفروة 3–5 دقايق.
+TITANIUM DIOXIDE|s|s|-|—
+UV FILTER|s|s|-|يتجدد كل ساعتين وبعد العوم.
+HYALURONIC ACID|s|s|-|الحقن عند الدكتور. القطرة آمنة مع العدسات غالباً.
+GLYCERIN|s|s|-|اللبوس للإمساك: مفعوله خلال 15–30 دقيقة.
+ALLANTOIN|s|s|-|—
+DIMETHICONE|s|s|-|—
+OLIVE OIL|s|s|-|للودن: نقطتين 3 مرات يومياً 3–5 أيام قبل الغسيل.
+ALMOND OIL|s|s|-|بحذر لو فيه حساسية مكسرات.
+JOJOBA OIL|s|s|-|—
+ARGAN OIL|s|s|-|—
+CASTOR OIL|x:ممكن يعمل انقباضات|c|-|للاستخدام الخارجي (شعر ورموش).
+COCONUT OIL|s|s|-|—
+WHEAT GERM OIL|s|s|-|بحذر مع حساسية القمح.
+SHEA BUTTER|s|s|-|—
+LANOLIN|s|s|-|للحلمات المشققة، ومش محتاج يتشال قبل الرضاعة.
+BEESWAX|s|s|-|—
+PARAFFIN|s|s|n|الشرب منه مدة قصيرة بس وبعيد عن النوم (خطر الشفط للرئة).
+HONEY|s|s|n|ممنوع للأطفال تحت سنة (تسمم البوتشيولزم). سكر، فبحذر لمرضى السكر.
+PROPOLIS|c|c|n|بحذر لو فيه حساسية من منتجات النحل.
+ROYAL JELLY|c|c|n|ممنوع مع الربو وحساسية النحل.
+BEE POLLEN|c|c|n|ممكن يعمل حساسية.
+COLLAGEN|s|s|b|على معدة فاضية أو قبل النوم. النتيجة بعد 2–3 شهور.
+KERATIN|s|s|-|—
+KOJIC ACID|c|s|-|بالليل ومعاه واقي شمس الصبح.
+ARBUTIN|s|s|-|مرتين يومياً ومعاه واقي شمس.
+GLYCOLIC ACID|c|s|-|بالليل، ويبدأ بتركيز قليل. واقي شمس ضروري.
+LACTIC ACID|s|s|-|—
+CERAMIDE|s|s|-|—
+CENTELLA|s|s|-|—
+SODIUM CHLORIDE|s|s|-|محلول الأنف آمن للرضع. للرضيع: 2–3 نقط وبعدها شفاط الأنف.
+GLUCOSE|s|s|n|لهبوط السكر: 15 جرام وقياس بعد ربع ساعة.
+SODIUM BICARBONATE|c|s|n|مؤقت بس. بحذر مع الضغط والقلب (فيه صوديوم).
+ORAL REHYDRATION SALTS|s|s|n|كيس على الكمية المظبوطة من الميّة بالظبط. يتشرب بالمعلقة شوية شوية بعد كل إسهال. اللي يفضل يترمي بعد 24 ساعة.
+CALAMINE|s|s|-|يترج كويس. يتحط ويتساب ينشف.
+LACTOFERRIN|s|s|b|على معدة فاضية أو قبل النوم.
+L-CARNITINE|s|s|n|الصبح أو قبل الرياضة.
+L-ARGININE|c|c|n|بحذر مع أدوية الضغط والنترات.
+AMINO ACIDS|s|s|a|أقراص الكلى مع الأكل، ومع رجيم قليل البروتين.
+CHROMIUM|c|c|a|بحذر مع أدوية السكر (هبوط).
+SELENIUM|s|s|a|متزدش عن 200 ميكروجرام يومياً.
+OMEGA 3|s|s|a|بعد الأكل.
+EVENING PRIMROSE OIL|c|c|a|بحذر مع الصرع ومسيلات الدم.
+GINSENG|x|x|n|ممكن يعمل أرق. بحذر مع الضغط والسكر والوارفارين.
+GINKGO BILOBA|c|c|n|بيزوّد السيولة. يوقفه قبل العمليات بأسبوعين.
+GINGER|s|s|a|للغثيان: متزدش عن 1 جرام في اليوم في الحمل.
+FENNEL|c|s|n|مدة قصيرة للرضع.
+ANISE|c|s|n|—
+CARAWAY|s|s|n|—
+DILL|s|s|n|—
+PEPPERMINT|s|s|b|الكبسولات المغلفة قبل الأكل وتتبلع كاملة. ممكن يزوّد الحموضة.
+CHAMOMILE|s|s|n|بحذر لو فيه حساسية من الأعشاب (عائلة الأقحوان).
+TEA TREE OIL|s|s|-|خارجي بس، ومخفف. سام لو اتبلع.
+EUCALYPTUS|c|c|-|بلاش على وش أو أنف الأطفال تحت سنتين.
+THYME|s|s|n|—
+CLOVE|c|c|-|لألم السنان مؤقت، ولازم دكتور أسنان.
+LIQUORICE|x|c|n|بكميات كبيرة بيرفع الضغط ويقلل البوتاسيوم.
+NIGELLA SATIVA|c|c|n|—
+GREEN TEA|c|c|n|فيه كافيين. المستخلص المركز ممكن يأذي الكبد.
+TURMERIC|c|c|a|مع أكل فيه دهون أو فلفل أسود. بحذر مع مسيلات الدم وحصوات المرارة.
+CRANBERRY|s|s|n|للوقاية بس، ومش علاج للالتهاب. الكميات الكبيرة بحذر مع الوارفارين.
+D-MANNOSE|s|s|n|للوقاية من التهابات البول المتكررة.
+ECHINACEA|c|c|n|متزدش عن 10 أيام. ممنوع مع أمراض المناعة الذاتية.
+PELARGONIUM|c|c|b|قبل الأكل.
+PRIMULA|c|c|n|—
+TILIA|s|s|n|—
+GUAVA LEAVES|s|s|n|—
+MARSHMALLOW|s|s|n|بعيد عن الأدوية التانية بساعة.
+SAW PALMETTO|x|x|a|مع الأكل.
+PYGEUM|x|x|a|—
+PUMPKIN SEED|s|s|n|—
+BETA-SITOSTEROL|c|c|n|—
+BLACK COHOSH|x|x|n|يوقفه لو حصل اصفرار أو ألم في الكبد.
+TRIBULUS|x|x|n|—
+GARLIC|s|s|a|بيزوّد السيولة. يوقفه قبل العمليات.
+DANDELION|c|c|n|—
+ROSEMARY|c|c|-|خارجي للشعر.
+LAVENDER|c|c|n|—
+CALENDULA|c|s|-|—
+FENUGREEK|x:ممكن يعمل انقباضات|s|n|ممكن يغيّر ريحة العرق والبول. بحذر مع أدوية السكر.
+UVA URSI|x|x|a|مدة قصيرة (أقل من أسبوع).
+METHYL SULPHONYL METHANE|c|c|a|—
+GLUTATHIONE|c|c|b|على معدة فاضية.
+ALPHA LIPOIC ACID|c|c|b|على معدة فاضية قبل الفطار بنص ساعة. ممكن يقلل السكر.
+L-METHYLFOLATE|s|s|n|مناسب للي عندهم تحور MTHFR.
+INOSITOL|s|s|n|غالباً مرتين يومياً لمدة 3 شهور.
+CHOLINE|s|s|n|—
+COLOSTRUM|s|s|b|بحذر مع حساسية بروتين اللبن.
+LYSOZYME|s|s|-|بحذر مع حساسية البيض.
+CHITOSAN|c|c|a|بحذر مع حساسية القشريات. بعيد عن الفيتامينات والأدوية.
+GARCINIA|x|x|b|—
+GREEN COFFEE|c|c|b|فيه كافيين.
+AGAR|s|s|n|بميّة كتير.
+PECTIN|s|s|n|—
+SUCRALOSE|s|s|n|—
+MALTODEXTRIN|s|s|n|—
+INFANT FORMULA|-|-|n|يتحضر بالنسبة المكتوبة بالظبط بميّة مغلية مبردة. الرضاعة الطبيعية الأفضل.
+WHEY PROTEIN|s|s|n|—
+MEDIUM CHAIN TRIGLYCERIDES|s|s|a|—
+MULTIVITAMIN|s|s|a|بعد الأكل. مياخدش نوعين مع بعض.
+GRAPE SEED|c|c|n|—
+QUERCETIN|c|c|n|—
+CINNAMON|c|c|-|—
+BLACK PEPPER|s|s|n|—
+ROSEHIP|c|c|n|—
+PARSLEY|c|s|n|—
+CHICORY|s|s|n|—
+LEMON|s|s|n|—
+MULBERRY|c|c|n|—
+PURIFIED WATER|s|s|-|—
+HAEMODIALYSIS SOLUTION|s|s|-|—
+SORBITOL|s|s|n|ممكن يعمل غازات وإسهال.
+CARBOMER|s|s|-|جل العين: الرؤية بتتغبّش دقايق، فالأفضل قبل النوم.
+ORLISTAT|x|x|a|مع كل وجبة فيها دهون أو خلال ساعة بعدها. لو الوجبة مفيهاش دهون مياخدهوش. مالتي فيتامين بالليل.
+L-ORNITHINE-L-ASPARTATE|c|c|a|الأكياس تتحل في ميّة أو عصير بعد الأكل.
+COPPER|-|s|-|اللولب النحاس: متابعة بعد أول دورة. ممكن الدورة تزيد شوية.
+CARBOXYMETHYLCELLULOSE|s|s|-|نقطة عند اللزوم. اللي من غير مواد حافظة أفضل لو بيستخدمه كتير.
+COENZYME Q10|c|c|a|مع أكل فيه دهون. ممكن يقلل مفعول الوارفارين.
+BIPERIDEN|c|c|a|بعد الأكل. بيعمل نشفان في البُق وزغللة.
+LOVASTATIN|x|x|a|مع العشا. بلاش جريب فروت.
+PRAVASTATIN|x|x|n|بالليل.
+BEMPEDOIC ACID|x|x|n|ممكن يرفع حمض اليوريك (نقرس).
+CHOLESTYRAMINE|s|s|a|يتحل في ميّة أو عصير. باقي الأدوية قبله بساعة أو بعده بـ 4–6 ساعات.
+DIMETHYL FUMARATE|x|x|a|مع الأكل عشان يقلل احمرار الوش ومشاكل المعدة.
+INTERFERON BETA|c|c|-|حقن. باراسيتامول قبله بيقلل أعراض الإنفلونزا.
+FINGOLIMOD|x|x|n|أول جرعة تحت متابعة النبض 6 ساعات.
+SIPONIMOD|x|x|n|—
+TERIFLUNOMIDE|x|x|n|ممنوع الحمل. تحليل كبد دوري.
+ATROPINE|c|c|-|القطرة: الرؤية بتتزغلل وحساسية للضوء.
+HIRUDIN|s|s|-|بعيد عن الجروح المفتوحة والأغشية.
+DISTIGMINE|c|c|b|قبل الفطار بنص ساعة.
+FESOTERODINE|c|x|n|يتبلع كامل.
+FLAVOXATE|c|c|n|—
+PROPIVERINE|c|x|a|—
+DICYCLOMINE|c|x|b|قبل الأكل بربع ساعة. ممنوع للرضع تحت 6 شهور.
+PIPOXOLAN|c|c|n|—
+SULFUR|s|s|-|ريحته مميزة. ممكن ينشّف البشرة.
+PIROCTONE OLAMINE|s|s|-|—
+CLIMBAZOLE|s|s|-|—
+PERMETHRIN-LIKE PYRETHROIDS|c|c|-|على شعر ناشف، ويتساب حسب التعليمات. يكرر بعد 7–10 أيام. مشط القمل ضروري.
+CETYLPYRIDINIUM|s|s|-|غرغرة من غير بلع.
+FLUORIDE|s|s|-|الأطفال: كمية قد حبة الرز تحت 3 سنين، وقد حبة البسلة من 3–6 سنين.
+CALCITRIOL|c|c|n|متابعة الكالسيوم.
+PANTOTHENIC ACID|s|s|n|—
+DAPSONE|c|c|n|تحليل G6PD قبله، وصورة دم.
+PYRITINOL|c|c|a|—
+AMBRISENTAN|x|x|n|ممنوع الحمل.
+ACEFYLLINE|c|c|a|بعد الأكل.
+ETHAMBUTOL|s|s|n|يبلّغ فوراً لو حصل ضعف نظر أو تغير في تمييز الألوان.
+PYRAZINAMIDE|c|c|n|تحليل كبد. ممكن يرفع حمض اليوريك.
+FLUDARABINE|x|x|-|علاج أورام.
+ROXADUSTAT|x|x|n|—
+AFLIBERCEPT|x|x|-|حقن في العين عند الدكتور.
+FULVESTRANT|x|x|-|حقن شهري.
+MACROGOL|s|s|n|كيس في كوباية ميّة. مفعوله خلال 1–3 أيام.
+FLUPENTIXOL|c|c|n|الحبوب الصغيرة (مع ميليتراسين) الصبح والضهر عشان متعملش أرق.
+MELITRACEN|c|x|n|الصبح والضهر.
+NADROPARIN|s|s|-|حقن تحت الجلد.
+ULIPRISTAL|x|c:يوقف الرضاعة أسبوع|n|قرص واحد في أسرع وقت خلال 5 أيام. لو رجّعت خلال 3 ساعات تاخد تاني.
+GLIPIZIDE|x|x|b|قبل الأكل بنص ساعة. خطر هبوط السكر.
+MITIGLINIDE|x|x|b|قبل الأكل مباشرة. لو مش هياكل مياخدهوش.
+IMEGLIMIN|x|x|n|—
+SULINDAC|c:تجنب بعد الأسبوع 20|c|a|بعد الأكل.
+NATAMYCIN|s|s|-|—
+FOSAPREPITANT|c|c|-|مع الكيماوي.
+HYDROMORPHONE|c|c|n|دوا مخدر بروشتة خاصة.
+MORPHINE|c|c|n|دوا مخدر بروشتة خاصة. ملين معاه للإمساك.
+REMIFENTANIL|c|c|-|للمستشفى.
+PANCURONIUM|c|s|-|للمستشفى.
+SUGAMMADEX|c|s|-|للمستشفى. بيقلل مفعول حبوب منع الحمل أسبوع.
+LEVOCABASTINE|c|c|-|يترج قبل الاستخدام.
+SODIUM ZIRCONIUM CYCLOSILICATE|s|s|n|الأدوية التانية قبله أو بعده بساعتين.
+LOTEPREDNOL|c|c|-|يترج قبل النقط.
+ERLOTINIB|x|x|b|على معدة فاضية. بيعمل طفح زي حب الشباب.
+ABIRATERONE|-|-|b|على معدة فاضية (ساعتين بعد الأكل وساعة قبله) مع بريدنيزولون.
+MEQUITAZINE|c|c|n|ممكن يعمل نعاس.
+VITAMIN K2|s|s|a|بحذر مع الوارفارين.
+MEPIVACAINE|s|s|-|تخدير أسنان.
+METHYLERGOMETRINE|x|c|n|بعد الولادة بس.
+MIDODRINE|c|c|n|آخر جرعة قبل المغرب. مينامش وهو نايم على ضهره مسطح.
+MOEXIPRIL|x|c|b|قبل الأكل بساعة.
+BENAZEPRIL|x|c|n|ممكن يعمل كحة ناشفة.
+MITOXANTRONE|x|x|-|ممكن يلون البول أزرق مخضر.
+FLUPHENAZINE|c|c|-|حقن كل 2–4 أسابيع.
+CARBOXYMETHYLCYSTEINE|c|c|n|—
+CICLOPIROX|c|s|-|طلاء الأظافر يومياً، ويتشال مرة في الأسبوع بالكحول. العلاج 6–12 شهر.
+THALIDOMIDE|x|x|n|ممنوع الحمل نهائياً (تشوهات خطيرة).
+SORAFENIB|x|x|b|على معدة فاضية أو مع أكل قليل الدهون.
+COAL TAR|c|c|-|بيلوّن الهدوم. بعيد عن الشمس بعده.
+IXAZOMIB|x|x|b|على معدة فاضية مرة في الأسبوع.
+PROPAFENONE|c|c|a|محتاج رسم قلب.
+GADOLINIUM CONTRAST|c|s|-|بحذر مع ضعف الكلى الشديد.
+PHENOXYMETHYLPENICILLIN|s|s|b|على معدة فاضية. كمّل 10 أيام للحلق.
+PENCICLOVIR|s|s|-|كل ساعتين وهو صاحي لمدة 4 أيام.
+SELEGILINE|c|x|n|الصبح والضهر.
+PROCYCLIDINE|c|c|a|—
+ETOFENAMATE|c:تجنب بعد الأسبوع 20|c|-|موضعي. بعيد عن الشمس على المنطقة.
+FELBINAC|c:تجنب بعد الأسبوع 20|c|-|موضعي.
+ELTROMBOPAG|x|x|b|على معدة فاضية، وبعيد عن اللبن والكالسيوم والحديد بـ 4 ساعات.
+RIMANTADINE|c|x|n|—
+TOLMETIN|c:تجنب بعد الأسبوع 20|c|a|—
+PIPAZETHATE|c|c|n|للكحة الناشفة.
+PASIREOTIDE|x|x|-|حقن.
+USTEKINUMAB|c|c|-|حقن. تحليل درن قبله.
+THIORIDAZINE|x|x|n|محتاج رسم قلب.
+TOFACITINIB|x|x|n|—
+DACOMITINIB|x|x|n|—
+ZIPRASIDONE|c|c|a|مع الأكل لازم.
+CEFAZOLIN|s|s|-|حقن.
+ANTI-THYMOCYTE GLOBULIN|c|c|-|للمستشفى.
+PROPAMIDINE|s|s|-|—
+ACEMETACIN|c:تجنب بعد الأسبوع 20|c|a|بعد الأكل.
+ACETAZOLAMIDE|c|s|n|ممكن يعمل تنميل في الأطراف وطعم معدني. ميّة كتير.
+NADIFLOXACIN|s|s|-|مرتين يومياً على الحبوب.
+ALTEPLASE|c|c|-|للمستشفى (جلطة المخ خلال 4.5 ساعة).
+POLYHEXANIDE|s|s|-|—
+TILIQUINOL|c|c|a|متزدش عن 10 أيام.
+TETRACOSACTIDE|c|c|-|—
+VITEX AGNUS-CASTUS|x|x|b|الصبح. مفعوله بعد 3 دورات. بيتعارض مع حبوب منع الحمل والأدوية الهرمونية.
+BENZOYL PEROXIDE|s|s|-|بيبيّض الهدوم والفوط. يبدأ بتركيز قليل.
+CYPROTERONE|x|x|n|—
+FLUTAMIDE|-|-|n|تحليل كبد.
+ANTHRALIN|c|c|-|بيلوّن الجلد والهدوم. بعيد عن الجلد السليم.
+EFAVIRENZ|x|x|b|على معدة فاضية قبل النوم.
+ASPARAGINASE|x|x|-|علاج أورام.
+FLUDROCORTISONE|c|c|n|—
+RIMEXOLONE|c|c|-|يترج قبل النقط.
+AZACITIDINE|x|x|-|علاج أورام.
+ERDAFITINIB|x|x|n|—
+BARIUM SULFATE|s|s|-|ميّة كتير بعده (إمساك). البراز بيبقى أبيض يوم أو اتنين.
+CLODRONATE|x|x|b|على معدة فاضية.
+TERIPARATIDE|x|x|-|حقن يومي تحت الجلد لمدة أقصاها سنتين.
+BOTULINUM TOXIN|x|c|-|عند الدكتور.
+DOMIPHEN|s|s|-|—
+CLOPAMIDE|c|c|n|الصبح.
+RESERPINE|x|x|a|ممكن يعمل اكتئاب وانسداد أنف.
+EXENATIDE|x|x|-|حقن قبل الوجبات الرئيسية بساعة.
+PENTOXYVERINE|c|x|n|للكحة الناشفة.
+ACALABRUTINIB|x|x|n|—
+CLONIDINE|c|c|n|ميوقفوش فجأة (الضغط يعلى جداً).
+CEFPIROME|c|c|-|حقن.
+CO-DERGOCRINE|x|x|b|قبل الأكل.
+VARENICLINE|x|x|a|بعد الأكل بميّة كتير. يحدد ميعاد للتوقف بعد أسبوع من البداية. يبلّغ لو حصل تغير في المزاج.
+ZUCLOPENTHIXOL|c|c|n|—
+BENZTROPINE|c|c|n|—
+ENTACAPONE|c|x|n|مع كل جرعة ليفودوبا. بيلوّن البول أحمر بني.
+CRISABOROLE|c|c|-|—
+PORACTANT ALFA|-|-|-|للحضانات.
+RAMUCIRUMAB|x|x|-|علاج أورام.
+VINBLASTINE|x|x|-|علاج أورام.
+CRATAEGUS|c|c|n|بحذر مع أدوية القلب.
+ASHWAGANDHA|x|c|n|بحذر مع أدوية الغدة والمهدئات.
+SPIRULINA|c|c|n|—
+HIBISCUS|c|c|n|ممكن يقلل الضغط.
+LECITHIN|s|s|a|—
+L-THEANINE|c|c|n|—
+SOYA BEAN OIL|s|s|a|—
+AVOCADO|s|s|a|—
+SUNFLOWER OIL|s|s|-|—
+UNDENATURED COLLAGEN|s|s|n|كبسولة مرة يومياً لمدة 3 شهور.
+ALOE VERA|s|s|-|للاستخدام الخارجي. الشرب منه (العصارة) ممكن يعمل إسهال وممنوع في الحمل.

@@ -1,0 +1,193 @@
+# A | B | severity (contra, major, moderate, minor) | effect and advice
+# lowercase = group from monographs.txt, UPPERCASE = drug KEY
+nsaid|anticoag|major|Higher risk of serious (especially GI) bleeding. Avoid; if needed use the lowest dose with a PPI and monitor.
+nsaid|antiplatelet|moderate|More GI bleeding. Ibuprofen may also block aspirin's antiplatelet effect: take aspirin at least 30 min before ibuprofen.
+nsaid|nsaid|major|Two NSAIDs together add GI bleeding and kidney risk with no extra benefit. Avoid the combination (low-dose aspirin is the exception, with caution).
+nsaid|acei|moderate|NSAIDs weaken the blood-pressure effect and raise acute kidney injury and hyperkalaemia risk, especially in elderly or dehydrated patients ("triple whammy" if a diuretic is added).
+nsaid|arb|moderate|NSAIDs weaken the blood-pressure effect and raise acute kidney injury and hyperkalaemia risk ("triple whammy" if a diuretic is added).
+nsaid|diuretic|moderate|NSAIDs reduce the diuretic and antihypertensive effect and raise kidney injury risk.
+nsaid|corticosteroid|moderate|Higher risk of peptic ulcer and GI bleeding. Consider a PPI.
+nsaid|methotrexate|major|NSAIDs reduce methotrexate clearance and can cause toxicity (bone marrow, kidney), especially with high-dose methotrexate.
+nsaid|lithium|major|NSAIDs raise lithium levels and can cause toxicity. Monitor lithium levels or avoid.
+nsaid|ssri|moderate|SSRIs reduce platelet serotonin; with NSAIDs, upper GI bleeding risk rises markedly. Consider a PPI.
+nsaid|snri|moderate|More GI bleeding risk. Consider a PPI.
+nsaid|kspare|moderate|Hyperkalaemia and kidney injury risk.
+nsaid|calcineurin|moderate|Additive nephrotoxicity.
+nsaid|quinolone|minor|Possible higher seizure risk (CNS stimulation), mainly at high doses or with a seizure history.
+anticoag|anticoag|major|Two anticoagulants: very high bleeding risk. Only during supervised switching or bridging.
+anticoag|antiplatelet|major|Much higher bleeding risk. Use only with a clear indication (e.g. recent stent) and for the shortest time.
+antiplatelet|antiplatelet|moderate|Dual antiplatelet therapy raises bleeding risk. Appropriate after ACS/stent for a defined period; otherwise avoid.
+anticoag|ssri|moderate|More bleeding risk (SSRIs impair platelet function). Monitor for bleeding.
+anticoag|snri|moderate|More bleeding risk. Monitor.
+WARFARIN|warfarin_pot|major|Warfarin effect increased (CYP2C9 inhibition or other mechanism): INR rises and bleeding risk increases. Check INR closely; warfarin dose reduction is often needed.
+WARFARIN|macrolide|major|Macrolides (mainly clarithromycin and erythromycin) can raise the INR. Monitor INR.
+WARFARIN|quinolone|major|Fluoroquinolones can raise the INR. Monitor INR during and after the course.
+WARFARIN|PARACETAMOL|moderate|Regular paracetamol above 2 g/day for several days can raise the INR. Occasional use is fine.
+WARFARIN|inducer|major|Enzyme inducers greatly reduce the warfarin effect (clot risk). The INR drops; adjust the dose, and watch for bleeding when the inducer is stopped.
+WARFARIN|levothyroxine|moderate|Starting or raising thyroxine increases the warfarin effect. Monitor INR.
+WARFARIN|ALLOPURINOL|moderate|May raise the warfarin effect. Monitor INR.
+WARFARIN|tetracycline|moderate|May raise the INR. Monitor.
+WARFARIN|CEFOPERAZONE|moderate|Cefoperazone can cause hypoprothrombinaemia, adding to the warfarin effect.
+doac|cyp3a4i|major|Strong CYP3A4/P-gp inhibitors raise rivaroxaban/apixaban levels and bleeding risk. Avoid with azoles and ritonavir; use caution with clarithromycin.
+doac|inducer|major|Strong inducers (rifampicin, carbamazepine, phenytoin) cut DOAC levels and raise stroke/clot risk. Avoid.
+DABIGATRAN|pgp_i|major|P-gp inhibitors (amiodarone, verapamil, clarithromycin) raise dabigatran levels. Dose adjustment or avoid.
+DABIGATRAN|ccb_nondhp|moderate|Verapamil raises dabigatran levels (P-gp). Take dabigatran 2 h before, or reduce the dose.
+CLOPIDOGREL|OMEPRAZOLE|moderate|Omeprazole inhibits CYP2C19 and reduces clopidogrel activation. Prefer pantoprazole.
+CLOPIDOGREL|ESOMEPRAZOLE|moderate|Esomeprazole inhibits CYP2C19 and reduces clopidogrel activation. Prefer pantoprazole.
+CLOPIDOGREL|FLUOXETINE|moderate|CYP2C19 inhibition may reduce clopidogrel activation; also adds bleeding risk.
+serotonergic|serotonergic|major|Risk of serotonin syndrome (agitation, tremor, hyperthermia, clonus). Avoid, or use low doses with close monitoring.
+serotonergic|maoi_weak|major|Linezolid (a weak MAO inhibitor) with serotonergic drugs can cause serotonin syndrome. Avoid if possible; otherwise monitor closely.
+serotonergic|serotonergic_weak|moderate|Small added risk of serotonin syndrome. Watch for symptoms.
+TRAMADOL|seizure|moderate|Lower seizure threshold. Use caution in patients with epilepsy.
+TRAMADOL|cyp2d6i|moderate|CYP2D6 inhibitors reduce tramadol's analgesic effect (less active metabolite) and add serotonergic risk.
+qt|qt|major|Two QT-prolonging drugs: added risk of torsades de pointes. Avoid, or check ECG and K+/Mg2+, especially in elderly, heart disease or hypokalaemia.
+qt|hypok|moderate|Diuretic-induced hypokalaemia raises the torsades risk of QT-prolonging drugs. Check potassium and magnesium.
+domperidone|cyp3a4i|contra|Strong CYP3A4 inhibitors greatly raise domperidone levels and QT prolongation. Contraindicated.
+DOMPERIDONE|cyp3a4i|contra|Strong CYP3A4 inhibitors greatly raise domperidone levels and QT prolongation. Contraindicated.
+cnsdep|cnsdep|moderate|Added sedation, psychomotor impairment and respiratory depression. Warn about driving and alcohol.
+opioid|benzodiazepine|major|Opioids with benzodiazepines can cause profound sedation, respiratory depression, coma and death. Avoid, or use the lowest doses with monitoring.
+opioid|gabapentinoid|major|Gabapentinoids with opioids increase the risk of respiratory depression. Use lower doses and monitor.
+opioid|z_drug|major|Additive respiratory depression and sedation.
+opioid|opioid|major|Two opioids add respiratory depression. Avoid combining.
+FENTANYL|cyp3a4i|major|CYP3A4 inhibitors raise fentanyl levels and can cause fatal respiratory depression.
+acei|arb|major|Dual RAAS blockade: hyperkalaemia, hypotension and kidney failure without benefit. Avoid.
+acei|arni|contra|Do not combine with sacubitril/valsartan (angioedema risk). Allow 36 hours after stopping the ACE inhibitor.
+acei|kspare|major|Hyperkalaemia risk. Monitor potassium and creatinine (used together in heart failure with monitoring).
+arb|kspare|major|Hyperkalaemia risk. Monitor potassium and creatinine.
+acei|potassium|major|Hyperkalaemia. Avoid potassium supplements unless K+ is low and monitored.
+arb|potassium|major|Hyperkalaemia. Avoid potassium supplements unless monitored.
+kspare|potassium|major|Severe hyperkalaemia risk. Avoid.
+acei|hyperk|moderate|Added hyperkalaemia risk (e.g. trimethoprim, heparin, tacrolimus). Monitor potassium.
+arb|hyperk|moderate|Added hyperkalaemia risk. Monitor potassium.
+kspare|hyperk|major|High hyperkalaemia risk (e.g. spironolactone with trimethoprim). Monitor potassium closely.
+acei|lithium|major|ACE inhibitors raise lithium levels. Monitor lithium.
+arb|lithium|major|ARBs raise lithium levels. Monitor lithium.
+diuretic|lithium|major|Thiazides (and to a lesser degree loop diuretics) cut lithium clearance and cause toxicity.
+acei|DPP4_|minor|
+statin_3a4|cyp3a4i|major|Strong CYP3A4 inhibitors sharply raise simvastatin/atorvastatin levels, with risk of myopathy and rhabdomyolysis. Simvastatin: contraindicated; atorvastatin: limit the dose or switch to rosuvastatin/pravastatin.
+statin_3a4|cyp3a4i_mod|moderate|Moderate CYP3A4 inhibitors raise statin levels (myopathy risk). Limit simvastatin to 20 mg.
+statin_3a4|ccb_nondhp|moderate|Verapamil/diltiazem raise simvastatin/atorvastatin levels. Limit simvastatin to 10 mg.
+SIMVASTATIN|AMLODIPINE|moderate|Amlodipine raises simvastatin levels. Do not exceed simvastatin 20 mg.
+SIMVASTATIN|AMIODARONE|major|Myopathy risk. Limit simvastatin to 20 mg.
+statin|statin_rhabdo|major|Higher risk of myopathy and rhabdomyolysis (fusidic acid: stop the statin during the course and for 7 days after; gemfibrozil: avoid).
+statin|fibrate|moderate|Higher myopathy risk. Fenofibrate is preferred over gemfibrozil; monitor for muscle pain.
+statin_3a4|inducer|moderate|Enzyme inducers lower statin levels and efficacy.
+ROSUVASTATIN|CYCLOSPORIN|contra|Cyclosporin raises rosuvastatin levels about 7-fold. Contraindicated.
+cyp3a4i|cyp3a4s|moderate|A CYP3A4 inhibitor raises the level of the CYP3A4 substrate (more side effects or toxicity). Review the dose or choose an alternative.
+inducer|cyp3a4s|moderate|An enzyme inducer lowers the level and efficacy of the CYP3A4 substrate. Higher dose or another drug may be needed.
+inducer|estrogen|major|Enzyme inducers reduce contraceptive efficacy (pregnancy risk). Use an additional or non-hormonal method.
+inducer|progestin|major|Enzyme inducers reduce hormonal contraceptive efficacy. Use an additional method.
+cyp3a4i|COLCHICINE|major|Clarithromycin, azoles, verapamil and cyclosporin raise colchicine levels and can cause fatal toxicity, especially with kidney impairment. Reduce dose or avoid.
+cyp3a4i|calcineurin|major|Tacrolimus/cyclosporin levels rise sharply (nephrotoxicity, toxicity). Monitor levels closely.
+inducer|calcineurin|major|Tacrolimus/cyclosporin levels fall (rejection risk).
+cyp3a4i|pde5|moderate|PDE5 inhibitor levels rise (hypotension). Use the lowest dose (e.g. sildenafil 25 mg).
+cyp3a4i|ergot|contra|Ergotism (severe vasospasm, ischaemia). Contraindicated.
+cyp3a4i|ivabradine_|minor|
+IVABRADINE|cyp3a4i|contra|Strong CYP3A4 inhibitors raise ivabradine levels (severe bradycardia). Contraindicated.
+IVABRADINE|ccb_nondhp|contra|Verapamil/diltiazem add heart-rate lowering and raise ivabradine levels. Contraindicated.
+quinolone|cation|moderate|Antacids, iron, zinc, calcium and magnesium chelate quinolones and greatly reduce absorption. Take the quinolone 2 h before or 6 h after.
+tetracycline|cation|moderate|Polyvalent cations chelate tetracyclines and reduce absorption. Separate by 2-3 hours.
+levothyroxine|cation|moderate|Calcium, iron, antacids and sucralfate reduce thyroxine absorption. Separate by 4 hours.
+levothyroxine|ppi|minor|Lower stomach acid may reduce thyroxine absorption. Check TSH.
+bisphosphonate|cation|moderate|Cations block bisphosphonate absorption. Take alendronate fasting with water, 30 min before anything else.
+ITRACONAZOLE|acid_suppress|moderate|Itraconazole capsules need gastric acid; absorption is reduced. Take with an acidic drink, or use the solution.
+ITRACONAZOLE|ppi|moderate|Itraconazole capsules need gastric acid; absorption is reduced.
+LEDIPASVIR|ppi|moderate|PPIs reduce ledipasvir absorption. Use at most omeprazole 20 mg (or equivalent) at the same time as the HCV drug, fasting.
+SOFOSBUVIR|AMIODARONE|contra|Severe symptomatic bradycardia and fatal heart block reported. Avoid.
+SOFOSBUVIR|inducer|contra|Rifampicin, carbamazepine and phenytoin lower sofosbuvir levels (treatment failure). Avoid.
+hypoglycemic|hypoglycemic|moderate|Higher hypoglycaemia risk. Adjust doses and teach the patient to recognise hypoglycaemia.
+sulfonylurea|quinolone|moderate|Fluoroquinolones can cause hypo- or hyperglycaemia, especially with sulfonylureas in the elderly. Monitor glucose.
+hypoglycemic|quinolone|moderate|Dysglycaemia risk. Monitor glucose.
+hypoglycemic|beta|minor|Beta blockers can mask hypoglycaemia warning signs (tremor, palpitations) and delay recovery.
+sulfonylurea|azole|moderate|Fluconazole/miconazole inhibit sulfonylurea metabolism (CYP2C9): hypoglycaemia.
+sulfonylurea|sulphonamide_|minor|
+sulfonylurea|sulfonamide|moderate|Co-trimoxazole raises the sulfonylurea effect (hypoglycaemia).
+antidiabetic|corticosteroid|moderate|Corticosteroids raise blood glucose and reduce diabetes control. Monitor glucose.
+METFORMIN|topiramate_|minor|
+nitrate|pde5|contra|Severe, possibly fatal hypotension. Contraindicated; allow 24 h after sildenafil and 48 h after tadalafil before a nitrate.
+pde5|alpha_block|moderate|Additive hypotension. Start at a low dose once on a stable alpha-blocker dose.
+digoxin|AMIODARONE|major|Amiodarone roughly doubles digoxin levels. Halve the digoxin dose and monitor.
+digoxin|macrolide|major|Clarithromycin/erythromycin raise digoxin levels (P-gp inhibition). Monitor for toxicity.
+digoxin|ccb_nondhp|major|Verapamil raises digoxin levels and adds AV block. Reduce the dose and monitor.
+digoxin|hypok|major|Hypokalaemia from diuretics greatly increases digoxin toxicity (arrhythmias). Monitor K+.
+digoxin|beta|moderate|Additive bradycardia and AV block.
+digoxin|SPIRONOLACTONE|moderate|Spironolactone may raise digoxin levels and interfere with assays.
+beta|ccb_nondhp|major|Severe bradycardia, AV block and heart failure risk (especially with IV verapamil). Avoid, or monitor ECG.
+brady|brady|moderate|Additive slowing of heart rate. Monitor pulse.
+beta|beta2|moderate|Non-selective beta blockers oppose beta-2 agonists and may cause bronchospasm. Use cardioselective agents in asthma/COPD.
+methotrexate|sulfonamide|major|Co-trimoxazole with methotrexate can cause severe bone marrow suppression (additive antifolate). Avoid.
+methotrexate|antifolate|major|Additive antifolate effect: pancytopenia risk.
+methotrexate|ppi|moderate|PPIs may delay methotrexate elimination (mainly high-dose methotrexate).
+methotrexate|penicillin|moderate|Penicillins reduce methotrexate renal clearance (toxicity).
+methotrexate|hepatotox|moderate|Additive liver toxicity. Monitor LFTs.
+valproate|lamotrigine|major|Valproate doubles lamotrigine levels and raises the risk of Stevens-Johnson syndrome. Halve the lamotrigine dose and titrate slowly.
+valproate|carbapenem|major|Carbapenems drop valproate levels by 60-100% within a day (seizures). Avoid the combination.
+lamotrigine|inducer|moderate|Inducers halve lamotrigine levels. A higher dose is needed.
+lamotrigine|estrogen|moderate|Combined oral contraceptives lower lamotrigine levels (seizure risk); levels rebound in the pill-free week.
+CARBAMAZEPINE|macrolide|major|Clarithromycin/erythromycin raise carbamazepine levels (toxicity: ataxia, diplopia). Use azithromycin instead.
+CARBAMAZEPINE|azole|moderate|Raised carbamazepine levels.
+PHENYTOIN|azole|major|Fluconazole raises phenytoin levels (toxicity).
+PHENYTOIN|valproate|moderate|Complex interaction: free phenytoin rises; monitor levels.
+theophylline|quinolone|major|Ciprofloxacin inhibits CYP1A2: theophylline toxicity (seizures, arrhythmias). Avoid, or reduce the dose and monitor.
+theophylline|macrolide|major|Clarithromycin/erythromycin raise theophylline levels.
+theophylline|cyp1a2i|major|CYP1A2 inhibitors (fluvoxamine, ciprofloxacin) sharply raise theophylline levels.
+cyp1a2i|cyp1a2s|major|CYP1A2 inhibitors (ciprofloxacin, fluvoxamine) raise levels of tizanidine, olanzapine, clozapine, duloxetine and agomelatine. Tizanidine with ciprofloxacin/fluvoxamine is contraindicated (severe hypotension).
+TIZANIDINE|cyp1a2i|contra|Ciprofloxacin and fluvoxamine raise tizanidine levels about 10-fold (severe hypotension, sedation). Contraindicated.
+lithium|antipsychotic|moderate|Rare neurotoxicity; added EPS. Monitor.
+lithium|ssri|moderate|Serotonergic effects and lithium toxicity risk. Monitor.
+antipsychotic|levodopa_|minor|
+LEVODOPA|antipsychotic|major|Dopamine antagonists block levodopa (worse parkinsonism). Avoid; if needed use quetiapine or clozapine.
+LEVODOPA|d2|major|Metoclopramide blocks dopamine and worsens Parkinson's. Use domperidone instead.
+LEVODOPA|IRON|moderate|Iron reduces levodopa absorption. Separate by 2 hours.
+antipsychotic|d2|moderate|Additive dopamine blockade: extrapyramidal symptoms and neuroleptic malignant syndrome. Avoid metoclopramide.
+anticholinergic|anticholinergic|moderate|Additive anticholinergic burden: dry mouth, constipation, urinary retention, confusion (especially elderly).
+anticholinergic|cholinesterase_i|moderate|Opposing effects: anticholinergics reduce donepezil/rivastigmine benefit.
+corticosteroid|quinolone|moderate|Higher risk of tendinitis and tendon rupture (especially in the elderly). Advise stopping if tendon pain occurs.
+corticosteroid|hypok|moderate|Additive hypokalaemia with diuretics/salbutamol. Monitor potassium.
+loop|aminoglycoside|major|Additive ototoxicity and nephrotoxicity.
+nephrotox|nephrotox|moderate|Additive kidney toxicity. Monitor creatinine and drug levels.
+ototox|ototox|moderate|Additive hearing toxicity.
+calcium_ppt|CALCIUM|contra|IV ceftriaxone with IV calcium-containing solutions can form fatal precipitates in neonates. In neonates: contraindicated; in others: do not mix in the same line.
+disulfiram_like|ALCOHOL|major|Disulfiram-like reaction (flushing, vomiting, tachycardia). Avoid alcohol during treatment and for 72 h after.
+METRONIDAZOLE|lithium|moderate|Metronidazole may raise lithium levels.
+retinoid|tetracycline|contra|Isotretinoin with tetracyclines: risk of pseudotumor cerebri (benign intracranial hypertension). Contraindicated.
+retinoid|vitamin_a|major|Additive vitamin A toxicity.
+sympathomimetic|beta|moderate|Pseudoephedrine/phenylephrine can raise blood pressure and blunt antihypertensive control.
+sympathomimetic|stimulant|moderate|Additive hypertension and tachycardia.
+sympathomimetic|sympathomimetic|moderate|Additive hypertension and tachycardia. Avoid duplicating decongestants.
+xo_inhib|xo_substrate|major|Allopurinol blocks azathioprine breakdown: severe bone marrow toxicity. Reduce azathioprine to 25% or avoid.
+ALLOPURINOL|AMOXICILLIN|minor|Higher incidence of skin rash.
+ALLOPURINOL|AMPICILLIN|minor|Higher incidence of skin rash.
+CLOZAPINE|agranulo|major|Additive risk of agranulocytosis (e.g. carbimazole, metamizole). Avoid.
+agranulo|agranulo|moderate|Additive risk of agranulocytosis.
+bisphosphonate|nsaid|minor|More upper GI irritation.
+seizure|seizure|moderate|Combined lowering of seizure threshold.
+estrogen|thrombo|minor|
+CILOSTAZOL|cyp3a4i|moderate|Raised cilostazol levels. Reduce dose to 50 mg twice daily.
+SILDENAFIL|ritonavir_|minor|
+SPIRONOLACTONE|drospirenone_|minor|
+kspare|kspare_mild|moderate|Drospirenone has anti-mineralocorticoid activity: added hyperkalaemia risk with potassium-sparing drugs.
+acei|kspare_mild|minor|Drospirenone may add to hyperkalaemia. Check potassium in the first cycle.
+arb|kspare_mild|minor|Drospirenone may add to hyperkalaemia. Check potassium in the first cycle.
+ssri|tca|moderate|SSRIs (fluoxetine, paroxetine) raise TCA levels via CYP2D6 and add serotonergic risk.
+cyp2d6i|cyp2d6s|moderate|CYP2D6 inhibitor raises the substrate's level (e.g. atomoxetine, aripiprazole, tolterodine). For tamoxifen, the effect is lower (less active endoxifen): avoid fluoxetine/paroxetine.
+TAMOXIFEN|cyp2d6i|major|Strong CYP2D6 inhibitors (fluoxetine, paroxetine, bupropion) reduce conversion of tamoxifen to endoxifen, possibly lowering anticancer efficacy. Prefer venlafaxine or escitalopram.
+acetylcysteine_|nitrate|minor|
+nitrate_potent|nitrate|minor|Acetylcysteine may enhance the vasodilating effect of nitrates (hypotension, headache).
+URSODEOXYCHOLIC ACID|cation|minor|Aluminium antacids bind ursodeoxycholic acid. Separate doses.
+hyponat|ssri|moderate|Added hyponatraemia risk (SIADH), especially in the elderly. Check sodium.
+hyponat|thiazide|moderate|Added hyponatraemia risk. Check sodium.
+ssri|thiazide|minor|Hyponatraemia risk in the elderly. Check sodium.
+glp1|hypoglycemic|moderate|Hypoglycaemia risk with insulin or sulfonylureas. Reduce their dose when starting.
+sglt2|loop|moderate|Additive volume depletion and hypotension. Consider reducing the diuretic dose.
+fluid_retention|INSULIN|moderate|Pioglitazone with insulin raises the risk of fluid retention and heart failure.
+alpha_block|alpha_block|moderate|Additive hypotension. Avoid two alpha-blockers.
+alpha_block|cyp3a4i|moderate|Raised levels of silodosin/alfuzosin (hypotension). Silodosin and alfuzosin with strong inhibitors: avoid.
+MIRABEGRON|digoxin|moderate|Mirabegron raises digoxin levels. Start digoxin at the lowest dose.
+FLUCONAZOLE|cyp3a4s|moderate|Fluconazole (moderate CYP3A4 inhibitor, dose dependent) raises levels of CYP3A4 substrates.
+LINEZOLID|sympathomimetic|moderate|Linezolid (MAO inhibition) can raise blood pressure with pseudoephedrine/phenylephrine.
+GRANISETRON|serotonergic|minor|Rare serotonin syndrome reports with serotonergic drugs.
+DAPOXETINE|pde5|minor|Higher risk of orthostatic hypotension.
+DAPOXETINE|serotonergic|contra|Dapoxetine must not be used with SSRIs/SNRIs/TCAs or other serotonergic drugs (serotonin syndrome); allow 7 days (14 after fluoxetine).
+nsaid|beta|minor|NSAIDs can reduce the blood-pressure lowering effect of beta blockers with regular use. Monitor BP.
+nsaid|ccb|minor|NSAIDs can slightly reduce the antihypertensive effect with regular use. Monitor BP.
