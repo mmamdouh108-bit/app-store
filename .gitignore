@@ -6,3 +6,6 @@ mac/web/
 .DS_Store
 .env
 .env.*
+
+# rendered previews of the logo concepts (made from the SVGs by logo/render.js)
+logo/concepts/[A-Z]-*.png
