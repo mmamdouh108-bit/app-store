@@ -1,4 +1,4 @@
-# El-Rayés — دليل الأدوية المصري
+# El-Rayés Egyptian Drugs Book
 
 Egyptian drug guide by **Pharmacist Mohamed Mamdouh** (created 20 December 2026).
 Works offline on iPhone (installed from Safari) and on macOS (desktop app).
