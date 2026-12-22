@@ -17,6 +17,7 @@ const tagCache = new Map(), catCache = new Map();
 let OTC = new Set(), CATX = [], CIX = null, FDX = null;
 const CAT_RX = new Set(['علاج الأورام', 'تطعيم', 'أدوية نفسية', 'كورتيزون', 'محاليل طبية']);
 let favs = store.get('fav', []);
+document.documentElement.style.setProperty('--fs', store.get('fs', 1));
 const num = n => Number(n).toLocaleString('en-US', {maximumFractionDigits: 2});
 const egp = p => p == null ? '—' : `${num(p)} EGP`;
 const byPrice = (a, b) => (D.rows[a][6] ?? 1e9) - (D.rows[b][6] ?? 1e9);
@@ -63,7 +64,10 @@ async function load() {
     const cov = D.rows.reduce((n, r) => n + (scimap[r[2]] ? 1 : 0), 0);
     $('stats').innerHTML = `<span><b>${num(meta.count)}</b> دواء</span><span><b>${num(Object.keys(C.mono).length)}</b> مادة فعالة</span><span><b>${Math.round(cov / meta.count * 100)}%</b> بمعلومات كاملة</span><span>شغال من غير نت</span>`;
     $('symChips').innerHTML = C.sym.map((s, n) => `<button class="chip${n >= 18 ? ' hide' : ''}" data-sym="${n}">${esc(s[0].split('|')[0])}</button>`).join('') + `<button class="chip" id="symMore" style="font-weight:600">كل الأعراض (${num(C.sym.length)}) ▾</button>`;
-    doSearch(); renderCheck(); renderAbout(); renderCalc();
+    doSearch(); renderCheck(); renderAbout(); renderCalc(); renderSettings();
+    const runV = store.get('runV');
+    if (runV && runV !== meta.v) announce('تم تحديث البرنامج للنسخة الجديدة.', 'El-Rayes has been updated.');
+    store.set('runV', meta.v);
     checkUpdate(false);
   } catch (e) {
     $('loadText').textContent = 'محتاج إنترنت أول مرة بس عشان الأدوية تتحفظ على الموبايل. اتأكد من النت وافتح التطبيق تاني.';
@@ -564,6 +568,30 @@ function bpTable(s, d) {
 }
 
 // ---------- updates ----------
+// chime + spoken sentence (Arabic voice if the device has one), unless the user turned it off
+function announce(textAr, textEn) {
+  if (!store.get('snd', true)) return;
+  try {
+    const A = new (window.AudioContext || window.webkitAudioContext)(), t = A.currentTime;
+    [[784, 0], [1047, 0.16], [1319, 0.32]].forEach(([f, d]) => {
+      const o = A.createOscillator(), g = A.createGain();
+      o.type = 'sine'; o.frequency.value = f;
+      g.gain.setValueAtTime(0, t + d); g.gain.linearRampToValueAtTime(0.22, t + d + 0.02); g.gain.exponentialRampToValueAtTime(0.001, t + d + 0.6);
+      o.connect(g).connect(A.destination); o.start(t + d); o.stop(t + d + 0.65);
+    });
+    setTimeout(() => A.close(), 2000);
+  } catch {}
+  try {
+    if (!('speechSynthesis' in window)) return;
+    const say = () => {
+      const ar = speechSynthesis.getVoices().find(v => /^ar/i.test(v.lang));
+      const u = new SpeechSynthesisUtterance(ar ? textAr : textEn);
+      if (ar) { u.voice = ar; u.lang = ar.lang; } else u.lang = 'en-US';
+      u.rate = 0.95; speechSynthesis.cancel(); speechSynthesis.speak(u);
+    };
+    setTimeout(() => speechSynthesis.getVoices().length ? say() : (speechSynthesis.onvoiceschanged = () => { speechSynthesis.onvoiceschanged = null; say(); }), 900);
+  } catch {}
+}
 async function checkUpdate(manual) {
   if (manual) $('chkMsg').textContent = 'بيدوّر…';
   try {
@@ -573,6 +601,7 @@ async function checkUpdate(manual) {
     if (meta && v.version !== meta.v) {
       $('bannerText').textContent = 'فيه تحديث جديد للأدوية والأسعار';
       $('banner').classList.remove('hide'); $('navDot').classList.remove('hide');
+      if (store.get('announced') !== v.version) { store.set('announced', v.version); announce('فيه تحديث جديد لبرنامج الريّس. دوس حدّث.', 'A new El-Rayes update is available.'); }
       if (manual) $('chkMsg').textContent = 'فيه تحديث جديد! دوس "حدّث" فوق.';
     } else if (manual) $('chkMsg').textContent = 'عندك أحدث نسخة ✓';
   } catch { if (manual) $('chkMsg').textContent = 'مفيش نت دلوقتي. التطبيق شغال بالبيانات اللي على الموبايل.'; }
@@ -648,7 +677,18 @@ $('favBtn').onclick = () => {
 $('qFav').onclick = () => { renderFavs(); if (favs.length) $('favWrap').scrollIntoView({behavior: 'smooth', block: 'start'}); else $('favCount').textContent = 'افتح أي دواء ودوس ⭐ فوق على الشمال'; };
 $('updBtn').onclick = applyUpdate;
 $('chkBtn').onclick = () => checkUpdate(true);
-window.checkUpdate = checkUpdate;   // the desktop app calls this after it downloads an update
+window.checkUpdate = checkUpdate;
+function renderSettings() {
+  const fs = String(store.get('fs', 1));
+  document.querySelectorAll('#fsz button').forEach(b => b.setAttribute('aria-pressed', b.dataset.fs === fs));
+  $('sndSw').setAttribute('aria-pressed', store.get('snd', true));
+}
+$('fsz').onclick = e => {
+  const b = e.target.closest('button'); if (!b) return;
+  store.set('fs', +b.dataset.fs); document.documentElement.style.setProperty('--fs', b.dataset.fs); renderSettings();
+};
+$('sndSw').onclick = () => { store.set('snd', !store.get('snd', true)); renderSettings(); };
+$('sndTest').onclick = () => { const on = store.get('snd', true); store.set('snd', true); announce('فيه تحديث جديد لبرنامج الريّس. دوس حدّث.', 'A new El-Rayes update is available.'); store.set('snd', on); };   // the desktop app calls this after it downloads an update
 document.addEventListener('visibilitychange', () => { if (!document.hidden && D) checkUpdate(false); });
 addEventListener('online', () => { renderAbout(); if (D) checkUpdate(false); }); addEventListener('offline', renderAbout);
 
