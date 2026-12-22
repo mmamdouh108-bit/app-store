@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><defs><linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fdebb3"/><stop offset=".5" stop-color="#e2b65e"/><stop offset="1" stop-color="#a8762a"/></linearGradient>
+<linearGradient id="goldH" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff1c4"/><stop offset=".45" stop-color="#e8bf6a"/><stop offset="1" stop-color="#b9862f"/></linearGradient>
+<radialGradient id="emer" cx=".5" cy=".38" r=".75"><stop offset="0" stop-color="#11806f"/><stop offset=".6" stop-color="#0a5a50"/><stop offset="1" stop-color="#053b35"/></radialGradient>
+<linearGradient id="goldU" gradientUnits="userSpaceOnUse" x1="0" y1="200" x2="0" y2="800"><stop offset="0" stop-color="#fdebb3"/><stop offset=".5" stop-color="#e2b65e"/><stop offset="1" stop-color="#a8762a"/></linearGradient></defs><rect width="1024" height="1024" rx="230" fill="#fdf8ee"/>
+<g transform="translate(512 430) scale(.86) translate(-512 -470)"><circle cx="512" cy="470" r="330" fill="#f3ead6"/><g transform="rotate(-38 512 470)">
+<rect x="262" y="372" width="500" height="196" rx="98" fill="#0f766e"/>
+<path d="M512 372 H664 A98 98 0 0 1 664 568 H512 Z" fill="url(#goldH)"/>
+<rect x="290" y="398" width="200" height="34" rx="17" fill="#fff" opacity=".18"/>
+</g><g fill="none" stroke-linecap="round">
+<path d="M330 760 C420 760 430 680 380 640 C330 600 360 540 440 540 C540 540 560 470 500 430 C440 390 470 320 560 300 C640 282 690 300 720 330" stroke="#fdf8ee" stroke-width="46"/>
+<path d="M330 760 C420 760 430 680 380 640 C330 600 360 540 440 540 C540 540 560 470 500 430 C440 390 470 320 560 300 C640 282 690 300 720 330" stroke="#0b3b37" stroke-width="30"/>
+</g>
+<g transform="translate(730 342) rotate(40)"><ellipse rx="40" ry="27" fill="#0b3b37"/><circle cx="10" cy="-9" r="6" fill="#fdf8ee"/><path d="M39 0 L62 0 M62 0 L72 -8 M62 0 L72 8" stroke="#ff7a59" stroke-width="5" stroke-linecap="round" fill="none"/></g>
+</g><text x="512" y="905" text-anchor="middle" font-family="PAC" font-size="130" fill="#0b3b37">El-Rayés</text></svg>

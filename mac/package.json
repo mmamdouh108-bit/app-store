@@ -8,6 +8,9 @@
  "license": "ISC",
  "devDependencies": {
   "@electron/packager": "^20.3.1",
+  "@fontsource/dancing-script": "^5.3.1",
+  "@fontsource/great-vibes": "^5.3.1",
+  "@fontsource/pacifico": "^5.3.1",
   "@fontsource/playfair-display": "^5.3.1",
   "electron": "^45.8.2"
  },
