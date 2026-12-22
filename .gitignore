@@ -8,4 +8,4 @@ mac/web/
 .env.*
 
 # rendered previews of the logo concepts (made from the SVGs by logo/render.js)
-logo/concepts/[A-Z]-*.png
+logo/concepts/[A-Z]*-[0-9]*.png
