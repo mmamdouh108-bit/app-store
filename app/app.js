@@ -23,7 +23,7 @@ const egp = p => p == null ? '—' : `${num(p)} EGP`;
 const byPrice = (a, b) => (D.rows[a][6] ?? 1e9) - (D.rows[b][6] ?? 1e9);
 const PL = {s: ['آمن غالباً', 's'], c: ['بحذر', 'c'], x: ['تجنّبه', 'x'], '-': ['لا ينطبق', '']};
 const FOOD = {b: 'قبل الأكل', a: 'بعد/مع الأكل', n: 'أي وقت', '-': 'مش بالفم'};
-const toast = async (btn, text) => { try { await navigator.clipboard.writeText(text); const o = btn.textContent; btn.textContent = 'اتنسخ ✓'; setTimeout(() => btn.textContent = o, 1500); } catch { btn.textContent = 'مقدرتش أنسخ'; } };
+const toast = async (btn, text) => { try { await navigator.clipboard.writeText(text); const o = btn.textContent; btn.textContent = t('اتنسخ ✓'); setTimeout(() => btn.textContent = o, 1500); } catch { btn.textContent = 'مقدرتش أنسخ'; } };
 
 // ---------- loading ----------
 async function fetchJSON(url, onProg) {
@@ -45,8 +45,10 @@ async function load() {
   try {
     const [d, c] = await Promise.all([
       fetchJSON('data/drugs.json', n => { $('loadText').textContent = `بيجهز الأدوية لأول مرة… ${(n / 1048576).toFixed(1)} MB`; $('progBar').style.width = Math.min(100, n / 28500) + '%'; }),
-      fetchJSON('data/clinical.json')
+      fetchJSON('data/clinical.json'),
+      fetchJSON('data/i18n.json').then(x => I18N.add(x)).catch(() => {})
     ]);
+    I18N.refresh();
     D = d; C = c; meta = d.meta; scimap = c.scimap;
     OTC = new Set(C.otc || []); CATX = (C.cat || []).map(x => new RegExp('\\b(?:' + x[0] + ')'));
     FDX = new Map(); for (const [t, tag, txt] of C.fd || []) (FDX.get(t) || FDX.set(t, []).get(t)).push(txt);
@@ -66,7 +68,7 @@ async function load() {
     $('symChips').innerHTML = C.sym.map((s, n) => `<button class="chip${n >= 18 ? ' hide' : ''}" data-sym="${n}">${esc(s[0].split('|')[0])}</button>`).join('') + `<button class="chip" id="symMore" style="font-weight:600">كل الأعراض (${num(C.sym.length)}) ▾</button>`;
     doSearch(); renderCheck(); renderAbout(); renderCalc(); renderSettings();
     const runV = store.get('runV');
-    if (runV && runV !== meta.v) announce('تم تحديث البرنامج للنسخة الجديدة.', 'El-Rayes has been updated.');
+    if (runV && runV !== meta.v) announce('تم تحديث البرنامج للنسخة الجديدة.', 'El-Rayes has been updated to the new version.', 'El-Rayés a été mis à jour.');
     store.set('runV', meta.v);
     checkUpdate(false);
   } catch (e) {
@@ -91,7 +93,7 @@ function search(q, limit = 60, filter) {
 }
 function itemHTML(i, extra = '') {
   const r = D.rows[i], st = rxStatus(i);
-  return `<li><button class="item" data-i="${i}"><span class="nm en blk">${esc(r[0])}</span><span class="pill en">${egp(r[6])}</span><span class="ar">${esc(r[1])}${st ? `<span class="tg ${st}">${st === 'rx' ? 'بروشتة' : 'من غير روشتة'}</span>` : ''}${extra}</span><span class="ing en blk">${esc(D.sci[r[2]])}</span></button></li>`;
+  return `<li><button class="item" data-i="${i}"><span class="nm en blk">${esc(r[0])}</span><span class="pill en">${egp(r[6])}</span><span class="ar"><span class="arn">${esc(r[1])}</span>${st ? `<span class="tg ${st}">${st === 'rx' ? 'بروشتة' : 'من غير روشتة'}</span>` : ''}${extra}</span><span class="ing en blk">${esc(D.sci[r[2]])}</span></button></li>`;
 }
 // product category (for products without a monograph): skin care, sunscreen, baby milk…
 function catOf(i) {
@@ -186,7 +188,7 @@ function adviceText(i) {
   const r = D.rows[i], {keys} = tagsOf(i);
   const food = [...new Set(keys.map(k => C.ex[k]?.f).filter(f => f && f !== '-'))];
   const tips = keys.map(k => C.ex[k]?.a).filter(Boolean);
-  return [`${r[1] || r[0]}`, food.length ? `• يتاخد: ${food.map(f => FOOD[f]).join(' / ')}` : '', ...tips.map(t => '• ' + t), ...foodOf(keys).map(t => '• ' + t)].filter(Boolean).join('\n');
+  return [I18N.lang === 'ar' ? (r[1] || r[0]) : r[0], food.length ? `• يتاخد: ${food.map(f => FOOD[f]).join(' / ')}` : '', ...tips.map(t => '• ' + t), ...foodOf(keys).map(t => '• ' + t)].filter(Boolean).map(t).join('\n');
 }
 const pedKey = keys => keys.find(k => C.peds[k]);
 function safetyHTML(keys, local) {
@@ -251,7 +253,7 @@ function renderTab() {
         <div class="row2"><button class="btn ghost" id="cpCat">انسخ النصايح</button></div></div>
         <div class="note">دي معلومات عامة عن نوع المنتج، لأن المكونات بالتفصيل مش متسجلة. ${D.sci[r[2]] ? 'المكونات: <span class="en">' + esc(D.sci[r[2]]) + '</span>' : ''}</div>`
         : `<div class="note">مفيش معلومات علمية عن المنتج ده لسه. تقدر تشوف المثيل والبديل.</div>`;
-      $('cpCat')?.addEventListener('click', e => toast(e.target, [r[1] || r[0], ...cat[3].map(t => '• ' + t)].join('\n')));
+      $('cpCat')?.addEventListener('click', e => toast(e.target, [I18N.lang === 'ar' ? (r[1] || r[0]) : r[0], ...cat[3].map(t => '• ' + t)].map(t).join('\n')));
       return;
     }
     const food = [...new Set(keys.map(k => C.ex[k]?.f).filter(f => f && f !== '-'))];
@@ -569,7 +571,8 @@ function bpTable(s, d) {
 
 // ---------- updates ----------
 // chime + spoken sentence (Arabic voice if the device has one), unless the user turned it off
-function announce(textAr, textEn) {
+function announce(textAr, textEn, textFr) {
+  const L = I18N.lang, text = L === 'fr' ? textFr : L === 'en' ? textEn : textAr;
   if (!store.get('snd', true)) return;
   try {
     const A = new (window.AudioContext || window.webkitAudioContext)(), t = A.currentTime;
@@ -582,13 +585,13 @@ function announce(textAr, textEn) {
     setTimeout(() => A.close(), 2000);
   } catch {}
   // the Mac app speaks with the system voice (more reliable than the browser's)
-  if (window.elrayes?.say) { setTimeout(() => window.elrayes.say(textAr, textEn), 900); return; }
+  if (window.elrayes?.say && (L === 'ar' || window.elrayes.lang)) { setTimeout(() => window.elrayes.say(L === 'ar' ? textAr : '', L === 'ar' ? textEn : text, L), 900); return; }
   try {
     if (!('speechSynthesis' in window)) return;
     const say = () => {
-      const ar = speechSynthesis.getVoices().find(v => /^ar/i.test(v.lang));
-      const u = new SpeechSynthesisUtterance(ar ? textAr : textEn);
-      if (ar) { u.voice = ar; u.lang = ar.lang; } else u.lang = 'en-US';
+      const vs = speechSynthesis.getVoices(), v = vs.find(x => x.lang.toLowerCase().startsWith(L));
+      const u = new SpeechSynthesisUtterance(v || L !== 'ar' ? text : textEn);
+      if (v) { u.voice = v; u.lang = v.lang; } else u.lang = L === 'fr' ? 'fr-FR' : 'en-US';
       u.rate = 0.95; speechSynthesis.cancel(); speechSynthesis.speak(u);
     };
     setTimeout(() => speechSynthesis.getVoices().length ? say() : (speechSynthesis.onvoiceschanged = () => { speechSynthesis.onvoiceschanged = null; say(); }), 900);
@@ -603,7 +606,7 @@ async function checkUpdate(manual) {
     if (meta && v.version !== meta.v) {
       $('bannerText').textContent = 'فيه تحديث جديد للأدوية والأسعار';
       $('banner').classList.remove('hide'); $('navDot').classList.remove('hide');
-      if (store.get('announced') !== v.version) { store.set('announced', v.version); announce('فيه تحديث جديد لبرنامج الريّس. دوس حدّث.', 'A new El-Rayes update is available.'); }
+      if (store.get('announced') !== v.version) { store.set('announced', v.version); announce('فيه تحديث جديد لبرنامج الريّس. دوس حدّث.', 'A new El-Rayes update is available. Press Update.', 'Une nouvelle mise à jour d’El-Rayés est disponible. Appuyez sur Mettre à jour.'); }
       if (manual) $('chkMsg').textContent = 'فيه تحديث جديد! دوس "حدّث" فوق.';
     } else if (manual) $('chkMsg').textContent = 'عندك أحدث نسخة ✓';
   } catch { if (manual) $('chkMsg').textContent = 'مفيش نت دلوقتي. التطبيق شغال بالبيانات اللي على الموبايل.'; }
@@ -690,10 +693,14 @@ $('fsz').onclick = e => {
   store.set('fs', +b.dataset.fs); document.documentElement.style.setProperty('--fs', b.dataset.fs); renderSettings();
 };
 $('sndSw').onclick = () => { store.set('snd', !store.get('snd', true)); renderSettings(); };
-$('sndTest').onclick = () => { const on = store.get('snd', true); store.set('snd', true); announce('فيه تحديث جديد لبرنامج الريّس. دوس حدّث.', 'A new El-Rayes update is available.'); store.set('snd', on); };   // the desktop app calls this after it downloads an update
+$('sndTest').onclick = () => { const on = store.get('snd', true); store.set('snd', true); announce('فيه تحديث جديد لبرنامج الريّس. دوس حدّث.', 'A new El-Rayes update is available. Press Update.', 'Une nouvelle mise à jour d’El-Rayés est disponible. Appuyez sur Mettre à jour.'); store.set('snd', on); };   // the desktop app calls this after it downloads an update
 document.addEventListener('visibilitychange', () => { if (!document.hidden && D) checkUpdate(false); });
 addEventListener('online', () => { renderAbout(); if (D) checkUpdate(false); }); addEventListener('offline', renderAbout);
 
+document.addEventListener('click', e => { const b = e.target.closest('[data-lang]'); if (b) I18N.setLang(b.dataset.lang); });
+I18N.start();
+window.elrayes?.lang?.(I18N.lang);
+addEventListener('langchange', () => { window.elrayes?.lang?.(I18N.lang); if (D) { renderSettings(); if (cur != null) renderTab(); } });
 $('q').value = store.get('q', '');
 show(store.get('view', 'search'));
 if ('serviceWorker' in navigator && !/Electron/.test(navigator.userAgent)) navigator.serviceWorker.register('sw.js').catch(() => {});

@@ -1,0 +1,160 @@
+0	Fever	Fièvre
+1	Headache	Mal de tête
+2	Migraine	Migraine
+3	Pain	Douleur
+4	Toothache	Mal de dents
+5	Joint pain	Douleurs articulaires
+6	Muscle spasm	Contracture musculaire
+7	Nerve pain	Douleur neuropathique
+8	Dry cough	Toux sèche
+9	Productive cough	Toux grasse
+10	Common cold	Rhume
+11	Blocked nose	Nez bouché
+12	Allergy	Allergie
+13	Asthma	Asthme
+14	Eye allergy	Allergie oculaire
+15	Sore throat	Mal de gorge
+16	Ear infection	Otite
+17	Sinusitis	Sinusite
+18	Urinary tract infection	Infection urinaire
+19	Heartburn	Brûlures d’estomac
+20	Peptic ulcer	Ulcère
+21	Nausea	Nausées
+22	Diarrhoea	Diarrhée
+23	Dysentery	Dysenterie
+24	Constipation	Constipation
+25	Colic	Coliques
+26	Irritable bowel	Côlon irritable
+27	Bloating / gas	Ballonnements
+28	Worms	Vers intestinaux
+29	Haemorrhoids	Hémorroïdes
+30	Varicose veins	Varices
+31	Dizziness / vertigo	Vertiges
+32	Insomnia	Insomnie
+33	Depression	Dépression
+34	Anxiety	Anxiété
+35	Epilepsy	Épilepsie
+36	High blood pressure	Hypertension
+37	Diabetes	Diabète
+38	Cholesterol	Cholestérol
+39	Blood thinners	Anticoagulants
+40	Angina	Angine de poitrine
+41	Heart failure	Insuffisance cardiaque
+42	Gout	Goutte
+43	Thyroid	Thyroïde
+44	Prostate	Prostate
+45	Overactive bladder	Vessie hyperactive
+46	Erectile dysfunction	Troubles de l’érection
+47	Premature ejaculation	Éjaculation précoce
+48	Contraception	Contraception
+49	Infertility	Infertilité
+50	Vaginal thrush	Mycose vaginale
+51	Skin fungus	Mycose cutanée
+52	Nail fungus	Mycose des ongles
+53	Dandruff	Pellicules
+54	Acne	Acné
+55	Eczema	Eczéma
+56	Psoriasis	Psoriasis
+57	Melasma	Mélasma
+58	Scabies	Gale
+59	Herpes	Herpès
+60	Burns	Brûlures
+61	Infected wounds	Plaies infectées
+62	Anaemia	Anémie
+63	Osteoporosis	Ostéoporose
+64	Bleeding	Saignement
+65	Alzheimer’s	Alzheimer
+66	Parkinson’s	Parkinson
+67	ADHD	TDAH
+68	Weight loss	Perte de poids
+69	Quitting smoking	Arrêt du tabac
+70	Hepatitis C	Hépatite C
+71	Hepatitis B	Hépatite B
+72	Glaucoma	Glaucome
+73	Metformin	Metformine
+74	Low	Faible
+75	Neutral or slight loss	Neutre ou légère perte
+76	First choice in most cases.	Premier choix dans la plupart des cas.
+77	Sulfonylureas	Sulfamides hypoglycémiants
+78	High	Élevé
+79	Gain	Prise
+80	Cheap and strong, but a risk of hypoglycaemia, especially in the elderly.	Bon marché et puissant, mais risque d’hypoglycémie, surtout chez le sujet âgé.
+81	DPP-4 inhibitors (gliptins)	Inhibiteurs de la DPP-4 (gliptines)
+82	Neutral	Neutre
+83	Very safe, moderate effect.	Très bien toléré, effet modéré.
+84	SGLT2 inhibitors (gliflozins)	Inhibiteurs du SGLT2 (gliflozines)
+85	Loss	Perte
+86	Protects the heart and kidneys.	Protège le cœur et les reins.
+87	Pioglitazone	Pioglitazone
+88	Contraindicated in heart failure.	Contre-indiquée en cas d’insuffisance cardiaque.
+89	Repaglinide	Répaglinide
+90	Moderate	Modéré
+91	Slight gain	Légère prise
+92	Before meals.	Avant les repas.
+93	GLP-1 injections	Injections d’agonistes du GLP-1
+94	Marked loss	Perte importante
+95	Protects the heart and helps weight loss.	Protège le cœur et fait maigrir.
+96	Tirzepatide	Tirzépatide
+97	Very marked loss	Perte très importante
+98	Strongest effect of all non-insulin tablets and injections.	Effet le plus puissant parmi les traitements non insuliniques.
+99	Insulin	Insuline
+100	No ceiling effect; the doctor sets the dose from the readings.	Pas d’effet plafond ; le médecin ajuste la dose selon les glycémies.
+101	ACE inhibitors (-pril)	IEC (-pril)
+102	Contraindicated in pregnancy. May cause a dry cough.	Contre-indiqués pendant la grossesse. Peuvent provoquer une toux sèche.
+103	ARBs (-sartan)	ARA II (-sartan)
+104	Contraindicated in pregnancy. No cough.	Contre-indiqués pendant la grossesse. Pas de toux.
+105	Calcium channel blockers	Inhibiteurs calciques
+106	May cause ankle swelling.	Peuvent provoquer des œdèmes des chevilles.
+107	Thiazide diuretics	Diurétiques thiazidiques
+108	Cheap and effective; lower potassium.	Bon marché et efficaces ; font baisser le potassium.
+109	Beta blockers (-olol)	Bêtabloquants (-olol)
+110	Suitable with heart disease or a fast pulse.	Adaptés en cas de maladie cardiaque ou de pouls rapide.
+111	Less salt	Moins de sel
+112	Weight loss	Perte de poids
+113	~1 per kg	~1 par kg
+114	DASH diet (vegetables, fruit, low fat)	Régime DASH (légumes, fruits, peu de graisses)
+115	Regular exercise	Activité physique régulière
+116	Less alcohol / smoking	Moins d’alcool / de tabac
+117	every 6 hours	toutes les 6 heures
+118	Under 3 months: only under a doctor’s supervision	Moins de 3 mois : uniquement sous contrôle médical
+119	Drops 100 mg/mL	Gouttes 100 mg/mL
+120	every 8 hours after food	toutes les 8 heures après le repas
+121	From 3 months (and 5 kg or more)	À partir de 3 mois (et 5 kg ou plus)
+122	Not with severe dehydration, chickenpox, or asthma that worsens with painkillers.	Pas en cas de déshydratation sévère, de varicelle ou d’asthme aggravé par les antalgiques.
+123	every 12 hours for 5 to 10 days	toutes les 12 heures pendant 5 à 10 jours
+124	For otitis media or resistance the doctor may increase to 45 mg/kg every 12 hours.	En cas d’otite moyenne ou de résistance, le médecin peut monter jusqu’à 45 mg/kg toutes les 12 heures.
+125	Dose calculated on amoxicillin only. For otitis media the doctor may use 45 mg/kg every 12 hours with the ES formulation.	Dose calculée sur l’amoxicilline seule. En cas d’otite moyenne, le médecin peut utiliser 45 mg/kg toutes les 12 heures avec la formule ES.
+126	once a day for 3 days	une fois par jour pendant 3 jours
+127	From 6 months	À partir de 6 mois
+128	For tonsillitis (Strep): 12 mg/kg for 5 days.	En cas d’angine (streptocoque) : 12 mg/kg pendant 5 jours.
+129	every 12 hours	toutes les 12 heures
+130	every 12 hours (or 8 mg/kg once daily)	toutes les 12 heures (ou 8 mg/kg une fois par jour)
+131	every 12 hours after food	toutes les 12 heures après le repas
+132	From 3 months	À partir de 3 mois
+133	every 12 hours with food	toutes les 12 heures pendant le repas
+134	every 8 hours	toutes les 8 heures
+135	every 6 hours on an empty stomach	toutes les 6 heures à jeun
+136	For amoebic dysentery the doctor may increase to 15 mg/kg every 8 hours.	En cas de dysenterie amibienne, le médecin peut monter jusqu’à 15 mg/kg toutes les 8 heures.
+137	From 6 weeks	À partir de 6 semaines
+138	Dose calculated on trimethoprim (TMP).	Dose calculée sur le triméthoprime (TMP).
+139	once a day (6 mg/kg on day 1, then 3 mg/kg)	une fois par jour (6 mg/kg le premier jour, puis 3 mg/kg)
+140	4 times a day for 5 days (chickenpox)	4 fois par jour pendant 5 jours (varicelle)
+141	From 2 years	À partir de 2 ans
+142	up to 3 times a day before food	jusqu’à 3 fois par jour avant le repas
+143	Shortest possible course (one week at most).	Durée la plus courte possible (une semaine au maximum).
+144	single dose (may be repeated after 8 hours)	dose unique (peut être répétée après 8 heures)
+145	once in the morning after breakfast for 3 to 5 days	une fois le matin après le petit-déjeuner pendant 3 à 5 jours
+146	3 times a day	3 fois par jour
+147	An inhaler or nebuliser is better than syrup during attacks.	Un inhalateur ou une nébulisation vaut mieux que le sirop en cas de crise.
+148	6 months – 3 years (0.05 mg/kg)	6 mois – 3 ans (0.05 mg/kg)
+149	twice a day	deux fois par jour
+150	Over 3 years	Plus de 3 ans
+151	2 – 6 years	2 – 6 ans
+152	6 – 12 years	6 – 12 ans
+153	12 years and over	12 ans et plus
+154	once a day	une fois par jour
+155	6 years and over	6 ans et plus
+156	6 – 11 months	6 – 11 mois
+157	1 – 5 years	1 – 5 ans
+158	6 – 11 years	6 – 11 ans
+159	6 months – 2 years	6 mois – 2 ans

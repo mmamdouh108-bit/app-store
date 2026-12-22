@@ -82,33 +82,45 @@ async function checkForUpdate() {
 
 function notify(v) {
   if (!Notification.isSupported()) return;
+  const m = MSG.update[uiLang];
   const n = new Notification({
-    title: 'El-Rayés — فيه تحديث جديد',
-    body: (v.notes || 'أدوية وأسعار جديدة') + '\nدوس هنا عشان تفتح النسخة الجديدة',
+    title: m[0],
+    body: (uiLang === 'ar' ? (v.notes || 'أدوية وأسعار جديدة') + '\n' : '') + m[1],
     silent: false
   });
   n.on('click', () => { if (!win) createWindow(); else { win.show(); win.reload(); } });
   n.show();
 }
 
-// speak with the macOS voice: an Arabic voice if one is installed, otherwise the English sentence
-let arVoice;   // undefined: not looked up yet, null: none installed
-function findArabicVoice(cb) {
-  if (arVoice !== undefined) return cb(arVoice);
+// macOS voices: the first installed voice for a language (ar_, en_, fr_), if any
+const voices = {};
+function findVoice(lang, cb) {
+  if (lang in voices) return cb(voices[lang]);
   execFile('say', ['-v', '?'], (err, out) => {
-    const line = !err && String(out).split('\n').find(l => /\sar[_-]/.test(l));
-    arVoice = line ? line.split(/\s{2,}/)[0].trim() : null;
-    cb(arVoice);
+    const line = !err && String(out).split('\n').find(l => new RegExp(`\\s${lang}[_-]`).test(l));
+    voices[lang] = line ? line.split(/\s{2,}/)[0].trim() : null;
+    cb(voices[lang]);
   });
 }
-function ipcSay(ar, en) {
+let uiLang = 'ar';                  // the language chosen in the app (sent by the page)
+// speak: Arabic text with an Arabic voice when there is one, otherwise the English/French text
+function ipcSay(ar, text, lang) {
   if (process.platform !== 'darwin') return;
-  findArabicVoice(v => {
-    const args = v ? ['-v', v, ar.slice(0, 200)] : [en.slice(0, 200)];
-    execFile('say', args, () => {});
-  });
+  lang = lang || 'ar';
+  const speak = (v, t) => execFile('say', v ? ['-v', v, t.slice(0, 240)] : [t.slice(0, 240)], () => {});
+  if (lang === 'ar') return findVoice('ar', v => v && ar ? speak(v, ar) : findVoice('en', e => speak(e, text)));
+  findVoice(lang, v => speak(v, text));
 }
-ipcMain.on('say', (_e, ar, en) => ipcSay(String(ar), String(en)));
+ipcMain.on('say', (_e, ar, text, lang) => ipcSay(String(ar || ''), String(text || ''), ['ar', 'en', 'fr'].includes(lang) ? lang : 'ar'));
+ipcMain.on('lang', (_e, l) => { if (['ar', 'en', 'fr'].includes(l)) uiLang = l; });
+const MSG = {
+  ready: { ar: ['El-Rayés — نسخة جديدة من البرنامج', 'دوس هنا عشان يفتح من جديد بالنسخة الجديدة', 'فيه نسخة جديدة من برنامج الريّس. دوس على التنبيه عشان يفتح من جديد.'],
+           en: ['El-Rayés — new app version', 'Click here to restart with the new version', 'A new version of El-Rayes is ready. Click the notification to restart.'],
+           fr: ['El-Rayés — nouvelle version', 'Cliquez ici pour redémarrer avec la nouvelle version', 'Une nouvelle version d’El-Rayés est prête. Cliquez sur la notification pour redémarrer.'] },
+  update: { ar: ['El-Rayés — فيه تحديث جديد', 'دوس هنا عشان تفتح النسخة الجديدة'],
+            en: ['El-Rayés — new update', 'Click here to open the new version'],
+            fr: ['El-Rayés — nouvelle mise à jour', 'Cliquez ici pour ouvrir la nouvelle version'] }
+};
 
 
 // ---------- updating the app itself (icon, voice, built-in files) ----------
@@ -150,11 +162,12 @@ async function checkForShellUpdate() {
     await run('/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister', ['-f', bundle]);
     shellReady = true;
     if (Notification.isSupported()) {
-      const n = new Notification({ title: 'El-Rayés — نسخة جديدة من البرنامج', body: (info.notes || 'البرنامج اتحدّث') + '\nدوس هنا عشان يفتح من جديد بالنسخة الجديدة' });
+      const m = MSG.ready[uiLang];
+      const n = new Notification({ title: m[0], body: (uiLang === 'ar' && info.notes ? info.notes + '\n' : '') + m[1] });
       n.on('click', () => { app.relaunch(); app.exit(0); });
       n.show();
     }
-    ipcSay('فيه نسخة جديدة من برنامج الريّس. دوس على التنبيه عشان يفتح من جديد.', 'A new version of El-Rayes is ready. Click the notification to restart.');
+    ipcSay(MSG.ready.ar[2], MSG.ready[uiLang][2], uiLang);
   } catch (e) {
     console.error('app update failed', e);
   }
