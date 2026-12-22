@@ -147,6 +147,7 @@ async function checkForShellUpdate() {
     }
     await run('codesign', ['--force', '--deep', '--sign', '-', bundle]);
     await run('touch', [bundle]);                            // makes Finder and the Dock pick up the new icon
+    await run('/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister', ['-f', bundle]);
     shellReady = true;
     if (Notification.isSupported()) {
       const n = new Notification({ title: 'El-Rayés — نسخة جديدة من البرنامج', body: (info.notes || 'البرنامج اتحدّث') + '\nدوس هنا عشان يفتح من جديد بالنسخة الجديدة' });

@@ -11,5 +11,9 @@ osascript -e 'quit app "El-Rayes"' 2>/dev/null
 ditto "El-Rayes.app" "/Applications/El-Rayes.app" || { echo "حصلت مشكلة في النسخ"; read -n1; exit 1; }
 xattr -cr "/Applications/El-Rayes.app"
 codesign --force --deep --sign - "/Applications/El-Rayes.app" 2>/dev/null
+# make Finder and the Dock show the new icon (macOS keeps old icons in a cache)
+touch "/Applications/El-Rayes.app"
+/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister -f "/Applications/El-Rayes.app" 2>/dev/null
+killall Dock 2>/dev/null
 echo "تم التثبيت ✓  البرنامج موجود في Applications باسم El-Rayés"
 open "/Applications/El-Rayes.app"
