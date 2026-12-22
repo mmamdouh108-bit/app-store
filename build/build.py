@@ -262,6 +262,7 @@ vf = os.path.join(APP, 'version.json')
 vj = json.load(open(vf, encoding='utf-8'))
 vj['files'] = sorted(os.path.relpath(os.path.join(d, n), APP).replace(os.sep, '/')
                      for d, _, ns in os.walk(APP) for n in ns
-                     if n not in ('version.json', 'sw.js') and not n.startswith('.'))
+                     if n not in ('version.json', 'sw.js') and not n.startswith('.')
+                     and not os.path.relpath(d, APP).replace(os.sep, '/').startswith('shell'))
 json.dump(vj, open(vf, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('files listed in version.json:', len(vj['files']))

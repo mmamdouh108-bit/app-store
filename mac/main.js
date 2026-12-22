@@ -6,6 +6,7 @@ const { app, BrowserWindow, protocol, shell, Menu, Notification, net, ipcMain } 
 const { execFile } = require('child_process');
 const path = require('path');
 const fs = require('fs');
+const crypto = require('crypto');
 
 const pkg = require('./package.json');
 const REMOTE = (process.env.EGD_UPDATE_URL || pkg.updateUrl || '').replace(/\/?$/, '/');   // hosted copy of the web app, e.g. https://user.github.io/repo/
@@ -65,6 +66,7 @@ async function download(v) {
 }
 
 async function checkForUpdate() {
+  checkForShellUpdate();
   if (busy) return; busy = true;
   try {
     const v = await getRemote();
@@ -99,13 +101,63 @@ function findArabicVoice(cb) {
     cb(arVoice);
   });
 }
-ipcMain.on('say', (_e, ar, en) => {
+function ipcSay(ar, en) {
   if (process.platform !== 'darwin') return;
   findArabicVoice(v => {
     const args = v ? ['-v', v, ar.slice(0, 200)] : [en.slice(0, 200)];
     execFile('say', args, () => {});
   });
-});
+}
+ipcMain.on('say', (_e, ar, en) => ipcSay(String(ar), String(en)));
+
+
+// ---------- updating the app itself (icon, voice, built-in files) ----------
+// The hosted copy has shell/shell.json listing the newest app files (app.asar, the icon) with their sha256.
+// When it is newer than this app, they are downloaded, checked, and swapped into the app bundle;
+// the bundle is re-signed (ad hoc) and the app restarts into the new version.
+let shellReady = false;
+const sha256 = buf => crypto.createHash('sha256').update(buf).digest('hex');
+const run = (cmd, args) => new Promise(res => execFile(cmd, args, err => res(!err)));
+
+async function checkForShellUpdate() {
+  const TEST = process.env.EGD_TEST_RESOURCES;             // for testing on a copy of the app's files
+  if (!TEST && (!app.isPackaged || process.platform !== 'darwin' || !/^https:\/\//.test(REMOTE))) return;
+  if (shellReady) return;
+  try {
+    const r = await net.fetch(REMOTE + 'shell/shell.json?t=' + Date.now(), { cache: 'no-store' });
+    if (!r.ok) return;
+    const info = await r.json();
+    if (!newer(info.version, pkg.version) || !Array.isArray(info.files)) return;
+    const res = TEST || process.resourcesPath;               // .../El-Rayes.app/Contents/Resources
+    const bundle = path.resolve(res, '..', '..');
+    const targets = { 'app.asar': path.join(res, 'app.asar'), 'icon.icns': path.join(res, 'electron.icns') };
+    const got = [];
+    for (const f of info.files) {
+      if (!targets[f.name]) continue;
+      const d = await net.fetch(REMOTE + 'shell/' + f.name + '?v=' + encodeURIComponent(info.version), { cache: 'no-store' });
+      if (!d.ok) return;
+      const buf = Buffer.from(await d.arrayBuffer());
+      if (sha256(buf) !== f.sha256) return;                  // refuse a damaged download
+      got.push([targets[f.name], buf]);
+    }
+    if (!got.length) return;
+    for (const [dest, buf] of got) {                         // write next to the file, then swap in one step
+      fs.writeFileSync(dest + '.new', buf);
+      fs.renameSync(dest + '.new', dest);
+    }
+    await run('codesign', ['--force', '--deep', '--sign', '-', bundle]);
+    await run('touch', [bundle]);                            // makes Finder and the Dock pick up the new icon
+    shellReady = true;
+    if (Notification.isSupported()) {
+      const n = new Notification({ title: 'El-Rayés — نسخة جديدة من البرنامج', body: (info.notes || 'البرنامج اتحدّث') + '\nدوس هنا عشان يفتح من جديد بالنسخة الجديدة' });
+      n.on('click', () => { app.relaunch(); app.exit(0); });
+      n.show();
+    }
+    ipcSay('فيه نسخة جديدة من برنامج الريّس. دوس على التنبيه عشان يفتح من جديد.', 'A new version of El-Rayes is ready. Click the notification to restart.');
+  } catch (e) {
+    console.error('app update failed', e);
+  }
+}
 
 // check when the app opens, every 30 minutes, and right after the Mac reconnects to the internet
 function watchConnection() {
