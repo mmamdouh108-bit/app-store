@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><defs><linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fdebb3"/><stop offset=".5" stop-color="#e2b65e"/><stop offset="1" stop-color="#a8762a"/></linearGradient>
+<linearGradient id="goldH" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff1c4"/><stop offset=".45" stop-color="#e8bf6a"/><stop offset="1" stop-color="#b9862f"/></linearGradient>
+<radialGradient id="emer" cx=".5" cy=".38" r=".75"><stop offset="0" stop-color="#11806f"/><stop offset=".6" stop-color="#0a5a50"/><stop offset="1" stop-color="#053b35"/></radialGradient>
+<linearGradient id="goldU" gradientUnits="userSpaceOnUse" x1="0" y1="200" x2="0" y2="800"><stop offset="0" stop-color="#fdebb3"/><stop offset=".5" stop-color="#e2b65e"/><stop offset="1" stop-color="#a8762a"/></linearGradient></defs><rect width="1024" height="1024" rx="230" fill="url(#emer)"/>
+<g transform="translate(512 300) scale(0.5) translate(-512 -490)"><g fill="none" stroke="url(#goldU)" stroke-linecap="round" stroke-linejoin="round" stroke-width="22">
+<path d="M290 318 H734"/>
+<path d="M300 318 C312 462 402 540 512 548 C622 540 712 462 724 318"/>
+<path d="M512 548 V742"/>
+<path d="M410 768 C450 744 574 744 614 768"/>
+</g>
+<path d="M348 350 C366 428 412 478 466 500" fill="none" stroke="#fff3cc" stroke-width="8" stroke-linecap="round" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#fff3d0">
+<path d="M600 752 C650 730 630 700 560 696 C470 690 432 672 470 652 C500 640 560 640 590 626 C622 608 600 586 540 582 C470 576 400 560 344 500 C290 440 268 360 286 296 C304 232 380 206 448 224 C500 238 530 270 540 300" stroke-width="26"/>
+<path d="M600 752 C614 745 620 756 612 764" stroke-width="14"/>
+</g>
+<path d="M512 630 V654" stroke="#0c5e54" stroke-width="44"/><path d="M512 620 V664" stroke="url(#goldU)" stroke-width="22"/>
+<g transform="translate(546 318) rotate(72)"><ellipse rx="34" ry="22" fill="#fff3d0"/><circle cx="8" cy="-8" r="5" fill="#053b35"/><path d="M33 0 L54 0 M54 0 L63 -7 M54 0 L63 7" stroke="#ff7a59" stroke-width="4" stroke-linecap="round" fill="none"/></g>
+</g>
+<text x="512" y="700" text-anchor="middle" font-family="PA" font-weight="700" font-size="250" fill="#fff8e6">الريّس</text>
+<path d="M300 770 H724" stroke="url(#goldH)" stroke-width="4"/>
+<text x="512" y="850" text-anchor="middle" font-family="PF" font-weight="700" font-size="58" fill="url(#goldH)" letter-spacing="10">EL-RAYÉS</text></svg>
