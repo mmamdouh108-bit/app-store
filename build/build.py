@@ -17,7 +17,9 @@ _sp.run([sys.executable, os.path.join(HERE, 'supplies.py')], check=True)
 OUT = os.path.join(HERE, '..', 'app', 'data')
 os.makedirs(OUT, exist_ok=True)
 
-version = sys.argv[1] if len(sys.argv) > 1 else datetime.date.today().strftime('%Y.%m.%d')
+version = sys.argv[1] if len(sys.argv) > 1 else 'auto'
+if version == 'auto':   # e.g. 2026.12.23-0317 (date and time, so a later build is always newer)
+    version = datetime.datetime.now().strftime('%Y.%m.%d-%H%M')
 notes = sys.argv[2] if len(sys.argv) > 2 else ''
 
 # ---------- monographs ----------
@@ -127,7 +129,48 @@ for i, s in enumerate(lists['sci']):
 covered = sum(1 for r in rows if r[2] in scimap)
 used = {k for v in scimap.values() for k in v}
 
+# prices set by hand win over the lists (build/price-overrides.csv: name,price)
+PO = os.path.join(HERE, 'price-overrides.csv')
+if os.path.exists(PO):
+    over = {}
+    for r in csv.DictReader(open(PO, encoding='utf-8')):
+        n, p = clean(r.get('name') or ''), (r.get('price') or '').strip()
+        try: over[n.upper()] = round(float(p), 2)
+        except ValueError: pass
+    hit = 0
+    for r in rows:
+        if r[0].upper() in over:
+            p = over[r[0].upper()]; r[6] = int(p) if p == int(p) else p; hit += 1
+    print(f'price overrides: {hit} of {len(over)} applied' + ('' if hit == len(over) else ' (check names that did not match)'))
+
 today = datetime.date.today().isoformat()
+# price changes since the last build -> app/data/changes.json (kept 120 days) and automatic notes
+old_f = os.path.join(OUT, 'drugs.json')
+changed = []
+if os.path.exists(old_f):
+    try:
+        orows = json.load(open(old_f, encoding='utf-8'))['rows']
+        oc, nc = collections.Counter(r[0] for r in orows), collections.Counter(r[0] for r in rows)
+        old = {r[0]: r[6] for r in orows if oc[r[0]] == 1}          # names that appear once: no mix-ups
+        changed = [[r[0], old[r[0]], r[6]] for r in rows if nc[r[0]] == 1 and r[0] in old
+                   and old[r[0]] is not None and r[6] is not None and old[r[0]] != r[6]]
+        added = sum(1 for r in rows if r[0] not in oc)
+    except Exception as e:
+        print('could not compare with previous prices:', e); added = 0
+else:
+    added = 0
+ch_f = os.path.join(OUT, 'changes.json')
+hist = json.load(open(ch_f, encoding='utf-8')) if os.path.exists(ch_f) else []
+cutoff = (datetime.date.today() - datetime.timedelta(days=120)).isoformat()
+hist = [h for h in hist if h[3] >= cutoff and h[0] not in {c[0] for c in changed}] + [c + [today] for c in changed]
+json.dump(hist, open(ch_f, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+print(f'price changes: {len(changed)}, new products: {added}')
+if notes == 'auto':
+    parts = []
+    if changed: parts.append(f'تحديث الأسعار: {len(changed)} صنف اتغير سعره')
+    if added: parts.append(f'{added} صنف جديد')
+    notes = '، '.join(parts) or 'تحديث البيانات'
+
 meta = {'v': version, 'date': today, 'source': 'Egyptian Drug Database (CC0), June 2026 snapshot + Egyptian Drug Authority register, Dec 2026',
         'count': len(rows), 'main': main_n}
 

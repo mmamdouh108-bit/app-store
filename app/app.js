@@ -14,7 +14,7 @@ const G = {nsaid:'NSAIDs (anti-inflammatory painkillers)',anticoag:'Anticoagulan
 
 let ST = null, D = null, C = null, hay = null, skel = null, scimap = null, bySci = null, byCls = null, keyIdx = null, meta = null;
 const tagCache = new Map(), catCache = new Map();
-let OTC = new Set(), CATX = [], CIX = null, FDX = null;
+let OTC = new Set(), CATX = [], CIX = null, FDX = null, CHG = new Map(), CHGL = [];
 const CAT_RX = new Set(['علاج الأورام', 'تطعيم', 'أدوية نفسية', 'كورتيزون', 'محاليل طبية']);
 let favs = store.get('fav', []);
 document.documentElement.style.setProperty('--fs', store.get('fs', 1));
@@ -47,7 +47,8 @@ async function load() {
       fetchJSON('data/drugs.json', n => { $('loadText').textContent = `بيجهز الأدوية لأول مرة… ${(n / 1048576).toFixed(1)} MB`; $('progBar').style.width = Math.min(100, n / 28500) + '%'; }),
       fetchJSON('data/clinical.json'),
       fetchJSON('data/i18n.json').then(x => I18N.add(x)).catch(() => {}),
-      fetchJSON('data/supplies.json').then(x => window.SUP?.load(x)).catch(() => {})
+      fetchJSON('data/supplies.json').then(x => window.SUP?.load(x)).catch(() => {}),
+      fetchJSON('data/changes.json').then(x => { CHGL = x.slice().reverse(); CHG = new Map(x.map(c => [c[0], c])); }).catch(() => {})
     ]);
     I18N.refresh();
     D = d; C = c; meta = d.meta; scimap = c.scimap;
@@ -230,6 +231,7 @@ function openDetail(i, tab = 'info') {
   $('dName').textContent = r[0];
   $('dAr').textContent = r[1];
   $('dPrice').textContent = egp(r[6]);
+  const was = CHG.get(r[0]); $('dWas').textContent = was ? `كان ${egp(was[1])}` : '';
   $('dPriceNote').textContent = meta.main != null && i >= meta.main ? (r[6] == null ? 'مفيش سعر مصري متاح' : 'السعر الرسمي من هيئة الدواء') : 'سعر يونيو 2026';
   const st = rxStatus(i);
   $('dMeta').innerHTML = [st === 'rx' ? '℞ بروشتة' : st === 'otc' ? '✓ من غير روشتة' : '', ROUTE[route] || '', D.mfr[r[4]] ? `<span class="en">${esc(D.mfr[r[4]].split('>').pop().trim())}</span>` : ''].filter(Boolean).map(x => `<span>${x}</span>`).join('');
@@ -625,6 +627,9 @@ async function applyUpdate() {
 }
 function renderAbout() {
   if (!meta) return;
+  $('chgWrap').classList.toggle('hide', !CHGL.length);
+  $('chg').innerHTML = CHGL.slice(0, 40).map(c => { const up = c[2] > c[1];
+    return `<li><button class="chgRow" data-recent="${esc(c[0])}"><span class="en">${esc(c[0])}</span><b class="en ${up ? 'up' : 'dn'}">${up ? '▲' : '▼'} ${esc(egp(c[2]))}</b><small class="en muted">${esc(egp(c[1]))} · ${esc(c[3])}</small></button></li>`; }).join('');
   $('kv').innerHTML = `<div><b>${num(meta.count)}</b><span>دواء</span></div><div><b>${num(Object.keys(C.mono).length)}</b><span>مادة فعالة</span></div><div><b>${num(C.rules.length)}</b><span>قاعدة تفاعل</span></div>`;
   const log = store.get('log', []);
   $('log').innerHTML = log.length ? log.map(x => `<li><b>${esc(x.v)}</b> <span class="muted en">${esc(x.date)}</span><p>${esc(x.notes)}</p></li>`).join('') : '<li><p class="muted">دوس «دوّر على تحديث» عشان تشوف السجل.</p></li>';

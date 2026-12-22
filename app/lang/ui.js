@@ -340,4 +340,11 @@ I18N.add([
 ["3,478 دوا جديد من سجل هيئة الدواء المصرية بأسعارهم الرسمية، منهم أدوية المستشفيات والأمراض النادرة", "3,478 new drugs from the Egyptian Drug Authority register with their official prices, including hospital and rare-disease medicines", "3,478 nouveaux médicaments du registre de l’Autorité égyptienne du médicament avec leurs prix officiels, dont des médicaments hospitaliers et de maladies rares"],
 ["مفيش سعر مصري متاح", "No Egyptian price available", "Pas de prix égyptien disponible"],
 ["السعر الرسمي من هيئة الدواء", "Official Drug Authority price", "Prix officiel de l’Autorité du médicament"],
+["كان {s}", "was {s}", "avant {s}"],
+["آخر الأسعار اللي اتغيرت", "Latest price changes", "Derniers changements de prix"],
+["تحديث الأسعار: 1 صنف اتغير سعره", "Price update: 1 product(s) changed price", "Mise à jour des prix : 1 produit(s) ont changé de prix"],
+["تحديث الأسعار: 1 صنف اتغير سعره، 1 صنف جديد", "Price update: 1 product(s) changed price, 1 new product(s)", "Mise à jour des prix : 1 produit(s) ont changé de prix, 1 nouveau(x) produit(s)"],
+["1 صنف جديد", "1 new product(s)", "1 nouveau(x) produit(s)"],
+["تحديث البيانات", "Data update", "Mise à jour des données"],
+["الأسعار بتتحدّث لوحدها مرتين في اليوم، وجنب أي صنف اتغير سعره بيظهر السعر القديم", "Prices now update by themselves twice a day, and any product whose price changed shows its old price", "Les prix se mettent à jour seuls deux fois par jour, et l’ancien prix s’affiche pour tout produit dont le prix a changé"],
 ]);
