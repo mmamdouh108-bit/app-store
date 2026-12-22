@@ -124,7 +124,7 @@ app.whenReady().then(() => {
     if (!file.startsWith(base) || !fs.existsSync(file)) return new Response('Not found', { status: 404 });
     return new Response(fs.readFileSync(file), { headers: { 'content-type': MIME[path.extname(file)] || 'application/octet-stream', 'cache-control': 'no-store' } });
   });
-  app.setAboutPanelOptions({ applicationName: 'El-Rayés Egyptian Drugs Book', applicationVersion: pkg.version, copyright: '© 2026 Pharmacist Mohamed Mamdouh\nتاريخ الإنشاء: 20 December 2026', credits: 'فكرة وإعداد: د. محمد ممدوح' });
+  app.setAboutPanelOptions({ applicationName: 'El-Rayés Egyptian Drug Book', applicationVersion: pkg.version, copyright: '© 2026 Pharmacist Mohamed Mamdouh\nتاريخ الإنشاء: 20 December 2026', credits: 'فكرة وإعداد: د. محمد ممدوح' });
   Menu.setApplicationMenu(Menu.buildFromTemplate([
     { role: 'appMenu', label: 'El-Rayés', submenu: [{ role: 'about' }, { label: 'دوّر على تحديث', click: () => checkForUpdate() }, { type: 'separator' }, { role: 'hide' }, { role: 'hideOthers' }, { type: 'separator' }, { role: 'quit' }] },
     { role: 'editMenu' },
