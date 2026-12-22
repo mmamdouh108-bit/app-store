@@ -21,6 +21,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main        # the latest copy, not the one this run was queued on
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -35,7 +37,8 @@ jobs:
             echo "No new data."; echo "changed=no" >> "$GITHUB_OUTPUT"; exit 0
           fi
           TZ=Africa/Cairo python build/build.py auto auto
-          if git diff --quiet -- app/data/drugs.json; then
+          # only the product lines count (the first line holds the version, which changes every build)
+          if ! git diff -U0 -- app/data/drugs.json | grep -q '^[-+]\['; then
             echo "Prices are the same."; git checkout -- app build; echo "changed=no" >> "$GITHUB_OUTPUT"
           else
             echo "changed=yes" >> "$GITHUB_OUTPUT"
@@ -49,5 +52,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add app build
           git commit -m "Price update: $(python -c "import json;print(json.load(open('app/version.json'))['notes'])")"
-          git push
+          for i in 1 2 3; do git pull --rebase -q origin main && git push && break; sleep 10; done
           gh workflow run pages.yml --ref main
