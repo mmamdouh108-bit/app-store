@@ -2,7 +2,8 @@
 // Shows the same web app from bundled files, so it works with no internet.
 // When online it checks the hosted copy for a newer version, downloads it in the background,
 // then shows a macOS notification; the new version opens on the next reload.
-const { app, BrowserWindow, protocol, shell, Menu, Notification, net } = require('electron');
+const { app, BrowserWindow, protocol, shell, Menu, Notification, net, ipcMain } = require('electron');
+const { execFile } = require('child_process');
 const path = require('path');
 const fs = require('fs');
 
@@ -88,6 +89,24 @@ function notify(v) {
   n.show();
 }
 
+// speak with the macOS voice: an Arabic voice if one is installed, otherwise the English sentence
+let arVoice;   // undefined: not looked up yet, null: none installed
+function findArabicVoice(cb) {
+  if (arVoice !== undefined) return cb(arVoice);
+  execFile('say', ['-v', '?'], (err, out) => {
+    const line = !err && String(out).split('\n').find(l => /\sar[_-]/.test(l));
+    arVoice = line ? line.split(/\s{2,}/)[0].trim() : null;
+    cb(arVoice);
+  });
+}
+ipcMain.on('say', (_e, ar, en) => {
+  if (process.platform !== 'darwin') return;
+  findArabicVoice(v => {
+    const args = v ? ['-v', v, ar.slice(0, 200)] : [en.slice(0, 200)];
+    execFile('say', args, () => {});
+  });
+});
+
 // check when the app opens, every 30 minutes, and right after the Mac reconnects to the internet
 function watchConnection() {
   setInterval(() => {
@@ -103,7 +122,7 @@ function createWindow() {
   win = new BrowserWindow({
     width: 1100, height: 820, minWidth: 380, minHeight: 600,
     title: 'El-Rayés', backgroundColor: '#0b2545',
-    webPreferences: { contextIsolation: true, sandbox: true, spellcheck: false }
+    webPreferences: { contextIsolation: true, sandbox: true, spellcheck: false, preload: path.join(__dirname, 'preload.js') }
   });
   win.loadURL('app://local/index.html');
   win.on('closed', () => { win = null; });

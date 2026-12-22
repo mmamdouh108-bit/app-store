@@ -581,6 +581,8 @@ function announce(textAr, textEn) {
     });
     setTimeout(() => A.close(), 2000);
   } catch {}
+  // the Mac app speaks with the system voice (more reliable than the browser's)
+  if (window.elrayes?.say) { setTimeout(() => window.elrayes.say(textAr, textEn), 900); return; }
   try {
     if (!('speechSynthesis' in window)) return;
     const say = () => {
