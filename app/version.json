@@ -1,10 +1,15 @@
 {
- "version": "2026.12.22-7",
+ "version": "2026.12.22-8",
  "date": "2026-12-22",
- "notes": "ثلاث لغات: عربي وEnglish وFrançais من فوق",
+ "notes": "المستلزمات الطبية: خيوط وقساطر ولزق جراحي وضمادات وأجهزة، ودليل مذاكرة لقسطرة القلب والأوعية",
  "drugs": 25070,
  "monographs": 1000,
  "log": [
+  {
+   "v": "2026.12.22-8",
+   "date": "2026-12-22",
+   "notes": "المستلزمات الطبية: خيوط وقساطر ولزق جراحي وضمادات وأجهزة، ودليل مذاكرة لقسطرة القلب والأوعية"
+  },
   {
    "v": "2026.12.22-7",
    "date": "2026-12-22",
@@ -62,6 +67,7 @@
   "data/drugs.json",
   "data/i18n.json",
   "data/structures.json",
+  "data/supplies.json",
   "fonts/dancing-700.woff2",
   "fonts/fonts.css",
   "fonts/inter-400.woff2",
@@ -84,6 +90,7 @@
   "icons/icon-512.png",
   "index.html",
   "lang/ui.js",
-  "manifest.json"
+  "manifest.json",
+  "supplies.js"
  ]
 }

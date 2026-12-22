@@ -11,6 +11,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 # content translations (English / French) -> app/data/i18n.json
 import subprocess as _sp
 _sp.run([sys.executable, os.path.join(HERE, 'i18n.py')], check=True)
+_sp.run([sys.executable, os.path.join(HERE, 'supplies.py')], check=True)
 OUT = os.path.join(HERE, '..', 'app', 'data')
 os.makedirs(OUT, exist_ok=True)
 

@@ -46,7 +46,8 @@ async function load() {
     const [d, c] = await Promise.all([
       fetchJSON('data/drugs.json', n => { $('loadText').textContent = `بيجهز الأدوية لأول مرة… ${(n / 1048576).toFixed(1)} MB`; $('progBar').style.width = Math.min(100, n / 28500) + '%'; }),
       fetchJSON('data/clinical.json'),
-      fetchJSON('data/i18n.json').then(x => I18N.add(x)).catch(() => {})
+      fetchJSON('data/i18n.json').then(x => I18N.add(x)).catch(() => {}),
+      fetchJSON('data/supplies.json').then(x => window.SUP?.load(x)).catch(() => {})
     ]);
     I18N.refresh();
     D = d; C = c; meta = d.meta; scimap = c.scimap;
@@ -138,8 +139,9 @@ function doSearch() {
   }
   if (!has) { renderRecent(); renderFavs(); renderNew(); $('results').innerHTML = ''; return; }
   const sm = symMatch(q), res = search(q);
-  $('results').innerHTML = (sm ? `<li>${symHTML(sm)}</li>` : '') + (res.length ? res.map(i => itemHTML(i)).join('')
-    : sm ? '' : `<li class="empty"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M8.5 11h5"/></svg>مفيش دواء بالاسم ده.<br>جرّب جزء من الاسم، أو المادة الفعالة، أو العَرَض زي «كحة» أو «حموضة».</li>`);
+  const sup = window.SUP ? SUP.searchHTML(q) : '';
+  $('results').innerHTML = (sm ? `<li>${symHTML(sm)}</li>` : '') + sup + (res.length ? res.map(i => itemHTML(i)).join('')
+    : sm || sup ? '' : `<li class="empty"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M8.5 11h5"/></svg>مفيش دواء بالاسم ده.<br>جرّب جزء من الاسم، أو المادة الفعالة، أو العَرَض زي «كحة» أو «حموضة».</li>`);
 }
 function renderFavs() {
   const idx = favs.map(n => D.rows.findIndex(r => r[0] === n)).filter(i => i >= 0);
@@ -631,10 +633,11 @@ function renderAbout() {
 // ---------- navigation ----------
 function show(v) {
   if (!$('detail').classList.contains('hide')) { $('detail').classList.add('hide'); $('home').classList.remove('hide'); cur = null; }
-  for (const s of ['search', 'check', 'calc', 'about']) $('v-' + s).classList.toggle('hide', s !== v);
+  for (const s of ['search', 'check', 'calc', 'sup', 'about']) $('v-' + s).classList.toggle('hide', s !== v);
   $('topBand').classList.toggle('hide', v !== 'search');
   for (const b of document.querySelectorAll('nav.bar button')) b.setAttribute('aria-current', b.dataset.v === v);
   store.set('view', v); scrollTo(0, 0);
+  if (v === 'sup') SUP.render();
   if (v === 'check') renderCheck(); if (v === 'about') renderAbout(); if (v === 'search') doSearch(); if (v === 'calc') renderCalc();
 }
 let t1; $('q').addEventListener('input', () => { keyView = null; clearTimeout(t1); t1 = setTimeout(doSearch, 120); });
@@ -670,7 +673,7 @@ document.addEventListener('click', e => {
   const tab = t.closest('[data-t]'); if (tab) { curTab = tab.dataset.t; renderTab(); return; }
   const ct = t.closest('[data-ct]'); if (ct) { calcTab = ct.dataset.ct; if (ct.dataset.go) show('calc'); else renderCalc(); return; }
   const go = t.closest('[data-go]'); if (go) { show(go.dataset.go); return; }
-  const nv = t.closest('nav.bar button'); if (nv) { show(nv.dataset.v); return; }
+  const nv = t.closest('nav.bar button'); if (nv) { if (nv.dataset.v === 'sup' && store.get('view') === 'sup') SUP.home(); show(nv.dataset.v); return; }
   if (t.closest('[data-more]')) { sameN += 30; renderTab(); }
 });
 $('backBtn').onclick = closeDetail;
@@ -683,6 +686,7 @@ $('qFav').onclick = () => { renderFavs(); if (favs.length) $('favWrap').scrollIn
 $('updBtn').onclick = applyUpdate;
 $('chkBtn').onclick = () => checkUpdate(true);
 window.checkUpdate = checkUpdate;
+window.EGD_show = show;
 function renderSettings() {
   const fs = String(store.get('fs', 1));
   document.querySelectorAll('#fsz button').forEach(b => b.setAttribute('aria-pressed', b.dataset.fs === fs));

@@ -4,7 +4,7 @@ const pkg = require('./package.json');
 // copy the web app (../app) into web/ so it is bundled inside the Mac app
 const WEB = path.join(__dirname, 'web'), APP = path.join(__dirname, '..', 'app');
 fs.rmSync(WEB, { recursive: true, force: true });
-for (const f of ['index.html', 'i18n.js', 'lang', 'app.js', 'manifest.json', 'version.json', 'data', 'icons', 'fonts'])
+for (const f of ['index.html', 'i18n.js', 'lang', 'supplies.js', 'app.js', 'manifest.json', 'version.json', 'data', 'icons', 'fonts'])
   fs.cpSync(path.join(APP, f), path.join(WEB, f), { recursive: true });
 (async () => {
   for (const arch of ['arm64', 'x64']) {
