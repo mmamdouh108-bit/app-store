@@ -337,4 +337,7 @@ I18N.add([
 ["المستلزمات الطبية", "Medical supplies", "Fournitures médicales"],
 ["خيوط، قساطر، لزق جراحي، ودليل القسطرة", "Sutures, catheters, surgical glue and a cath-lab guide", "Fils, sondes, colles chirurgicales et guide de cathétérisme"],
 ["المستلزمات الطبية: خيوط وقساطر ولزق جراحي وضمادات وأجهزة، ودليل مذاكرة لقسطرة القلب والأوعية", "Medical supplies: sutures, catheters, surgical glue, dressings and devices, plus a cardiac and vascular cath-lab study guide", "Fournitures médicales : fils, sondes, colles chirurgicales, pansements et appareils, plus un guide d’étude du cathétérisme cardiaque et vasculaire"],
+["3,478 دوا جديد من سجل هيئة الدواء المصرية بأسعارهم الرسمية، منهم أدوية المستشفيات والأمراض النادرة", "3,478 new drugs from the Egyptian Drug Authority register with their official prices, including hospital and rare-disease medicines", "3,478 nouveaux médicaments du registre de l’Autorité égyptienne du médicament avec leurs prix officiels, dont des médicaments hospitaliers et de maladies rares"],
+["مفيش سعر مصري متاح", "No Egyptian price available", "Pas de prix égyptien disponible"],
+["السعر الرسمي من هيئة الدواء", "Official Drug Authority price", "Prix officiel de l’Autorité du médicament"],
 ]);

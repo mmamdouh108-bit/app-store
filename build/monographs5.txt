@@ -1,0 +1,92 @@
+# Fifth batch: rare-disease, hospital and specialty drugs from the Egyptian Drug Authority register
+LARONIDASE|||Enzyme replacement therapy (MPS I)|Recombinant alpha-L-iduronidase that replaces the missing lysosomal enzyme and breaks down stored dermatan and heparan sulfate.|Mucopolysaccharidosis type I (Hurler, Hurler-Scheie, Scheie): weekly IV infusion|
+GALSULFASE|||Enzyme replacement therapy (MPS VI)|Recombinant N-acetylgalactosamine-4-sulfatase that replaces the missing enzyme and clears stored dermatan sulfate.|Mucopolysaccharidosis type VI (Maroteaux-Lamy): weekly IV infusion|
+IDURSULFASE|||Enzyme replacement therapy (MPS II)|Recombinant iduronate-2-sulfatase that replaces the missing lysosomal enzyme.|Mucopolysaccharidosis type II (Hunter syndrome): weekly IV infusion|
+ELOSULFASE ALFA|ELOSULFASE||Enzyme replacement therapy (MPS IVA)|Recombinant N-acetylgalactosamine-6-sulfatase that clears keratan sulfate and chondroitin-6-sulfate.|Mucopolysaccharidosis type IVA (Morquio A): weekly IV infusion|
+ALGLUCOSIDASE ALFA|ALGLUCOSIDASE,AVALGLUCOSIDASE ALFA||Enzyme replacement therapy (Pompe)|Recombinant acid alpha-glucosidase that breaks down glycogen stored in muscle lysosomes.|Pompe disease (glycogen storage disease type II): IV infusion every 2 weeks|
+AGALSIDASE BETA|AGALSIDASE,AGALSIDASE ALFA||Enzyme replacement therapy (Fabry)|Recombinant alpha-galactosidase A that clears globotriaosylceramide (Gb3) from kidney, heart and vessels.|Fabry disease: IV infusion every 2 weeks|
+ASFOTASE ALFA|||Enzyme replacement therapy (hypophosphatasia)|Bone-targeted recombinant alkaline phosphatase that allows normal bone mineralisation.|Perinatal, infantile and juvenile-onset hypophosphatasia|
+LANADELUMAB|||Plasma kallikrein inhibitor (monoclonal antibody)|Blocks plasma kallikrein, preventing bradykinin release that causes swelling attacks.|Prevention of hereditary angioedema attacks (SC every 2–4 weeks, age 2 and over)|
+ICATIBANT|||Bradykinin B2 receptor antagonist|Blocks bradykinin at its B2 receptor, stopping the swelling of an attack.|Treatment of acute hereditary angioedema attacks (SC injection)|
+ECULIZUMAB|RAVULIZUMAB||Complement C5 inhibitor (monoclonal antibody)|Binds C5 and blocks formation of the membrane attack complex, stopping complement-mediated cell destruction.|Paroxysmal nocturnal haemoglobinuria;Atypical haemolytic uraemic syndrome;Generalised myasthenia gravis;Neuromyelitis optica (AQP4-positive)|
+NUSINERSEN|||Antisense oligonucleotide (SMA)|Modifies SMN2 splicing so more functional SMN protein is made in motor neurons.|Spinal muscular atrophy (intrathecal injection)|
+ATALUREN|||Read-through agent (nonsense mutation)|Allows ribosomes to read through premature stop codons, producing full-length dystrophin.|Duchenne muscular dystrophy with nonsense mutation (ambulatory, age 2 and over)|
+CARGLUMIC ACID|||Carbamoyl phosphate synthetase activator|Synthetic N-acetylglutamate analogue that activates the first step of the urea cycle.|Hyperammonaemia from NAGS deficiency;Hyperammonaemia in organic acidaemias|
+VON WILLEBRAND FACTOR (VWF)|VON WILLEBRAND FACTOR,VWF||Coagulation factor (VWF)|Replaces von Willebrand factor, which carries factor VIII and helps platelets stick.|Von Willebrand disease: bleeding and surgery cover|
+PROTAMINE SULFATE|PROTAMINE SULPHATE,PROTAMINE||Heparin antagonist|Positively charged protein that binds and neutralises heparin.|Reversal of heparin (e.g. after cardiac surgery or overdose)|
+CERASTES CERASTES VENOM|CERASTES VIPRA VENOM,NAJA HAJE VENOM,NAJA NIGRICOLIS VENOM,ECHIS CARINATUS,ECHIS COLORATUS,PSEUDOCERASTES FIELDI,VIPERA AMMODYTES,VIPERA LABETINA,VIPERA PALESTINAE,VIPERA XANTHINA,SNAKE VENOM||Antivenom (snake)|Horse antibodies that bind and neutralise snake venom toxins.|Snake bite with signs of envenomation (in hospital, watch for allergy)|
+LEIURUS QUINQUESTRAITUS VENOM|ANDROCTONUS,SCORPION VENOM||Antivenom (scorpion)|Antibodies that neutralise scorpion venom toxins.|Scorpion sting with systemic envenomation (in hospital)|
+SULTAMICILLIN|||Penicillin + beta-lactamase inhibitor|Prodrug of ampicillin and sulbactam; sulbactam protects ampicillin from beta-lactamases.|Respiratory, ear, sinus, urinary, skin and soft-tissue infections|
+LEVOMILNACIPRAN|||SNRI antidepressant|Inhibits serotonin and noradrenaline reuptake (stronger on noradrenaline).|Major depressive disorder|
+PERAMPANEL|||AMPA receptor antagonist (antiepileptic)|Non-competitive blocker of glutamate AMPA receptors.|Focal seizures (add-on or alone);Primary generalised tonic-clonic seizures (add-on)|
+LULICONAZOLE|||Topical azole antifungal|Inhibits fungal ergosterol synthesis.|Tinea pedis, cruris and corporis|
+BUPRENORPHINE|||Partial opioid agonist|Partial mu-opioid agonist with high receptor affinity.|Opioid dependence (sublingual);Moderate to severe chronic pain (patch)|
+RIOCIGUAT|||Soluble guanylate cyclase stimulator|Stimulates sGC to raise cGMP and dilate pulmonary vessels.|Pulmonary arterial hypertension;Chronic thromboembolic pulmonary hypertension|
+SUVOREXANT|||Orexin receptor antagonist (hypnotic)|Blocks orexin receptors that promote wakefulness.|Insomnia (falling and staying asleep)|
+ROTIGOTINE|||Dopamine agonist (patch)|Non-ergot dopamine agonist delivered through the skin over 24 hours.|Parkinson's disease;Restless legs syndrome|
+TAPENTADOL|||Opioid analgesic (MOR-NRI)|Mu-opioid agonist that also inhibits noradrenaline reuptake.|Moderate to severe acute and chronic pain;Painful diabetic neuropathy|
+ARTEMETHER|LUMEFANTRINE||Artemisinin antimalarial|Artemether clears parasites fast; lumefantrine clears the rest more slowly.|Uncomplicated falciparum malaria|
+MILRINONE|MILRINONE LACTATE||Phosphodiesterase-3 inhibitor (inodilator)|Raises cAMP in heart and vessels: stronger contraction and vasodilatation.|Acute decompensated heart failure (short-term IV);Low output after cardiac surgery|
+ILOPERIDONE|||Atypical antipsychotic|Antagonist at dopamine D2 and serotonin 5-HT2A receptors.|Schizophrenia;Bipolar I mania|
+HYDROTALCITE|||Antacid|Aluminium-magnesium hydroxycarbonate that neutralises and binds stomach acid and bile acids.|Heartburn and indigestion;Gastritis|
+NAFTOPIDIL|||Alpha-1 blocker (urology)|Blocks alpha-1D/A receptors in prostate and bladder neck.|Urinary symptoms of benign prostatic hyperplasia|
+APREMILAST|||Phosphodiesterase-4 inhibitor|Raises cAMP in immune cells, reducing inflammatory cytokines.|Psoriasis;Psoriatic arthritis;Oral ulcers of Behçet's disease|
+CEFTAROLINE FOSAMIL|CEFTAROLINE||5th-generation cephalosporin|Cephalosporin with activity against MRSA through PBP2a binding.|Complicated skin and soft-tissue infections;Community-acquired pneumonia|
+ISAVUCONAZOLE|ISAVUCONAZONIUM||Triazole antifungal|Inhibits fungal ergosterol synthesis.|Invasive aspergillosis;Mucormycosis|
+POSACONAZOLE|||Triazole antifungal|Inhibits fungal ergosterol synthesis.|Prevention of invasive fungal infection in high-risk patients;Invasive aspergillosis|
+OZENOXACIN|||Topical quinolone antibiotic|Inhibits bacterial DNA gyrase and topoisomerase IV.|Impetigo|
+DROXIDOPA|||Noradrenaline prodrug|Converted to noradrenaline, raising blood pressure on standing.|Symptomatic neurogenic orthostatic hypotension|
+LIFITEGRAST|||LFA-1 antagonist (eye drops)|Blocks LFA-1/ICAM-1 binding, reducing T-cell inflammation on the eye surface.|Dry eye disease|
+NARATRIPTAN|||Triptan (5-HT1B/1D agonist)|Constricts cranial vessels and blocks pain neuropeptide release.|Acute migraine|
+ALIZAPRIDE|||Antiemetic (D2 antagonist)|Blocks dopamine D2 receptors in the chemoreceptor trigger zone.|Nausea and vomiting (post-operative, chemotherapy)|
+LINACLOTIDE|||Guanylate cyclase-C agonist|Increases intestinal fluid secretion and speeds transit; reduces visceral pain.|IBS with constipation;Chronic idiopathic constipation|
+MACITENTAN|||Endothelin receptor antagonist|Blocks endothelin ETA/ETB receptors, dilating pulmonary arteries.|Pulmonary arterial hypertension|
+VENETOCLAX|||BCL-2 inhibitor|Blocks the anti-apoptotic protein BCL-2 so cancer cells die.|Chronic lymphocytic leukaemia;Acute myeloid leukaemia (with azacitidine)|
+BRIGATINIB|||ALK inhibitor|Tyrosine kinase inhibitor of ALK.|ALK-positive non-small cell lung cancer|
+CABOZANTINIB|||Multi-kinase inhibitor|Inhibits MET, VEGFR and AXL tyrosine kinases.|Renal cell carcinoma;Hepatocellular carcinoma;Thyroid cancer|
+NIRMATRELVIR|||SARS-CoV-2 protease inhibitor|Blocks the main viral protease; given with ritonavir to slow its breakdown.|Mild to moderate COVID-19 in high-risk patients (within 5 days)|
+RITONAVIR|||HIV protease inhibitor / booster|Strong CYP3A4 inhibitor used to raise levels of other antivirals.|Booster for HIV and COVID-19 antivirals|
+MONOBENZONE|||Depigmenting agent|Destroys melanocytes, permanently depigmenting the skin.|Final depigmentation in extensive vitiligo|
+DALFAMPRIDINE|FAMPRIDINE||Potassium channel blocker|Improves nerve conduction in demyelinated axons.|Walking difficulty in multiple sclerosis|
+DEXMEDETOMIDINE|||Alpha-2 agonist sedative|Central alpha-2 agonist giving sedation without breathing depression.|ICU sedation;Procedural sedation|
+AZILSARTAN|AZILSARTAN MEDOXOMIL||Angiotensin II receptor blocker|Blocks AT1 receptors.|Hypertension|
+ERTUGLIFLOZIN|||SGLT2 inhibitor|Blocks glucose reabsorption in the kidney.|Type 2 diabetes|
+JOSAMYCIN|||Macrolide antibiotic|Binds the 50S ribosomal subunit and stops protein synthesis.|Respiratory, ENT, skin and genital infections|
+PARICALCITOL|DOXERCALCIFEROL,ELDECALCITOL||Active vitamin D analogue|Activates vitamin D receptors and suppresses parathyroid hormone.|Secondary hyperparathyroidism in chronic kidney disease|
+METHADONE HYDROCHLORIDE|METHADONE||Opioid agonist (long-acting)|Long-acting mu-opioid agonist and NMDA antagonist.|Opioid dependence;Severe chronic pain|
+RUFINAMIDE|||Antiepileptic|Prolongs the inactive state of sodium channels.|Lennox-Gastaut syndrome (add-on)|
+LANREOTIDE|||Somatostatin analogue|Inhibits growth hormone and gut hormone release.|Acromegaly;Neuroendocrine tumours|
+TAFLUPROST|||Prostaglandin analogue (eye)|Increases uveoscleral outflow of aqueous humour.|Open-angle glaucoma;Ocular hypertension|
+UPADACITINIB|||JAK1 inhibitor|Selectively blocks JAK1 signalling of inflammatory cytokines.|Rheumatoid arthritis;Psoriatic arthritis;Ankylosing spondylitis;Atopic dermatitis;Ulcerative colitis;Crohn's disease|
+VERICIGUAT|||Soluble guanylate cyclase stimulator|Raises cGMP, relaxing vessels and improving heart function.|Heart failure with reduced ejection fraction after a recent worsening|
+VIGABATRIN|||Antiepileptic (GABA-transaminase inhibitor)|Irreversibly inhibits GABA breakdown.|Infantile spasms;Refractory focal seizures (visual field monitoring needed)|
+ANAGRELIDE HCL|ANAGRELIDE||Platelet-lowering agent|Reduces megakaryocyte maturation.|Essential thrombocythaemia|
+DOXAPRAM HCL|DOXAPRAM||Respiratory stimulant|Stimulates carotid chemoreceptors and the respiratory centre.|Post-anaesthetic respiratory depression|
+ARGATROBAN MONOHYDRATE|ARGATROBAN||Direct thrombin inhibitor (IV)|Directly and reversibly inhibits thrombin.|Heparin-induced thrombocytopenia|
+LASMIDITAN|||5-HT1F agonist (ditan)|Blocks migraine pain pathways without constricting vessels.|Acute migraine|
+CLOBAZAM|||Benzodiazepine (1,5-)|Enhances GABA-A receptor activity.|Lennox-Gastaut syndrome (add-on);Epilepsy (add-on)|
+CLORAZEPATE|||Benzodiazepine|Prodrug of desmethyldiazepam, enhancing GABA-A activity.|Anxiety;Alcohol withdrawal|
+APOMORPHINE HYDROCHLORIDE HEMIHYDRATE|APOMORPHINE||Dopamine agonist (injection)|Potent D1/D2 agonist acting within minutes.|"Off" episodes in Parkinson's disease|
+DOXEPIN|||Tricyclic antidepressant|Inhibits noradrenaline and serotonin reuptake; low doses mainly block H1.|Depression;Insomnia (low dose);Itching (cream)|
+ROPIVACAINE HYDROCHLORIDE|ROPIVACAINE||Amide local anaesthetic|Blocks sodium channels in nerves; less cardiotoxic than bupivacaine.|Epidural and nerve-block anaesthesia;Post-operative pain|
+ELRANATAMAB|TECLISTAMAB||BCMA x CD3 bispecific antibody|Links T cells to myeloma cells, which are then killed.|Relapsed or refractory multiple myeloma|
+DIFLUPREDNATE|||Topical corticosteroid (eye)|Potent glucocorticoid reducing eye inflammation.|Inflammation and pain after eye surgery;Anterior uveitis|
+ERTAPENEM|||Carbapenem antibiotic|Inhibits bacterial cell-wall synthesis.|Complicated intra-abdominal, urinary, skin and pelvic infections;Community-acquired pneumonia|
+FLUOCINONIDE|||Topical corticosteroid (potent)|Potent anti-inflammatory glucocorticoid.|Eczema;Psoriasis;Inflammatory skin disease|
+FLUORESCEIN SODIUM|FLUORESCEIN||Diagnostic dye|Fluoresces under blue light, showing corneal defects and retinal vessels.|Corneal staining;Fluorescein angiography|
+FRUQUINTINIB|||VEGFR inhibitor|Inhibits VEGFR-1, -2 and -3, blocking tumour blood vessel growth.|Metastatic colorectal cancer (previously treated)|
+MEGLUMINE AMIDOTRIZOATE|SODIUM AMIDOTRIZOATE,DIATRIZOATE,AMIDOTRIZOATE||Iodinated contrast medium|Iodine absorbs X-rays, outlining the gut or vessels.|Gut X-ray studies (oral or rectal);Urography|
+TOPIROXOSTAT|||Xanthine oxidase inhibitor|Blocks uric acid production.|Gout;Hyperuricaemia|
+NEVIRAPINE|||Non-nucleoside reverse transcriptase inhibitor|Binds HIV reverse transcriptase and blocks it.|HIV-1 infection (combination therapy)|
+IBRUTINIB|||BTK inhibitor|Irreversibly inhibits Bruton's tyrosine kinase in B cells.|Chronic lymphocytic leukaemia;Mantle cell lymphoma;Waldenström's macroglobulinaemia|
+PONATINIB|||BCR-ABL inhibitor (3rd generation)|Inhibits BCR-ABL including the T315I mutation.|Chronic myeloid leukaemia;Ph-positive acute lymphoblastic leukaemia|
+NILOTINIB|||BCR-ABL inhibitor (2nd generation)|Inhibits the BCR-ABL tyrosine kinase.|Chronic myeloid leukaemia|
+IPRAGLIFLOZIN|||SGLT2 inhibitor|Blocks glucose reabsorption in the kidney.|Type 2 diabetes|
+ATOSIBAN|||Oxytocin receptor antagonist|Blocks oxytocin receptors, relaxing the uterus.|Delaying threatened preterm labour|
+LEVOSULPIRIDE|||D2 antagonist (prokinetic)|Blocks dopamine D2 receptors in the gut and brain.|Functional dyspepsia;Nausea and vomiting|
+NETARSUDIL|||Rho kinase inhibitor (eye)|Increases trabecular outflow of aqueous humour.|Open-angle glaucoma;Ocular hypertension|
+OSPEMIFENE|||Selective oestrogen receptor modulator|Oestrogen-like action on vaginal tissue.|Painful intercourse from vaginal atrophy after menopause|
+PODOPHYLLOTOXIN|PODOPHYLLIN||Antimitotic (topical)|Stops cell division in wart tissue.|Genital warts|
+REBOXETINE|||Noradrenaline reuptake inhibitor|Selectively blocks noradrenaline reuptake.|Depression|
+TRIFLUOPERAZINE|||Typical antipsychotic|Blocks dopamine D2 receptors.|Schizophrenia;Severe anxiety (short-term)|
+ISATUXIMAB|||Anti-CD38 monoclonal antibody|Binds CD38 on myeloma cells and triggers their destruction.|Multiple myeloma|

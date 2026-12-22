@@ -39,7 +39,7 @@ const norm = s => (s || '').toLowerCase()
   .replace(/[أإآا]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').replace(/ؤ/g, 'و').replace(/ئ/g, 'ي')
   .replace(/[\u064B-\u0652\u0640]/g, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 // Arabic "skeleton": drop long vowels so أوجمنتين and أوجمينتين match
-const sk = s => norm(s).replace(/[اويه]/g, '');
+const sk = s => norm(s).replace(/[اويه]/g, '').replace(/خ/g, 'ك');   // خ/ك: TAKHZYRO is written both ways
 
 async function load() {
   try {
@@ -82,11 +82,13 @@ function search(q, limit = 60, filter) {
   const n = norm(q); if (!n) return [];
   const words = n.split(' ');
   const ar = /[\u0600-\u06FF]/.test(n), sw = ar ? sk(q).split(' ').filter(Boolean) : [];
+  // also try without a leading «ال» (people write «الديورازيم» for Aldurazyme)
+  const sw2 = ar ? sk(norm(q).replace(/(^| )ال(?=\S{3,})/g, '$1')).split(' ').filter(Boolean) : [];
   const a = [], b = [];
   for (let i = 0; i < hay.length; i++) {
     if (filter && !filter(i)) continue;
     const h = hay[i];
-    if (!words.every(w => h.includes(w)) && !(sw.length && sw.every(w => skel[i].includes(w)))) continue;
+    if (!words.every(w => h.includes(w)) && !(sw.length && sw.every(w => skel[i].includes(w))) && !(sw2.length && sw2.every(w => skel[i].includes(w)))) continue;
     (h.startsWith(n) || h.includes('| ' + n) || (sw.length && skel[i].startsWith(sw[0])) ? a : b).push(i);
     if (a.length >= limit) break;
   }
@@ -228,6 +230,7 @@ function openDetail(i, tab = 'info') {
   $('dName').textContent = r[0];
   $('dAr').textContent = r[1];
   $('dPrice').textContent = egp(r[6]);
+  $('dPriceNote').textContent = meta.main != null && i >= meta.main ? (r[6] == null ? 'مفيش سعر مصري متاح' : 'السعر الرسمي من هيئة الدواء') : 'سعر يونيو 2026';
   const st = rxStatus(i);
   $('dMeta').innerHTML = [st === 'rx' ? '℞ بروشتة' : st === 'otc' ? '✓ من غير روشتة' : '', ROUTE[route] || '', D.mfr[r[4]] ? `<span class="en">${esc(D.mfr[r[4]].split('>').pop().trim())}</span>` : ''].filter(Boolean).map(x => `<span>${x}</span>`).join('');
   $('favBtn').setAttribute('aria-pressed', favs.includes(r[0]));

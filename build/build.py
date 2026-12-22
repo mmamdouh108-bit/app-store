@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Builds the app's data files from:
   egyptian-drugs.csv  (Egyptian drug list, CC0: github.com/karem505/egyptian-drug-database)
+  eda-extra.csv       (registered products missing above, from the Egyptian Drug Authority register)
+  manual-drugs.csv    (products added by hand)
   monographs.txt      (clinical info per active ingredient)
   interactions.txt    (interaction rules by drug or group)
 Usage: python3 build.py <version-label> "<release notes>"
@@ -93,7 +95,16 @@ def idx(t, v):
     return d[v]
 
 rows = []
-for r in csv.DictReader(open(os.path.join(HERE, 'egyptian-drugs.csv'), encoding='utf-8')):
+# main list, then registered products it lacks (Egyptian Drug Authority register, see eda_import.py),
+# then products added by hand (manual-drugs.csv)
+def all_rows():
+    for fn in ('egyptian-drugs.csv', 'eda-extra.csv', 'manual-drugs.csv'):
+        if os.path.exists(os.path.join(HERE, fn)):
+            yield from csv.DictReader(open(os.path.join(HERE, fn), encoding='utf-8'))
+        if fn == 'egyptian-drugs.csv': yield None   # marker: end of the main list
+main_n = None
+for r in all_rows():
+    if r is None: main_n = len(rows); continue
     sci = clean(r['scientific_name'])
     cls = clean(r['drug_class'])
     if cls in ('.', '-'): cls = ''
@@ -117,8 +128,8 @@ covered = sum(1 for r in rows if r[2] in scimap)
 used = {k for v in scimap.values() for k in v}
 
 today = datetime.date.today().isoformat()
-meta = {'v': version, 'date': today, 'source': 'Egyptian Drug Database (CC0), June 2026 snapshot',
-        'count': len(rows)}
+meta = {'v': version, 'date': today, 'source': 'Egyptian Drug Database (CC0), June 2026 snapshot + Egyptian Drug Authority register, Dec 2026',
+        'count': len(rows), 'main': main_n}
 
 with open(os.path.join(OUT, 'drugs.json'), 'w', encoding='utf-8') as f:
     f.write('{"meta":' + json.dumps(meta, ensure_ascii=False))

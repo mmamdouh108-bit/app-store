@@ -183,7 +183,7 @@ ROFLUMILAST|||PDE4 inhibitor|Inhibits phosphodiesterase 4, reducing lung inflamm
 CICLESONIDE||corticosteroid_inhaled|Inhaled/nasal corticosteroid|Prodrug activated in the airway to a glucocorticoid receptor agonist.|Asthma;Allergic rhinitis|
 BECLOMETHASONE|BECLOMETASONE|corticosteroid_inhaled|Inhaled corticosteroid|Glucocorticoid receptor agonist reducing airway inflammation.|Asthma;Allergic rhinitis (nasal);Skin inflammation (topical)|
 INDACATEROL||beta2|Ultra-long-acting beta-2 agonist|Stimulates beta-2 receptors for 24-hour bronchodilation.|COPD maintenance|
-GLYCOPYRRONIUM||anticholinergic_inh|Long-acting antimuscarinic|Blocks M3 receptors in airway smooth muscle; reduces secretions.|COPD maintenance (inhaled);Reducing secretions before surgery|Drooling;Hyperhidrosis
+GLYCOPYRRONIUM|GLYCOPYRROLATE,GLYCOPYRRONIUM BROMIDE|anticholinergic_inh|Long-acting antimuscarinic|Blocks M3 receptors in airway smooth muscle; reduces secretions.|COPD maintenance (inhaled);Reducing secretions before surgery|Drooling;Hyperhidrosis
 TERBUTALINE||beta2|Short-acting beta-2 agonist|Stimulates beta-2 receptors, relaxing bronchial smooth muscle.|Asthma;COPD;Bronchospasm|Preterm labour (short-term)
 FENOTEROL|FENOTEROL HYDROBROMIDE|beta2|Short-acting beta-2 agonist|Beta-2 receptor agonist causing bronchodilation.|Asthma and COPD (often with ipratropium)|
 HEXOPRENALINE||beta2|Beta-2 agonist|Beta-2 agonist relaxing bronchial and uterine smooth muscle.|Preterm labour (tocolysis);Bronchospasm|
@@ -240,8 +240,8 @@ DANAZOL|||Synthetic androgen|Suppresses pituitary gonadotrophins and has weak an
 MESTEROLONE||androgen|Oral androgen|Androgen receptor agonist (does not convert to oestrogen).|Male hypogonadism;Male infertility (oligospermia)|
 NANDROLONE|NANDROLONE DECANOATE|androgen|Anabolic steroid|Androgen receptor agonist with strong anabolic effect.|Anaemia of chronic kidney disease;Osteoporosis (selected cases)|
 TESTOSTERONE|TESTOSTERONE UNDECANOATE|androgen|Androgen|Androgen receptor agonist.|Male hypogonadism;Delayed puberty in boys|
-FOLLITROPIN|FOLLITROPIN ALFA,FOLLITROPIN (RECOMBINANT FSH),RECOMBINANT FSH,UROFOLLITROPIN|fertility|Gonadotrophin (FSH)|Stimulates ovarian follicle development or spermatogenesis.|Ovulation induction;IVF ovarian stimulation;Male hypogonadotropic hypogonadism|
-HUMAN MENOPAUSAL GONADOTROPHIN|MENOTROPHIN,MENOTROPIN,HMG|fertility|Gonadotrophin (FSH + LH)|Stimulates follicle growth and maturation.|Ovulation induction;IVF ovarian stimulation|
+FOLLITROPIN|FOLLITROPIN ALFA,FOLLITROPIN (RECOMBINANT FSH),RECOMBINANT FSH,UROFOLLITROPIN,FOLLICLE STIMULATING HORMONE (FSH),FOLLITROPIN BETA,FSH|fertility|Gonadotrophin (FSH)|Stimulates ovarian follicle development or spermatogenesis.|Ovulation induction;IVF ovarian stimulation;Male hypogonadotropic hypogonadism|
+HUMAN MENOPAUSAL GONADOTROPHIN|MENOTROPHIN,MENOTROPIN,HMG,MENOTROPINS,MENOTROPHIN (HMG)|fertility|Gonadotrophin (FSH + LH)|Stimulates follicle growth and maturation.|Ovulation induction;IVF ovarian stimulation|
 HUMAN CHORIONIC GONADOTROPHIN|HCG,CHORIONIC GONADOTROPHIN|fertility|Gonadotrophin (LH-like)|Acts on LH receptors to trigger final egg maturation and ovulation.|Triggering ovulation;Luteal phase support;Undescended testes;Male hypogonadism|
 LEUPROLIDE|LEUPRORELIN,LEUPROLIDE ACETATE||GnRH agonist|Continuous stimulation desensitises pituitary GnRH receptors, suppressing sex hormones.|Prostate cancer;Endometriosis;Uterine fibroids;Central precocious puberty|
 TRIPTORELIN|TRIPTORELIN ACETATE||GnRH agonist|Down-regulates pituitary GnRH receptors.|Prostate cancer;Endometriosis;IVF protocols;Precocious puberty|
@@ -249,7 +249,7 @@ CARBETOCIN|||Oxytocin analogue|Long-acting oxytocin receptor agonist.|Prevention
 DINOPROSTONE|PROSTAGLANDIN E2||Prostaglandin E2|Ripens the cervix and stimulates uterine contractions.|Cervical ripening and labour induction|
 MISOPROSTOL|||Prostaglandin E1 analogue|Protects gastric mucosa and causes uterine contractions and cervical softening.|NSAID ulcer prevention|Labour induction;Postpartum haemorrhage;Medical management of miscarriage
 RITODRINE||beta2|Tocolytic (beta-2 agonist)|Stimulates uterine beta-2 receptors, relaxing the uterus.|Preterm labour (short-term)|
-SOMATROPIN|GROWTH HORMONE||Human growth hormone|Stimulates growth and IGF-1 production.|Growth hormone deficiency in children;Turner syndrome;Adult GH deficiency|
+SOMATROPIN|GROWTH HORMONE,SOMATOTROPIN RDNA,SOMATOTROPIN||Human growth hormone|Stimulates growth and IGF-1 production.|Growth hormone deficiency in children;Turner syndrome;Adult GH deficiency|
 NATEGLINIDE||antidiabetic,hypoglycemic|Meglitinide|Short-acting closure of K-ATP channels on beta cells, stimulating insulin release with meals.|Type 2 diabetes (post-meal glucose)|
 DEFLAZACORT||corticosteroid|Oral corticosteroid|Glucocorticoid receptor agonist (prodrug).|Inflammatory and autoimmune diseases;Asthma;Duchenne muscular dystrophy|
 TRIAMCINOLONE|TRIAMCINOLONE ACETONIDE|corticosteroid|Corticosteroid|Glucocorticoid receptor agonist.|Joint injections;Keloids (intralesional);Mouth ulcers (oral paste);Allergic rhinitis (nasal);Skin inflammation|
@@ -308,9 +308,9 @@ SECUKINUMAB||immunosuppressant|IL-17A antibody|Neutralises interleukin-17A.|Plaq
 ABROCITINIB||immunosuppressant|JAK1 inhibitor|Selectively inhibits Janus kinase 1, reducing cytokine signalling in eczema.|Moderate to severe atopic dermatitis|
 FILGRASTIM|PEGFILGRASTIM,G-CSF||Granulocyte colony-stimulating factor|Stimulates neutrophil production and release from bone marrow.|Chemotherapy-induced neutropenia;Stem cell mobilisation;Severe chronic neutropenia|
 EMICIZUMAB|||Bispecific antibody (haemophilia A)|Bridges factors IXa and X, replacing missing factor VIII function.|Haemophilia A prophylaxis (with or without inhibitors)|
-FACTOR VIII|COAGULATION FACTOR VIII,BLOOD-COAGULATION FACTOR VIII,ANTIHAEMOPHILIC FACTOR||Coagulation factor|Replaces missing factor VIII in the clotting cascade.|Haemophilia A (treatment and prophylaxis)|
-FACTOR IX|BLOOD-COAGULATION FACTOR IX||Coagulation factor|Replaces missing factor IX.|Haemophilia B|
-IMMUNOGLOBULIN|HUMAN IMMUNOGLOBULIN,HUMAN NORMAL IMMUNOGLOBULIN||Human immunoglobulin|Pooled antibodies providing passive immunity and immunomodulation.|Primary immunodeficiency;Immune thrombocytopenia;Guillain-Barre syndrome;Kawasaki disease|
+FACTOR VIII|COAGULATION FACTOR VIII,BLOOD-COAGULATION FACTOR VIII,ANTIHAEMOPHILIC FACTOR,HUMAN COAGULATION FACTOR VIII,OCTOCOG ALFA,LONOCTOCOG ALFA,TUROCTOCOG ALFA,TUROCTOCOG ALFA PEGOL,DAMOCTOCOG ALFA PEGOL,SINGLE-CHAIN COAGULATION FACTOR VIII,MOROCTOCOG ALFA,EFMOROCTOCOG ALFA||Coagulation factor|Replaces missing factor VIII in the clotting cascade.|Haemophilia A (treatment and prophylaxis)|
+FACTOR IX|BLOOD-COAGULATION FACTOR IX,HUMAN COAGULATION FACTOR IX,NONACOG ALFA,ALBUTREPENONACOG ALFA,EFTRENONACOG ALFA||Coagulation factor|Replaces missing factor IX.|Haemophilia B|
+IMMUNOGLOBULIN|HUMAN IMMUNOGLOBULIN,HUMAN NORMAL IMMUNOGLOBULIN,IMMUNO GLOBULIN G,IMMUNOGLOBULIN G,IVIG||Human immunoglobulin|Pooled antibodies providing passive immunity and immunomodulation.|Primary immunodeficiency;Immune thrombocytopenia;Guillain-Barre syndrome;Kawasaki disease|
 RHO(D) IMMUNOGLOBULIN|RHO,RHO(D)HUMAN IMMUNOGLOBULIN,ANTI-D,ANTI-D IMMUNOGLOBULIN||Anti-D immunoglobulin|Clears Rh-positive foetal red cells from the mother's blood before she makes antibodies.|Prevention of Rh sensitisation (after delivery, miscarriage or bleeding in pregnancy)|
 RABIES IMMUNOGLOBULIN|RABIES IMMUNE GLOBULIN,RABIES IMMUNE GLOBULIN (HUMAN)||Specific immunoglobulin|Neutralises rabies virus at the wound site until vaccine immunity develops.|Post-exposure rabies prophylaxis (with vaccine)|
 VACCINE|RABIES VACCINE,HUMAN PAPILLOMAVIRUS VACCINE,LIVE ATTENUATED VARICELLA VIRUS,PNEUMOCOCCAL VACCINE,TETANUS TOXOID,TETANUS,PERTUSSIS,HEPATITIS B VACCINE,INFLUENZA VACCINE||Vaccine|Presents antigens that train the immune system to produce protective antibodies and memory cells.|Prevention of the specific infection (see product name)|
