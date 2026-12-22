@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><defs><linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fdebb3"/><stop offset=".5" stop-color="#e2b65e"/><stop offset="1" stop-color="#a8762a"/></linearGradient>
+<linearGradient id="goldH" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff1c4"/><stop offset=".45" stop-color="#e8bf6a"/><stop offset="1" stop-color="#b9862f"/></linearGradient>
+<radialGradient id="emer" cx=".5" cy=".38" r=".75"><stop offset="0" stop-color="#11806f"/><stop offset=".6" stop-color="#0a5a50"/><stop offset="1" stop-color="#053b35"/></radialGradient>
+<path id="top" d="M 167 512 A 345 345 0 0 1 857 512"/><path id="bot" d="M 120 512 A 392 392 0 0 0 904 512"/><linearGradient id="goldU" gradientUnits="userSpaceOnUse" x1="0" y1="200" x2="0" y2="800"><stop offset="0" stop-color="#fdebb3"/><stop offset=".5" stop-color="#e2b65e"/><stop offset="1" stop-color="#a8762a"/></linearGradient></defs>
+<rect width="1024" height="1024" rx="230" fill="url(#emer)"/>
+<circle cx="512" cy="512" r="432" fill="none" stroke="url(#gold)" stroke-width="14"/>
+<circle cx="512" cy="512" r="408" fill="none" stroke="url(#gold)" stroke-width="3"/>
+<circle cx="512" cy="512" r="292" fill="#063f39" stroke="url(#gold)" stroke-width="5"/>
+<text font-family="PF" font-weight="700" font-size="72" fill="url(#goldH)" letter-spacing="12"><textPath href="#top" startOffset="50%" text-anchor="middle">EL-RAYÉS</textPath></text>
+<text font-family="PF" font-weight="700" font-size="40" fill="url(#goldH)" letter-spacing="9"><textPath href="#bot" startOffset="50%" text-anchor="middle">EGYPTIAN DRUG BOOK</textPath></text>
+<g fill="url(#gold)"><path d="M140 512 l14 -14 l14 14 l-14 14z"/><path d="M856 512 l14 -14 l14 14 l-14 14z"/></g>
+<g transform="translate(512 515) scale(.62) translate(-512 -500)">
+<path d="M300 318 C380 334 644 334 724 318 C712 470 628 540 512 548 C396 540 312 470 300 318 Z" fill="url(#goldH)"/>
+<path d="M492 548 H532 V740 H492 Z" fill="url(#gold)"/>
+<path d="M410 770 C450 744 574 744 614 770 L624 790 H400 Z" fill="url(#gold)"/>
+<g fill="none" stroke-linecap="round" stroke="#fff3d0">
+<path d="M560 760 C640 730 620 690 540 676 C460 662 440 640 480 612 C520 586 580 590 590 556" stroke-width="34"/>
+<path d="M590 556 C640 470 650 360 590 280 C550 226 470 220 436 262 C410 296 430 330 470 338" stroke-width="32"/>
+</g>
+<g transform="translate(488 344) rotate(150)"><ellipse rx="36" ry="24" fill="#fff3d0"/><circle cx="-12" cy="-9" r="6" fill="#053b35"/></g>
+</g>
+
+</svg>
