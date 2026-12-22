@@ -3,6 +3,8 @@
 Egyptian drug guide by **Pharmacist Mohamed Mamdouh** (created 20 December 2026).
 Works offline on iPhone (installed from Safari) and on macOS (desktop app).
 
+Hosted app: https://mmamdouh108-bit.github.io/app-store/ (GitHub Pages, deployed by `.github/workflows/pages.yml` on every push to `main` that changes `app/`).
+
 ## Folders
 - `app/` — the app itself (static files: HTML, JS, data). Host it over HTTPS (for example GitHub Pages) and it installs on iPhone with Safari → Share → Add to Home Screen.
 - `build/` — data sources and `build.py`, which produces `app/data/*.json` and `app/version.json`.
