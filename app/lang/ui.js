@@ -347,4 +347,6 @@ I18N.add([
 ["1 صنف جديد", "1 new product(s)", "1 nouveau(x) produit(s)"],
 ["تحديث البيانات", "Data update", "Mise à jour des données"],
 ["الأسعار بتتحدّث لوحدها مرتين في اليوم، وجنب أي صنف اتغير سعره بيظهر السعر القديم", "Prices now update by themselves twice a day, and any product whose price changed shows its old price", "Les prix se mettent à jour seuls deux fois par jour, et l’ancien prix s’affiche pour tout produit dont le prix a changé"],
+["الرعاية", "ICU", "Réa"],
+["حاسبة الرعاية: سرعة المضخة وعدد الأمبولات في اليوم وتكلفتها لأدوية التسريب المستمر (النورأدرينالين وغيره)", "ICU calculator: pump rate, ampoules per day and their cost for continuous infusions (norepinephrine and more)", "Calculateur de réanimation : débit de la pompe, ampoules par jour et leur coût pour les perfusions continues (noradrénaline, etc.)"],
 ]);

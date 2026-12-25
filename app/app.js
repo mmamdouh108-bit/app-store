@@ -410,6 +410,7 @@ function renderCalc() {
   for (const b of $('cTabs').children) b.setAttribute('aria-selected', b.dataset.ct === calcTab);
   store.set('calcTab', calcTab);
   const body = $('calcBody');
+  if (calcTab === 'icu') { ICU.render(body); return; }
   if (calcTab === 'ped') {
     if (pedSel == null) {
       body.innerHTML = `<div class="fld"><label for="pq">اختار الشراب أو الدواء</label><div class="sbox"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="pq" type="search" placeholder="مثلاً: Cetal، Augmentin، Brufen" autocomplete="off" style="box-shadow:none;border:1px solid var(--line)"></div></div><ul class="list" id="pres"></ul>
@@ -695,6 +696,7 @@ $('updBtn').onclick = applyUpdate;
 $('chkBtn').onclick = () => checkUpdate(true);
 window.checkUpdate = checkUpdate;
 window.EGD_show = show;
+window.EGD_data = () => D;
 function renderSettings() {
   const fs = String(store.get('fs', 1));
   document.querySelectorAll('#fsz button').forEach(b => b.setAttribute('aria-pressed', b.dataset.fs === fs));
