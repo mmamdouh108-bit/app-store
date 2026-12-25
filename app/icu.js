@@ -8,7 +8,7 @@ const fmt = (n, d = 2) => n == null || !isFinite(n) ? '—' : (+n.toFixed(n >= 1
 const T = {
   drug: ['الدوا', 'Drug', 'Médicament'],
   weight: ['وزن المريض (كيلو)', 'Patient weight (kg)', 'Poids du patient (kg)'],
-  dose: ['الجرعة', 'Dose', 'Dose'],
+  dose: ['الجرعة كده', 'Dose at this rate', 'Dose à ce débit'],
   or: ['أو سرعة المضخة', 'or pump rate', 'ou débit de la pompe'],
   amp: ['تركيز الأمبول', 'Ampoule strength', 'Dosage de l’ampoule'],
   perAmp: ['في الأمبول', 'per ampoule', 'par ampoule'],
@@ -16,15 +16,19 @@ const T = {
   vol: ['الحجم النهائي (mL)', 'Final volume (mL)', 'Volume final (mL)'],
   hours: ['المدة (ساعة)', 'Duration (hours)', 'Durée (heures)'],
   conc: ['التركيز بعد التخفيف', 'Concentration after dilution', 'Concentration après dilution'],
-  rate: ['سرعة المضخة', 'Pump rate', 'Débit de la pompe'],
+  rate: ['سرعة المحلول (Rate)', 'Rate', 'Débit'],
+  weightOpt: ['الوزن (اختياري، عشان الجرعة)', 'Weight (optional, for the dose)', 'Poids (facultatif, pour la dose)'],
+  needR: ['اكتب سرعة المحلول (Rate) بالـ mL/h.', 'Enter the rate in mL/h.', 'Saisissez le débit en mL/h.'],
+  in: ['في', 'over', 'sur'],
+  perHour: ['اللي بيدخل في الساعة', 'Delivered per hour', 'Délivré par heure'],
   perH: ['في الساعة', 'per hour', 'par heure'],
   total: ['الإجمالي في', 'Total over', 'Total sur'],
   h: ['ساعة', 'h', 'h'],
   lasts: ['السرنجة بتخلص بعد', 'One syringe lasts', 'Une seringue dure'],
   syr: ['عدد السرنجات', 'Syringes needed', 'Seringues nécessaires'],
-  ampsUsed: ['هتصرف', 'You will dispense', 'À délivrer'],
+  ampsUsed: ['هتصرف', 'Dispense', 'Délivrer'],
   amps: ['أمبول', 'ampoules', 'ampoules'],
-  exact: ['المستهلك فعلياً', 'actually infused', 'réellement perfusé'],
+  exact: ['المستهلك فعلياً', 'Actually infused', 'Réellement perfusé'],
   product: ['المنتج (للسعر)', 'Product (for price)', 'Produit (pour le prix)'],
   price: ['سعر الأمبول (ج.م)', 'Price per ampoule (EGP)', 'Prix par ampoule (EGP)'],
   cost: ['التكلفة', 'Cost', 'Coût'],
@@ -33,7 +37,7 @@ const T = {
   needW: ['اكتب وزن المريض.', 'Enter the patient’s weight.', 'Saisissez le poids du patient.'],
   needD: ['اكتب الجرعة أو سرعة المضخة.', 'Enter the dose or the pump rate.', 'Saisissez la dose ou le débit.'],
   usual: ['الجرعة المعتادة', 'Usual range', 'Plage habituelle'],
-  high: ['⚠ الجرعة أعلى من المعتاد، راجعها.', '⚠ Dose above the usual range; double-check.', '⚠ Dose au-dessus de la plage habituelle ; vérifiez.'],
+  high: ['⚠ السرعة دي جرعتها أعلى من المعتاد، راجعها.', '⚠ Dose above the usual range; double-check.', '⚠ Dose au-dessus de la plage habituelle ; vérifiez.'],
   low: ['الجرعة أقل من المعتاد.', 'Dose below the usual range.', 'Dose en dessous de la plage habituelle.'],
   disc: ['للمساعدة في الحساب بس. الجرعة والتخفيف حسب بروتوكول المستشفى وقرار الطبيب، وراجع كل رقم قبل التحضير.', 'A calculation aid only. Dose and dilution follow your hospital protocol and the doctor’s order; check every number before preparing.', 'Aide au calcul uniquement. Dose et dilution selon le protocole de l’hôpital et la prescription ; vérifiez chaque valeur avant préparation.'],
   g: [['قابضات الأوعية والمنشطات', 'Vasopressors & inotropes', 'Vasopresseurs et inotropes'], ['التهدئة والمسكنات', 'Sedation & analgesia', 'Sédation et analgésie'], ['مرخيات العضلات', 'Neuromuscular blockers', 'Curares'], ['الضغط وموسعات الأوعية', 'Antihypertensives & vasodilators', 'Antihypertenseurs et vasodilatateurs'], ['أدوية تانية', 'Other infusions', 'Autres perfusions']],
@@ -111,64 +115,59 @@ function products(d) {
 function render(box) {
   const id = byId[st.d] ? st.d : 'nor', d = byId[id];
   const ds = st[id] || (st[id] = {});
-  const unit = d[7].includes(ds.u) ? ds.u : d[7][0];
   const prods = products(d);
   const pi = prods[ds.p] ? ds.p : 0;
+  const bu = d[4] === 'U' ? 'IU' : 'mg';
+  const num = (id, v, extra = '') => `<input id="${id}" type="number" inputmode="decimal" min="0" step="any" value="${esc(v ?? '')}"${extra}>`;
   box.innerHTML = `<div data-noi18n>
     <div class="fld"><label for="iD">${esc(t('drug'))}</label><select id="iD">${T.g.map((g, gi) => `<optgroup label="${esc(pick(g))}">${DR.filter(x => x[1] === gi).map(x => `<option value="${x[0]}"${x[0] === id ? ' selected' : ''}>${esc(x[2])}</option>`).join('')}</optgroup>`).join('')}</select></div>
-    <div class="two"><div class="fld"><label for="iW">${esc(t('weight'))}</label><input id="iW" type="number" inputmode="decimal" min="1" max="300" step="0.1" value="${esc(st.w ?? '')}" placeholder="70"></div>
-    <div class="fld"><label for="iH">${esc(t('hours'))}</label><input id="iH" type="number" inputmode="decimal" min="1" max="240" step="1" value="${esc(st.h ?? 24)}"></div></div>
-    <div class="fld"><label for="iX">${esc(t('dose'))}</label><div class="iu"><input id="iX" type="number" inputmode="decimal" min="0" step="any" value="${esc(ds.x ?? (unit === d[7][0] ? d[9] : ''))}"><select id="iU">${d[7].map(u => `<option${u === unit ? ' selected' : ''}>${u}</option>`).join('')}</select></div></div>
-    <div class="fld"><label for="iR">${esc(t('or'))} (mL/h)</label><input id="iR" type="number" inputmode="decimal" min="0" step="any"></div>
-    <div class="two"><div class="fld"><label for="iA">${esc(t('amp'))} (${d[4] === 'U' ? 'IU' : 'mg'} ${esc(t('perAmp'))})</label><input id="iA" type="number" inputmode="decimal" min="0" step="any" value="${esc(ds.a ?? d[5])}"><small class="muted en" dir="ltr">${esc(d[6])}</small></div>
-    <div class="fld"><label for="iN">${esc(t('nAmp'))}</label><input id="iN" type="number" inputmode="decimal" min="0" step="any" value="${esc(ds.n ?? d[10])}"></div></div>
-    <div class="fld"><label for="iV">${esc(t('vol'))}</label><input id="iV" type="number" inputmode="decimal" min="1" step="any" value="${esc(ds.v ?? d[11])}"></div>
-    <div class="two"><div class="fld"><label for="iP">${esc(t('product'))}</label><select id="iP">${prods.length ? prods.map((p, i) => `<option value="${i}"${i === pi ? ' selected' : ''}>${esc(p.name)} — ${fmt(p.per)} EGP</option>`).join('') : `<option>${esc(t('none'))}</option>`}</select></div>
-    <div class="fld"><label for="iC">${esc(t('price'))}</label><input id="iC" type="number" inputmode="decimal" min="0" step="any" value="${esc(ds.c ?? (prods[pi] ? +prods[pi].per.toFixed(2) : ''))}"></div></div>
-    <p class="muted" style="font-size:12.5px;margin:-4px 0 8px">${esc(t('match'))}</p>
+    <div class="two"><div class="fld"><label for="iR">${esc(t('rate'))} <bdi dir="ltr">mL/h</bdi></label>${num('iR', ds.r, ' placeholder="2" class="rateIn"')}</div>
+    <div class="fld"><label for="iH">${esc(t('hours'))}</label>${num('iH', st.h ?? 24)}</div></div>
+    <div class="two"><div class="fld"><label for="iN">${esc(t('nAmp'))}</label>${num('iN', ds.n ?? d[10])}</div>
+    <div class="fld"><label for="iV">${esc(t('vol'))}</label>${num('iV', ds.v ?? d[11])}</div></div>
+    <div class="two"><div class="fld"><label for="iA">${esc(t('amp'))} (${bu} ${esc(t('perAmp'))})</label>${num('iA', ds.a ?? d[5])}<small class="muted en" dir="ltr">${esc(d[6])}</small></div>
+    <div class="fld"><label for="iW">${esc(t('weightOpt'))}</label>${num('iW', st.w, ' placeholder="—"')}</div></div>
     <div id="iOut"></div>
+    <div class="two"><div class="fld"><label for="iP">${esc(t('product'))}</label><select id="iP">${prods.length ? prods.map((p, i) => `<option value="${i}"${i === pi ? ' selected' : ''}>${esc(p.name)} — ${fmt(p.per)} EGP</option>`).join('') : `<option>${esc(t('none'))}</option>`}</select></div>
+    <div class="fld"><label for="iC">${esc(t('price'))}</label>${num('iC', ds.c ?? (prods[pi] ? +prods[pi].per.toFixed(2) : ''))}</div></div>
+    <p class="muted" style="font-size:12.5px;margin:-4px 0 8px">${esc(t('match'))}</p>
     ${pick(d[13]) ? `<div class="note">${esc(pick(d[13]))}</div>` : ''}
     <p class="muted" style="font-size:13px">${esc(t('disc'))}</p></div>`;
-  const calc = from => {
-    const w = parseFloat($('iW').value), h = parseFloat($('iH').value) || 24, u = $('iU').value, [f, needW] = U[u];
-    const a = parseFloat($('iA').value), n = parseFloat($('iN').value), v = parseFloat($('iV').value);
-    Object.assign(ds, { u, a: $('iA').value, n: $('iN').value, v: $('iV').value, c: $('iC').value }); st.w = $('iW').value; st.h = $('iH').value; st.d = id;
-    const conc = a > 0 && n > 0 && v > 0 ? a * n / v : null;   // base per mL
+  const calc = () => {
+    const v_ = k => parseFloat($(k).value);
+    const rate = v_('iR'), h = v_('iH') || 24, a = v_('iA'), n = v_('iN'), v = v_('iV'), w = v_('iW'), price = v_('iC');
+    Object.assign(ds, { r: $('iR').value, a: $('iA').value, n: $('iN').value, v: $('iV').value, c: $('iC').value }); st.w = $('iW').value; st.h = $('iH').value; st.d = id; save();
     const out = $('iOut');
-    if (needW && !(w > 0)) { out.innerHTML = `<div class="note">${esc(t('needW'))}</div>`; save(); return; }
-    const k = f(w);
-    let x = parseFloat($('iX').value), rate = parseFloat($('iR').value);
-    if (from === 'r' && rate >= 0 && conc) { x = rate * conc / k; $('iX').value = +x.toPrecision(3); }
-    else if (x >= 0 && conc) { rate = x * k / conc; $('iR').value = +rate.toFixed(1); }
-    ds.x = $('iX').value; save();
-    if (!(x > 0) || !conc) { out.innerHTML = `<div class="note">${esc(t('needD'))}</div>`; return; }
-    const perH = x * k, tot = perH * h, lasts = v / rate, syr = h / lasts;
-    const exact = tot / a, multi = d[12];
-    const used = multi ? Math.ceil(exact) : Math.ceil(syr - 1e-9) * Math.ceil(n - 1e-9);
-    const price = parseFloat($('iC').value);
-    const bu = d[4] === 'U' ? 'IU' : 'mg', show = (q, unitB) => unitB === 'mg' && q < 1 ? `${fmt(q * 1000)} mcg` : unitB === 'mg' && q >= 1000 ? `${fmt(q / 1000)} g` : `${fmt(q)} ${unitB}`;
-    // usual range in the chosen unit (converted from the default unit)
-    const [lo, hi] = d[8], f0 = U[d[7][0]][0](w || 70);
-    const clo = lo * f0 / k, chi = hi * f0 / k;
-    const warn = x > chi * 1.001 ? `<p class="warnTxt">${esc(t('high'))}</p>` : x < clo * 0.999 ? `<p class="muted">${esc(t('low'))}</p>` : '';
-    out.innerHTML = `<div class="res icuRes"><div class="big en">${fmt(rate, 1)} mL/h</div>
-      <p>${esc(t('conc'))}: <b class="en">${show(conc, bu)}/mL</b></p>
-      <p>${esc(t('usual'))}: <span class="en">${fmt(clo, 3)}–${fmt(chi, 3)} ${u}</span></p>${warn}
+    const conc = a > 0 && n > 0 && v > 0 ? a * n / v : null;   // base per mL
+    if (!(rate > 0) || !conc) { out.innerHTML = `<div class="note">${esc(t('needR'))}</div>`; return; }
+    const mlTot = rate * h, lasts = v / rate, syr = mlTot / v;
+    const exact = mlTot * conc / a;
+    const used = d[12] ? Math.ceil(exact - 1e-9) : Math.ceil(syr - 1e-9) * Math.ceil(n - 1e-9);
+    const perH = rate * conc;
+    const show = q => bu === 'mg' && q < 1 ? `${fmt(q * 1000)} mcg` : bu === 'mg' && q >= 1000 ? `${fmt(q / 1000)} g` : `${fmt(q)} ${bu}`;
+    // dose in the drug's usual unit (needs weight only for per-kg units)
+    const u0 = d[7][0], [f0, needW] = U[u0];
+    let doseRow = '', warn = '';
+    if (!needW || w > 0) {
+      const x = perH / f0(w), [lo, hi] = d[8];
+      doseRow = `<tr><td>${esc(t('dose'))}</td><td class="en"><b>${fmt(x, 3)} ${u0}</b></td></tr>`;
+      warn = x > hi * 1.001 ? `<p class="warnTxt">${esc(t('high'))}</p>` : '';
+    }
+    out.innerHTML = `<div class="res icuRes"><div class="big">${esc(t('ampsUsed'))} <span class="en">${used}</span> ${esc(t('amps'))}</div>
+      <p>${esc(t('in'))} <span class="en">${fmt(h, 0)}</span> ${esc(t('h'))} — <span class="en">${fmt(rate, 1)} mL/h</span>${price > 0 ? ` — <b class="en">${fmt(used * price)} EGP</b>` : ''}</p>${warn}
       <table class="tbl"><tbody>
-      <tr><td>${esc(t('dose'))} ${esc(t('perH'))}</td><td class="en"><b>${show(perH, bu)}</b></td></tr>
-      <tr><td>${esc(t('total'))} ${fmt(h, 0)} ${esc(t('h'))}</td><td class="en"><b>${show(tot, bu)}</b></td></tr>
+      <tr><td>${esc(t('exact'))}</td><td class="en"><b>${fmt(exact, 2)}</b> ${esc(t('amps'))}</td></tr>
       <tr><td>${esc(t('lasts'))}</td><td class="en"><b>${fmt(lasts, 1)} ${esc(t('h'))}</b></td></tr>
-      <tr><td>${esc(t('syr'))}</td><td class="en"><b>${fmt(syr, 1)}</b></td></tr>
-      <tr class="hl"><td>${esc(t('ampsUsed'))}</td><td><b class="en" style="font-size:20px">${used}</b> ${esc(t('amps'))}<br><small class="muted">${esc(t('exact'))}: <span class="en">${fmt(exact, 2)}</span></small></td></tr>
-      ${price > 0 ? `<tr><td>${esc(t('cost'))}</td><td class="en"><b>${fmt(used * price)} EGP</b></td></tr>` : ''}
+      <tr><td>${esc(t('syr'))}</td><td class="en"><b>${Math.ceil(syr - 1e-9)}</b> <small>(${fmt(mlTot, 1)} mL)</small></td></tr>
+      <tr><td>${esc(t('conc'))}</td><td class="en"><b>${show(conc)}/mL</b></td></tr>
+      <tr><td>${esc(t('perHour'))}</td><td class="en"><b>${show(perH)}</b></td></tr>
+      ${doseRow}
       </tbody></table></div>`;
   };
   $('iD').onchange = () => { st.d = $('iD').value; save(); render(box); };
-  $('iU').onchange = () => { ds.u = $('iU').value; ds.x = ''; save(); render(box); };
   $('iP').onchange = () => { ds.p = +$('iP').value; const p = prods[ds.p]; if (p) { ds.c = +p.per.toFixed(2); if (p.amt) ds.a = String(+p.amt.toPrecision(4)); } save(); render(box); };
-  for (const i of ['iW', 'iH', 'iX', 'iA', 'iN', 'iV', 'iC']) $(i).addEventListener('input', () => calc('x'));
-  $('iR').addEventListener('input', () => calc('r'));
-  calc($('iX').value ? 'x' : 'r');
+  for (const i of ['iR', 'iW', 'iH', 'iA', 'iN', 'iV', 'iC']) $(i).addEventListener('input', calc);
+  calc();
 }
 addEventListener('langchange', () => { if ($('iD')) render($('calcBody')); });
 window.ICU = { render };
