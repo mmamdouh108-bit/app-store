@@ -37,6 +37,8 @@ const T = {
   noHit: ['مفيش حقن بالاسم ده.', 'No injection found with that name.', 'Aucun injectable trouvé avec ce nom.'],
   change: ['غيّر الدوا', 'Change drug', 'Changer'],
   amp1: ['أمبول', 'ampoule', 'ampoule'],
+  fromVial: ['من الفيال', 'from the vial', 'du flacon'],
+  common: ['التخفيف الشائع (دوس عشان تختار)', 'Common dilution (tap to choose)', 'Dilution usuelle (touchez pour choisir)'],
   noAmt: ['التركيز مش مكتوب في اسم المنتج، اكتبه بإيدك.', 'Strength not in the product name; type it.', 'Dosage absent du nom ; saisissez-le.'],
   needDil: ['اكتب عدد الأمبولات والحجم النهائي.', 'Enter the ampoules and the final volume.', 'Saisissez les ampoules et le volume final.'],
   match: ['اتأكد إن تركيز الأمبول فوق هو نفس تركيز المنتج اللي اخترته، والسعر للأمبول الواحد.', 'Make sure the ampoule strength above matches the product you chose; the price is per ampoule.', 'Vérifiez que le dosage de l’ampoule correspond au produit choisi ; le prix est par ampoule.'],
@@ -86,9 +88,30 @@ const DR = [
   ['fur', 4, 'Furosemide', ['FUROSEMIDE'], 'mg', 20, '20 mg / 2 mL', ['mg/h'], [5, 40], 10, 10, 50, 0, ['', '', '']],
   ['pan', 4, 'Pantoprazole', ['PANTOPRAZOLE'], 'mg', 40, '40 mg vial', ['mg/h'], [8, 8], 8, 2, 50, 0, ['8 mg/h بعد جرعة 80 mg في نزيف المعدة (لمدة 72 ساعة).', '8 mg/h after an 80 mg bolus in upper GI bleeding (72 h).', '8 mg/h après un bolus de 80 mg dans l’hémorragie digestive haute (72 h).']],
   ['oct', 4, 'Octreotide', ['OCTREOTIDE'], 'mg', 0.1, '0.1 mg / 1 mL', ['mcg/h'], [25, 50], 50, 5, 50, 0, ['نزيف الدوالي: 50 mcg/h لمدة 2–5 أيام.', 'Variceal bleeding: 50 mcg/h for 2–5 days.', 'Hémorragie variqueuse : 50 mcg/h pendant 2 à 5 jours.']],
+  ['vec', 2, 'Vecuronium', ['VECURONIUM BROMIDE', 'VECURONIUM'], 'mg', 4, '4 mg amp', ['mcg/kg/min'], [0.8, 1.7], 1, 12, 48, 0, ['', '', '']],
+  ['rem', 1, 'Remifentanil', ['REMIFENTANIL'], 'mg', 2, '2 mg vial', ['mcg/kg/min'], [0.025, 0.25], 0.1, 1, 50, 0, ['', '', '']],
+  ['eso', 4, 'Esomeprazole', ['ESOMEPRAZOLE'], 'mg', 40, '40 mg vial', ['mg/h'], [8, 8], 8, 2, 50, 0, ['8 mg/h بعد جرعة 80 mg في نزيف المعدة (لمدة 72 ساعة).', '8 mg/h after an 80 mg bolus in upper GI bleeding (72 h).', '8 mg/h après un bolus de 80 mg dans l’hémorragie digestive haute (72 h).']],
+  ['hyd', 4, 'Hydrocortisone', ['HYDROCORTISONE SODIUM SUCCINATE', 'HYDROCORTISONE'], 'mg', 100, '100 mg vial', ['mg/24h'], [200, 300], 200, 2, 50, 0, ['الصدمة اللي مش بتستجيب: 200 mg في اليوم تسريب مستمر.', 'Refractory shock: 200 mg/day as a continuous infusion.', 'Choc réfractaire : 200 mg/j en perfusion continue.']],
+  ['txa', 4, 'Tranexamic acid', ['TRANEXAMIC ACID'], 'mg', 500, '500 mg / 5 mL', ['mg/h'], [125, 125], 125, 2, 50, 0, ['النزيف بعد الإصابات: 1 جم على 10 دقايق وبعدين 1 جم على 8 ساعات.', 'Trauma bleeding: 1 g over 10 min, then 1 g over 8 h.', 'Hémorragie traumatique : 1 g en 10 min puis 1 g sur 8 h.']],
   ['mag', 4, 'Magnesium sulfate 10%', ['MAGNESIUM SULPHATE', 'MAGNESIUM SULFATE'], 'mg', 1000, '1 g / 10 mL', ['g/h'], [1, 2], 1, 5, 50, 0, ['تسمم الحمل: 1 جم/ساعة، وتابع ردود الفعل العصبية والتنفس والبول.', 'Pre-eclampsia: 1 g/h; monitor reflexes, breathing and urine output.', 'Prééclampsie : 1 g/h ; surveiller réflexes, respiration et diurèse.']],
 ];
 const byId = Object.fromEntries(DR.map(d => [d[0], d]));
+const DIL = {
+  nor: [[8, 50], [4, 50], [16, 50]], adr: [[4, 50], [2, 50], [8, 50]], dop: [[200, 50], [400, 50]], dob: [[250, 50], [500, 50]],
+  vas: [[20, 50], [40, 50]], ter: [[2, 50], [4, 50]], phe: [[10, 50], [20, 50]], mil: [[10, 50], [20, 50]], lev: [[12.5, 500], [12.5, 250]],
+  mid: [[50, 50], [100, 50]], fen: [[0.5, 50], [1, 50]], mor: [[50, 50]], pro: [[400, 40], [500, 50]], dex: [[0.2, 50], [0.4, 50]],
+  ket: [[500, 50]], rem: [[2, 50], [1, 50]], cis: [[50, 50], [100, 50]], atr: [[250, 50], [500, 50]], roc: [[250, 50], [500, 50]], vec: [[48, 48]],
+  ntg: [[50, 50]], snp: [[50, 50]], lab: [[200, 40]], esm: [[500, 50], [2500, 250]],
+  ami: [[900, 500], [300, 50]], hep: [[25000, 50]], ins: [[50, 50]], fur: [[100, 50], [200, 50]], pan: [[80, 50]], eso: [[80, 50]],
+  oct: [[0.5, 50]], mag: [[5000, 50]], hyd: [[200, 50]], txa: [[1000, 50]],
+};
+// ampoules and final volume for a dilution, given this product's amount per ampoule
+function fit([total, vol], amt, multi) {
+  const conc = total / vol, n = total / amt;
+  if (multi) return [+n.toPrecision(3), vol];
+  if (n >= 1 - 1e-9) { const k = Math.floor(n + 1e-9); return [k, +(k * amt / conc).toFixed(1)]; }
+  const v = amt / conc; return [1, v <= vol * 1.25 ? +v.toFixed(1) : vol];
+}
 const st = (() => { try { return JSON.parse(localStorage.getItem('egd_icu')) || {}; } catch { return {}; } })();
 const save = () => localStorage.setItem('egd_icu', JSON.stringify(st));
 const PACK = /(?:^|\s)(\d+)\s+(?:(?:I\.?\s?V\.?|S\.?\s?C\.?|I\.?\s?M\.?|S\.C\.\/I\.V\.)\s*)*(?:AMPS?|VIALS?|AMPOULES?)\b|(?:^|\s)(\d+)AMPS?\b/;
@@ -133,13 +156,21 @@ function render(box) {
   const P = info(sel), d = P.d, key = d ? d[0] : P.sci;
   const g = (st.g ||= {})[key] ||= {}, pr = (st.p ||= {})[P.name] ||= {};
   const bu = P.base === 'U' ? 'IU' : 'mg';
+  const amtNow = parseFloat(pr.a) || P.amt || (d ? d[5] : null);
+  const opts = d && DIL[d[0]] && amtNow ? DIL[d[0]] : [];
+  const oi = opts[g.o] ? g.o : 0;
+  const [pn, pv] = opts.length ? fit(opts[oi], amtNow, d[12]) : [1, 50];
+  const qty = q => bu === 'mg' && q < 1 ? `${fmt(q * 1000)} mcg` : bu === 'mg' && q >= 1000 ? `${fmt(q / 1000)} g` : `${fmt(q)} ${bu}`;
+  const seen = new Set();
+  const chips = opts.length ? `<div class="fld"><label>${esc(t('common'))}</label><div class="dils">${opts.map((o, k) => { const [cn, cv] = fit(o, amtNow, d[12]), sig = cn + '/' + cv; if (seen.has(sig)) return ''; seen.add(sig); return `<button class="dil${k === oi && pr.n == null ? ' on' : ''}" data-o="${k}">${d[12] ? `<b class="en">${qty(cn * amtNow)}</b> ${esc(t('fromVial'))}` : `<b class="en">${fmt(cn, 2)}</b> ${esc(t('amp1'))}`} ${esc(t('in'))} <bdi class="en">${fmt(cv, 1)} mL</bdi><br><small class="en" dir="ltr">${qty(cn * amtNow)} · ${qty(cn * amtNow / cv)}/mL</small></button>`; }).join('')}</div></div>` : '';
   const num = (id, v, extra = '') => `<input id="${id}" type="number" inputmode="decimal" min="0" step="any" value="${esc(v ?? '')}"${extra}>`;
   box.innerHTML = `<div data-noi18n>
     <div class="icuSel"><div><b class="en">${esc(P.name)}</b><br><small class="muted en">${esc(P.sci)}</small>${P.per != null ? ` · <small class="en">${fmt(P.per)} EGP / ${esc(t('amp1'))}</small>` : ''}</div><button id="iX" class="btn2">${esc(t('change'))}</button></div>
+    ${chips}
     <div class="two"><div class="fld"><label for="iR">${esc(t('rate'))} <bdi dir="ltr">mL/h</bdi></label>${num('iR', g.r, ' placeholder="2" class="rateIn"')}</div>
     <div class="fld"><label for="iH">${esc(t('hours'))}</label>${num('iH', st.h ?? 24)}</div></div>
-    <div class="two"><div class="fld"><label for="iN">${esc(t('nAmp'))}</label>${num('iN', g.n ?? (d ? d[10] : 1))}</div>
-    <div class="fld"><label for="iV">${esc(t('vol'))}</label>${num('iV', g.v ?? (d ? d[11] : 50))}</div></div>
+    <div class="two"><div class="fld"><label for="iN">${esc(t('nAmp'))}</label>${num('iN', pr.n ?? pn)}</div>
+    <div class="fld"><label for="iV">${esc(t('vol'))}</label>${num('iV', pr.v ?? pv)}</div></div>
     <div class="two"><div class="fld"><label for="iA">${esc(t('amp'))} (${bu} ${esc(t('perAmp'))})</label>${num('iA', pr.a ?? (P.amt != null ? +P.amt.toPrecision(4) : ''))}${P.amt == null ? `<small class="warnTxt">${esc(t('noAmt'))}</small>` : ''}</div>
     <div class="fld"><label for="iC">${esc(t('price'))}</label>${num('iC', pr.c ?? (P.per != null ? +P.per.toFixed(2) : ''))}</div></div>
     ${d ? `<div class="fld"><label for="iW">${esc(t('weightOpt'))}</label>${num('iW', st.w, ' placeholder="—"')}</div>` : ''}
@@ -149,7 +180,7 @@ function render(box) {
   const calc = () => {
     const v_ = k => $(k) ? parseFloat($(k).value) : NaN;
     const rate = v_('iR'), h = v_('iH') || 24, a = v_('iA'), n = v_('iN'), v = v_('iV'), w = v_('iW'), price = v_('iC');
-    Object.assign(g, { r: $('iR').value, n: $('iN').value, v: $('iV').value }); Object.assign(pr, { a: $('iA').value, c: $('iC').value });
+    g.r = $('iR').value; Object.assign(pr, { a: $('iA').value, c: $('iC').value });
     if ($('iW')) st.w = $('iW').value; st.h = $('iH').value; save();
     const out = $('iOut');
     const conc = a > 0 && n > 0 && v > 0 ? a * n / v : null;
@@ -180,7 +211,12 @@ function render(box) {
       </tbody></table></div>`;
   };
   $('iX').onclick = () => { st.sel = null; save(); render(box); setTimeout(() => $('iS')?.focus(), 0); };
-  for (const i of ['iR', 'iW', 'iH', 'iA', 'iN', 'iV', 'iC']) $(i)?.addEventListener('input', calc);
+  for (const i of ['iR', 'iW', 'iH', 'iC']) $(i)?.addEventListener('input', calc);
+  // typing the dilution by hand overrides the common one for this product
+  for (const i of ['iN', 'iV']) $(i).addEventListener('input', () => { pr.n = $('iN').value; pr.v = $('iV').value; box.querySelectorAll('.dil.on').forEach(c => c.classList.remove('on')); calc(); });
+  $('iA').addEventListener('input', () => { calc(); });
+  $('iA').addEventListener('change', () => { if (pr.n == null) render(box); });
+  box.querySelectorAll('[data-o]').forEach(b => b.onclick = () => { g.o = +b.dataset.o; delete pr.n; delete pr.v; save(); render(box); });
   calc();
 }
 function bindSearch(box) {
