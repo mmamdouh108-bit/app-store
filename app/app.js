@@ -666,6 +666,7 @@ document.addEventListener('click', e => {
     if (it.closest('#cres')) { addCheck(i); $('cq').value = ''; $('cres').innerHTML = ''; return; }
     if (it.closest('#pres')) { pedSel = i; renderCalc(); return; }
     if (it.closest('#kres')) { showKid(i); return; }
+    if (it.closest('#iL')) return;
     openDetail(i); return;
   }
   const t = e.target;
@@ -697,6 +698,7 @@ $('chkBtn').onclick = () => checkUpdate(true);
 window.checkUpdate = checkUpdate;
 window.EGD_show = show;
 window.EGD_data = () => D;
+window.EGD_search = (q, lim, f) => search(q, lim, f);
 function renderSettings() {
   const fs = String(store.get('fs', 1));
   document.querySelectorAll('#fsz button').forEach(b => b.setAttribute('aria-pressed', b.dataset.fs === fs));

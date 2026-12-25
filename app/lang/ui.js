@@ -350,4 +350,5 @@ I18N.add([
 ["الرعاية", "ICU", "Réa"],
 ["حاسبة الرعاية: سرعة المضخة وعدد الأمبولات في اليوم وتكلفتها لأدوية التسريب المستمر (النورأدرينالين وغيره)", "ICU calculator: pump rate, ampoules per day and their cost for continuous infusions (norepinephrine and more)", "Calculateur de réanimation : débit de la pompe, ampoules par jour et leur coût pour les perfusions continues (noradrénaline, etc.)"],
 ["حاسبة الرعاية بقت بالـ Rate: اكتب سرعة المحلول بالـ mL/h وتطلعلك عدد الأمبولات اللي هتصرفها", "ICU calculator now works by rate: enter the rate in mL/h to get the number of ampoules to dispense", "Le calculateur de réa fonctionne au débit : saisissez le débit en mL/h pour obtenir le nombre d’ampoules à délivrer"],
+["حاسبة الرعاية: ابحث عن أي حقنة في القاعدة واختارها، وتركيزها وسعرها بيتملوا لوحدهم", "ICU calculator: search any injection in the database; its strength and price fill in automatically", "Calculateur de réa : recherchez n’importe quel injectable de la base ; dosage et prix se remplissent seuls"],
 ]);

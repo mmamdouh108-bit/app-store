@@ -32,6 +32,13 @@ const T = {
   product: ['المنتج (للسعر)', 'Product (for price)', 'Produit (pour le prix)'],
   price: ['سعر الأمبول (ج.م)', 'Price per ampoule (EGP)', 'Prix par ampoule (EGP)'],
   cost: ['التكلفة', 'Cost', 'Coût'],
+  find: ['ابحث عن الدوا (حقن)', 'Search for the drug (injections)', 'Rechercher le médicament (injectables)'],
+  findPh: ['اكتب اسم الدوا أو المادة الفعالة، عربي أو إنجليزي', 'Trade name or active ingredient', 'Nom commercial ou principe actif'],
+  noHit: ['مفيش حقن بالاسم ده.', 'No injection found with that name.', 'Aucun injectable trouvé avec ce nom.'],
+  change: ['غيّر الدوا', 'Change drug', 'Changer'],
+  amp1: ['أمبول', 'ampoule', 'ampoule'],
+  noAmt: ['التركيز مش مكتوب في اسم المنتج، اكتبه بإيدك.', 'Strength not in the product name; type it.', 'Dosage absent du nom ; saisissez-le.'],
+  needDil: ['اكتب عدد الأمبولات والحجم النهائي.', 'Enter the ampoules and the final volume.', 'Saisissez les ampoules et le volume final.'],
   match: ['اتأكد إن تركيز الأمبول فوق هو نفس تركيز المنتج اللي اخترته، والسعر للأمبول الواحد.', 'Make sure the ampoule strength above matches the product you chose; the price is per ampoule.', 'Vérifiez que le dosage de l’ampoule correspond au produit choisi ; le prix est par ampoule.'],
   none: ['مش موجود في القاعدة، اكتب السعر بإيدك', 'Not in the database; type the price', 'Absent de la base ; saisissez le prix'],
   needW: ['اكتب وزن المريض.', 'Enter the patient’s weight.', 'Saisissez le poids du patient.'],
@@ -96,62 +103,71 @@ function amountOf(name, base) {
   m = N.match(new RegExp('(\\d+(?:\\.\\d+)?)\\s*' + unit + '\\s*\\/\\s*ML'));
   const vol = N.match(/(?:^|[\s*(])(\d+(?:\.\d+)?)\s*ML\b(?!\s*\/)/);
   if (m && vol) return +m[1] * (base === 'U' ? 1 : k(m[2])) * +vol[1];
+  if (m) return null;
+  const pc = N.match(/(\d+(?:\.\d+)?)\s*%/);
+  if (pc && vol && base !== 'U') return +pc[1] * 10 * +vol[1];
+  m = N.match(new RegExp('(\\d+(?:\\.\\d+)?)\\s*' + unit + '(?![\\w.]*\\s*\\/)'));
+  if (m) return +m[1] * (base === 'U' ? 1 : k(m[2]));
   return null;
 }
-function products(d) {
-  const D = window.EGD_data?.(); if (!D) return [];
-  const out = [];
-  D.rows.forEach(r => {
-    if (D.route[r[5]] !== 'INJECTION' || r[6] == null) return;
-    const comps = D.sci[r[2]].split('+'); if (comps.length !== 1) return;
-    const c = comps[0].trim(); if (!d[3].some(x => c === x || c.startsWith(x + ' '))) return;
-    const m = r[0].match(PACK), n = m ? +(m[1] || m[2]) : 1;
-    out.push({ name: r[0], n, per: r[6] / n, amt: amountOf(r[0], d[4]), nm: /NOT MARKETED|CANCELLED|N\/A/.test(r[0]) });
-  });
-  const score = p => (p.nm ? 2 : 0) + (p.amt === d[5] ? 0 : 1);
-  return out.sort((a, b) => score(a) - score(b) || a.per - b.per).slice(0, 25);
+// everything the calculator needs about one product (row index i)
+function info(i) {
+  const D = window.EGD_data(), r = D.rows[i], sci = D.sci[r[2]];
+  const comps = sci.split('+').map(x => x.trim());
+  const d = comps.length === 1 ? DR.find(x => x[3].some(y => comps[0] === y || comps[0].startsWith(y + ' '))) : null;
+  const base = d ? d[4] : /\bI\.?\s?U\.?\b|\bIU\b|UNITS?\b/.test(r[0].toUpperCase()) ? 'U' : 'mg';
+  const m = r[0].match(PACK), n = m ? +(m[1] || m[2]) : 1;
+  return { i, name: r[0], sci, d, base, amt: amountOf(r[0], base), per: r[6] == null ? null : r[6] / n, pack: n };
 }
+const isInj = i => { const D = window.EGD_data(); return D.route[D.rows[i][5]] === 'INJECTION'; };
+let q = '';
 
 function render(box) {
-  const id = byId[st.d] ? st.d : 'nor', d = byId[id];
-  const ds = st[id] || (st[id] = {});
-  const prods = products(d);
-  const pi = prods[ds.p] ? ds.p : 0;
-  const bu = d[4] === 'U' ? 'IU' : 'mg';
+  const D = window.EGD_data?.(); if (!D) return;
+  const sel = st.sel != null ? D.rows.findIndex(r => r[0] === st.sel) : -1;
+  const searchBox = `<div class="fld"><label for="iS">${esc(t('find'))}</label><input id="iS" type="search" autocomplete="off" placeholder="${esc(t('findPh'))}" value="${esc(q)}"></div><ul class="list" id="iL"></ul>`;
+  if (sel < 0) {
+    box.innerHTML = `<div data-noi18n>${searchBox}<p class="muted" style="font-size:13px">${esc(t('disc'))}</p></div>`;
+    bindSearch(box); return;
+  }
+  const P = info(sel), d = P.d, key = d ? d[0] : P.sci;
+  const g = (st.g ||= {})[key] ||= {}, pr = (st.p ||= {})[P.name] ||= {};
+  const bu = P.base === 'U' ? 'IU' : 'mg';
   const num = (id, v, extra = '') => `<input id="${id}" type="number" inputmode="decimal" min="0" step="any" value="${esc(v ?? '')}"${extra}>`;
   box.innerHTML = `<div data-noi18n>
-    <div class="fld"><label for="iD">${esc(t('drug'))}</label><select id="iD">${T.g.map((g, gi) => `<optgroup label="${esc(pick(g))}">${DR.filter(x => x[1] === gi).map(x => `<option value="${x[0]}"${x[0] === id ? ' selected' : ''}>${esc(x[2])}</option>`).join('')}</optgroup>`).join('')}</select></div>
-    <div class="two"><div class="fld"><label for="iR">${esc(t('rate'))} <bdi dir="ltr">mL/h</bdi></label>${num('iR', ds.r, ' placeholder="2" class="rateIn"')}</div>
+    <div class="icuSel"><div><b class="en">${esc(P.name)}</b><br><small class="muted en">${esc(P.sci)}</small>${P.per != null ? ` · <small class="en">${fmt(P.per)} EGP / ${esc(t('amp1'))}</small>` : ''}</div><button id="iX" class="btn2">${esc(t('change'))}</button></div>
+    <div class="two"><div class="fld"><label for="iR">${esc(t('rate'))} <bdi dir="ltr">mL/h</bdi></label>${num('iR', g.r, ' placeholder="2" class="rateIn"')}</div>
     <div class="fld"><label for="iH">${esc(t('hours'))}</label>${num('iH', st.h ?? 24)}</div></div>
-    <div class="two"><div class="fld"><label for="iN">${esc(t('nAmp'))}</label>${num('iN', ds.n ?? d[10])}</div>
-    <div class="fld"><label for="iV">${esc(t('vol'))}</label>${num('iV', ds.v ?? d[11])}</div></div>
-    <div class="two"><div class="fld"><label for="iA">${esc(t('amp'))} (${bu} ${esc(t('perAmp'))})</label>${num('iA', ds.a ?? d[5])}<small class="muted en" dir="ltr">${esc(d[6])}</small></div>
-    <div class="fld"><label for="iW">${esc(t('weightOpt'))}</label>${num('iW', st.w, ' placeholder="—"')}</div></div>
+    <div class="two"><div class="fld"><label for="iN">${esc(t('nAmp'))}</label>${num('iN', g.n ?? (d ? d[10] : 1))}</div>
+    <div class="fld"><label for="iV">${esc(t('vol'))}</label>${num('iV', g.v ?? (d ? d[11] : 50))}</div></div>
+    <div class="two"><div class="fld"><label for="iA">${esc(t('amp'))} (${bu} ${esc(t('perAmp'))})</label>${num('iA', pr.a ?? (P.amt != null ? +P.amt.toPrecision(4) : ''))}${P.amt == null ? `<small class="warnTxt">${esc(t('noAmt'))}</small>` : ''}</div>
+    <div class="fld"><label for="iC">${esc(t('price'))}</label>${num('iC', pr.c ?? (P.per != null ? +P.per.toFixed(2) : ''))}</div></div>
+    ${d ? `<div class="fld"><label for="iW">${esc(t('weightOpt'))}</label>${num('iW', st.w, ' placeholder="—"')}</div>` : ''}
     <div id="iOut"></div>
-    <div class="two"><div class="fld"><label for="iP">${esc(t('product'))}</label><select id="iP">${prods.length ? prods.map((p, i) => `<option value="${i}"${i === pi ? ' selected' : ''}>${esc(p.name)} — ${fmt(p.per)} EGP</option>`).join('') : `<option>${esc(t('none'))}</option>`}</select></div>
-    <div class="fld"><label for="iC">${esc(t('price'))}</label>${num('iC', ds.c ?? (prods[pi] ? +prods[pi].per.toFixed(2) : ''))}</div></div>
-    <p class="muted" style="font-size:12.5px;margin:-4px 0 8px">${esc(t('match'))}</p>
-    ${pick(d[13]) ? `<div class="note">${esc(pick(d[13]))}</div>` : ''}
+    ${d && pick(d[13]) ? `<div class="note">${esc(pick(d[13]))}</div>` : ''}
     <p class="muted" style="font-size:13px">${esc(t('disc'))}</p></div>`;
   const calc = () => {
-    const v_ = k => parseFloat($(k).value);
+    const v_ = k => $(k) ? parseFloat($(k).value) : NaN;
     const rate = v_('iR'), h = v_('iH') || 24, a = v_('iA'), n = v_('iN'), v = v_('iV'), w = v_('iW'), price = v_('iC');
-    Object.assign(ds, { r: $('iR').value, a: $('iA').value, n: $('iN').value, v: $('iV').value, c: $('iC').value }); st.w = $('iW').value; st.h = $('iH').value; st.d = id; save();
+    Object.assign(g, { r: $('iR').value, n: $('iN').value, v: $('iV').value }); Object.assign(pr, { a: $('iA').value, c: $('iC').value });
+    if ($('iW')) st.w = $('iW').value; st.h = $('iH').value; save();
     const out = $('iOut');
-    const conc = a > 0 && n > 0 && v > 0 ? a * n / v : null;   // base per mL
-    if (!(rate > 0) || !conc) { out.innerHTML = `<div class="note">${esc(t('needR'))}</div>`; return; }
+    const conc = a > 0 && n > 0 && v > 0 ? a * n / v : null;
+    if (!(rate > 0)) { out.innerHTML = `<div class="note">${esc(t('needR'))}</div>`; return; }
+    if (!(n > 0 && v > 0)) { out.innerHTML = `<div class="note">${esc(t('needDil'))}</div>`; return; }
     const mlTot = rate * h, lasts = v / rate, syr = mlTot / v;
-    const exact = mlTot * conc / a;
-    const used = d[12] ? Math.ceil(exact - 1e-9) : Math.ceil(syr - 1e-9) * Math.ceil(n - 1e-9);
-    const perH = rate * conc;
+    const multi = d ? d[12] : 0;
+    const exact = mlTot * n / v;                      // ampoules actually infused
+    const used = multi ? Math.ceil(exact - 1e-9) : Math.ceil(syr - 1e-9) * Math.ceil(n - 1e-9);
     const show = q => bu === 'mg' && q < 1 ? `${fmt(q * 1000)} mcg` : bu === 'mg' && q >= 1000 ? `${fmt(q / 1000)} g` : `${fmt(q)} ${bu}`;
-    // dose in the drug's usual unit (needs weight only for per-kg units)
-    const u0 = d[7][0], [f0, needW] = U[u0];
     let doseRow = '', warn = '';
-    if (!needW || w > 0) {
-      const x = perH / f0(w), [lo, hi] = d[8];
-      doseRow = `<tr><td>${esc(t('dose'))}</td><td class="en"><b>${fmt(x, 3)} ${u0}</b></td></tr>`;
-      warn = x > hi * 1.001 ? `<p class="warnTxt">${esc(t('high'))}</p>` : '';
+    if (d && conc && d[4] === P.base) {
+      const u0 = d[7][0], [f0, needW] = U[u0];
+      if (!needW || w > 0) {
+        const x = rate * conc / f0(w);
+        doseRow = `<tr><td>${esc(t('dose'))}</td><td class="en"><b>${fmt(x, 3)} ${u0}</b></td></tr>`;
+        if (x > d[8][1] * 1.001) warn = `<p class="warnTxt">${esc(t('high'))}</p>`;
+      }
     }
     out.innerHTML = `<div class="res icuRes"><div class="big">${esc(t('ampsUsed'))} <span class="en">${used}</span> ${esc(t('amps'))}</div>
       <p>${esc(t('in'))} <span class="en">${fmt(h, 0)}</span> ${esc(t('h'))} — <span class="en">${fmt(rate, 1)} mL/h</span>${price > 0 ? ` — <b class="en">${fmt(used * price)} EGP</b>` : ''}</p>${warn}
@@ -159,16 +175,25 @@ function render(box) {
       <tr><td>${esc(t('exact'))}</td><td class="en"><b>${fmt(exact, 2)}</b> ${esc(t('amps'))}</td></tr>
       <tr><td>${esc(t('lasts'))}</td><td class="en"><b>${fmt(lasts, 1)} ${esc(t('h'))}</b></td></tr>
       <tr><td>${esc(t('syr'))}</td><td class="en"><b>${Math.ceil(syr - 1e-9)}</b> <small>(${fmt(mlTot, 1)} mL)</small></td></tr>
-      <tr><td>${esc(t('conc'))}</td><td class="en"><b>${show(conc)}/mL</b></td></tr>
-      <tr><td>${esc(t('perHour'))}</td><td class="en"><b>${show(perH)}</b></td></tr>
+      ${conc ? `<tr><td>${esc(t('conc'))}</td><td class="en"><b>${show(conc)}/mL</b></td></tr><tr><td>${esc(t('perHour'))}</td><td class="en"><b>${show(rate * conc)}</b></td></tr>` : ''}
       ${doseRow}
       </tbody></table></div>`;
   };
-  $('iD').onchange = () => { st.d = $('iD').value; save(); render(box); };
-  $('iP').onchange = () => { ds.p = +$('iP').value; const p = prods[ds.p]; if (p) { ds.c = +p.per.toFixed(2); if (p.amt) ds.a = String(+p.amt.toPrecision(4)); } save(); render(box); };
-  for (const i of ['iR', 'iW', 'iH', 'iA', 'iN', 'iV', 'iC']) $(i).addEventListener('input', calc);
+  $('iX').onclick = () => { st.sel = null; save(); render(box); setTimeout(() => $('iS')?.focus(), 0); };
+  for (const i of ['iR', 'iW', 'iH', 'iA', 'iN', 'iV', 'iC']) $(i)?.addEventListener('input', calc);
   calc();
 }
-addEventListener('langchange', () => { if ($('iD')) render($('calcBody')); });
+function bindSearch(box) {
+  const list = () => {
+    const L_ = $('iL'); if (!L_) return;
+    const hits = q.trim() ? window.EGD_search(q, 40, isInj) : [];
+    L_.innerHTML = q.trim() && !hits.length ? `<li class="muted" style="padding:10px">${esc(t('noHit'))}</li>` :
+      hits.map(i => { const P = info(i); return `<li><button class="item" data-icu="${i}"><span class="nm en blk">${esc(P.name)}</span>${P.per != null ? `<span class="pill en">${fmt(P.per)} EGP</span>` : ''}<span class="ing en blk">${esc(P.sci)}</span></button></li>`; }).join('');
+  };
+  $('iS').addEventListener('input', e => { q = e.target.value; list(); });
+  $('iL').addEventListener('click', e => { const b = e.target.closest('[data-icu]'); if (!b) return; st.sel = window.EGD_data().rows[+b.dataset.icu][0]; save(); render(box); scrollTo({ top: 0 }); });
+  list();
+}
+addEventListener('langchange', () => { if ($('iS') || $('iR')) render($('calcBody')); });
 window.ICU = { render };
 }
